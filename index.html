@@ -15,6 +15,8 @@ body{margin:0;padding:24px;background:#fafafa;font-family:system-ui,"Noto Sans C
   --radius-card:12px;
 }
 
+*,*::before,*::after{box-sizing:border-box}
+
 /* ---------- 전체 레이아웃: 왼쪽 고정 목차 + 오른쪽 본문 ---------- */
 .rp{
   max-width:1400px; margin:0 auto;
@@ -240,9 +242,9 @@ section{margin:0 0 54px; scroll-margin-top:24px}
 
 /* ---------- 검색 결과 목업 ---------- */
 .mock{background:#fafbfc; border:1px solid var(--line-soft); border-radius:10px; padding:12px; margin:10px 0; font-size:12.5px}
-.q{background:#fff; border:1px solid #dfe3ea; border-radius:999px; padding:6px 12px; color:#5d626a; margin-bottom:9px; font-size:12.5px}
-.ln{height:7px; background:#e9ecf1; border-radius:4px; margin:6px 0}
-.hi{background:#fff; border-left:3px solid var(--navy); padding:8px 10px; border-radius:4px; font-size:12.5px; line-height:1.65; margin:6px 0; box-shadow:0 1px 4px rgba(16,24,40,.05)}
+.mock .q{background:#fff; border:1px solid #dfe3ea; border-radius:999px; padding:6px 12px; color:#5d626a; margin-bottom:9px; font-size:12.5px}
+.mock .ln{display:block; height:7px; background:#e9ecf1; border-radius:4px; margin:6px 0}
+.mock .hi{background:#fff; border-left:3px solid var(--navy); padding:8px 10px; border-radius:4px; font-size:12.5px; line-height:1.65; margin:6px 0; box-shadow:0 1px 4px rgba(16,24,40,.05)}
 
 /* ---------- 표 ---------- */
 .tw{margin:10px 0; overflow-x:auto}
@@ -275,7 +277,7 @@ table.glos td:first-child{font-weight:600; white-space:nowrap}
 
 /* ---------- 네이버 작동 5단계 ---------- */
 .flow{display:flex; flex-wrap:wrap; align-items:stretch; gap:6px; margin:12px 0}
-.st{flex:1 1 140px; background:#fbfcfe; border:1px solid #e4e9f2; border-radius:10px; padding:10px 12px; font-size:12.5px; line-height:1.55; color:#3f444b}
+.st{flex:1 1 118px; min-width:0; background:#fbfcfe; border:1px solid #e4e9f2; border-radius:10px; padding:10px 12px; font-size:12.5px; line-height:1.55; color:#3f444b}
 .st b{display:block; font-size:13px; color:#22355c; margin-bottom:2px}
 .ar{display:flex; align-items:center; justify-content:center; flex:0 0 14px; color:#b6bcc6; font-size:15px}
 
@@ -331,7 +333,7 @@ details.sd[open] > summary{border-bottom:1px solid var(--line-soft)}
 .lanes{display:block; overflow-x:auto; margin:12px 0}
 .lane{display:grid; grid-template-columns:170px repeat(4,minmax(130px,1fr)); gap:6px; min-width:700px; margin-bottom:6px; align-items:stretch}
 .lane:last-child{margin-bottom:0}
-.ln{display:flex; align-items:center; padding-right:8px; font-size:12.5px; font-weight:700; color:#3a3f46; line-height:1.45}
+.lane .ln{display:flex; align-items:center; height:auto; padding-right:8px; font-size:12.5px; font-weight:700; color:#3a3f46; line-height:1.45; background:none; margin:0; border-radius:0}
 .ph{background:#f7f8fa; border:1px solid #eceef2; border-radius:7px; padding:8px 10px; font-size:12.5px; line-height:1.55; color:#42474e}
 .ph.s{background:var(--green-tint); border-color:var(--green-line); color:#204d36}
 .ph.l{background:#f2f5fc; border-color:#d3def5; color:#22375e}
@@ -423,10 +425,13 @@ details#notes ul{margin:0; padding:12px 20px 16px 36px; font-size:13px; line-hei
   .rp{display:block; max-width:none}
   #toc{
     position:static; grid-row:auto; grid-column:auto;
-    width:auto; max-height:none; margin:0 0 20px; padding:12px;
+    width:auto; max-height:46vh; overflow-y:auto; margin:0 0 18px; padding:12px;
   }
   #toc details[open] ul, #toc details[open] .tg{display:block}
-  .rp h2{font-size:20px; gap:8px}
+  .rp h2{display:block; font-size:20px}
+  .rp h2 .no{vertical-align:-5px}
+  .rp h2 .lv{margin-left:8px}
+  .tw > table{min-width:620px}
   header#top h1{font-size:26px}
   .lead{font-size:15.5px}
   .tiles{grid-template-columns:repeat(2,minmax(0,1fr))}
