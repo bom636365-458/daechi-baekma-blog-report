@@ -1,0 +1,1211 @@
+<!doctype html><html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>블로그 6개월 성과 분석과 처방 · 대치명인 백마캠퍼스</title><style>:root{--color-fg:#1a1a1a;--color-fg-muted:#666;--color-bg:#fafafa;--color-panel:#fff;--color-border-line:#e3e3e3;--color-ok:#2a8a5a;--color-warn:#c88a00;--color-bad:#c0392b;--font-anthropic-sans:"Pretendard","Malgun Gothic","맑은 고딕","Apple SD Gothic Neo","Noto Sans KR",system-ui,sans-serif;--font-anthropic-serif:"Noto Serif KR","Batang","AppleMyungjo",Georgia,serif;--cds-font-size-caption:12px;--cds-font-size-body:15px;--cds-font-size-heading:17px;--cds-font-size-title:22px;--cds-gap-md:14px;--cds-pad-lg:18px;--cds-radius:10px;--cds-chart-muted:#c9ccd3;--cds-chart-grid:#eee;--cds-chart-axis:#bbb;--cds-chart-status-critical:#c0392b;--cds-text-secondary:#666;--cds-surface-popover:#fff;--cds-border:#ddd;--cds-shadow-popover:0 4px 12px #0002}
+body{margin:0;padding:24px;background:#fafafa;font-family:system-ui,"Noto Sans CJK KR",sans-serif}@page{size:A4;margin:12mm}@media print{body{background:#fff;padding:0}}</style></head><body style="margin:0;padding:24px;background:#fafafa"><div class="rp" data-read="" lang="ko">
+<nav id="toc" aria-label="목차"><details open=""><summary>목차</summary><div class="tg ">시작</div><ul><li><a href="#top" class="on">맨 위 요약</a></li><li><a href="#index">한눈에 보는 8가지</a></li><li><a href="#start">읽는 순서</a></li></ul><div class="tg b1">1단계 기초</div><ul><li><a href="#basics">숫자 읽는 법</a></li><li><a href="#words">용어 사전</a></li></ul><div class="tg b2">2단계 원리</div><ul><li><a href="#naver">네이버 작동 원리</a></li><li><a href="#kw">키워드 작동 원리</a></li><li><a href="#answer-first">첫 문단에서 답하기</a></li></ul><div class="tg b3">3단계 진단</div><ul><li><a href="#p1">1. 새 학부모가 검색으로 안 옴</a></li><li><a href="#p2">2. 시험분석이 가장 덜 읽힘</a></li><li><a href="#p3">3. 내용이 이미지 속에 갇힘</a></li><li><a href="#p4">4. 몰아서 올리고 비움</a></li><li><a href="#p5">5. 강좌 홍보 40%</a></li><li><a href="#p6">6. 오래 읽히는 글 없음</a></li><li><a href="#p7">7. 블로그·플레이스 따로</a></li><li><a href="#p8">8. 상담 연결을 모름</a></li></ul><div class="tg b4">4단계 실행</div><ul><li><a href="#roadmap">단기·장기 로드맵</a></li><li><a href="#howto">플랫폼별 실행 방법</a></li><li><a href="#actions">이번 주 실행표</a></li><li><a href="#first20">지금 할 일 20</a></li><li><a href="#manage20">이후 관리 20</a></li></ul><div class="tg ">부록</div><ul><li><a href="#notes">자료 한계</a></li></ul></details></nav>
+<header id="top">
+<p class="muted">대치명인학원 백마캠퍼스 · 네이버 블로그(myunginbm) · 2026년 6월 15일 ~ 12월 15일 · 마케팅팀</p>
+<h1>블로그 6개월 성과 분석과 처방</h1>
+<p class="lead">6개월 동안 <b data-draw="kpi" data-k="posts" data-source="kpi" data-field="value" data-where="key=posts">396</b>편을 올렸지만, 블로그로 찾아오는 사람은 대부분 이미 "백마명인"이나 강사 이름을 아는 사람이었습니다. 새 학부모를 데려와야 할 학교별 시험분석은 가장 덜 읽혔고, 내용이 이미지에 갇혀 검색과 AI 요약에 잘 잡히지 않습니다. 아래 8가지 문제와 같은 번호의 해결책으로 정리했습니다.</p>
+<div class="tiles">
+ <div class="card tile" id="t-posts" data-embeddable=""><div class="num"><span data-draw="kpi" data-k="post_views" data-source="kpi" data-field="value" data-where="key=post_views">33,055</span>회</div><div class="lab">6개월 새 글 396편의 누적 조회수(12/16 기준)</div></div>
+ <div class="card tile" id="t-top20" data-embeddable=""><div class="num"><span data-draw="kpi" data-k="top20_share" data-source="kpi" data-field="value" data-where="key=top20_share">54.6</span>%</div><div class="lab">상위 20% 글(79편)이 가져간 조회 비중. 나머지 317편은 절반을 나눠 가짐</div></div>
+ <div class="card tile" id="t-brand" data-embeddable=""><div class="num"><span data-draw="kpi" data-k="brand_teacher" data-source="kpi" data-field="value" data-where="key=brand_teacher">63.6</span>%</div><div class="lab">검색 유입어 중 "학원 이름·강사 이름" 비중. 이미 우리를 아는 사람</div></div>
+ <div class="card tile" id="t-search" data-embeddable=""><div class="num"><span data-draw="kpi" data-k="search_nov" data-source="kpi" data-field="value" data-where="key=search_nov">42.9</span>%</div><div class="lab">11월 네이버 검색으로 들어온 비중(6월 <span data-draw="kpi" data-k="search_jun" data-source="kpi" data-field="value" data-where="key=search_jun">28.7</span>%). 검색 통로는 커지는 중</div></div>
+</div>
+</header>
+
+<section id="index">
+<h2>한눈에 보는 문제 8가지 → 해결 8가지</h2>
+<p class="muted">번호를 누르면 해당 문제와 해결로 이동합니다. 문제와 해결은 같은 번호로 짝지었고, 해결마다 단기(바로~4주)와 장기(분기~1년)로 나눴습니다. <a href="#roadmap">로드맵 한 장 보기</a> · <a href="#naver">네이버 작동 원리</a> · <a href="#howto">플랫폼별 실행 방법</a> · <a href="#start">처음 읽는 분: 읽는 순서</a> · <a href="#words">용어 사전</a> · <a href="#kw">키워드 작동 원리</a> · <a href="#answer-first">첫 문단에서 답하기</a> · <a href="#first20">지금 할 일 20</a> · <a href="#manage20">이후 관리 20</a></p>
+<div class="idx">
+ <a href="#p1"><span class="no">1</span><span><b>새 학부모가 검색으로 들어오지 않음</b><br>→ 학교·학년·과목 검색어로 쓰는 글</span></a>
+ <a href="#p2"><span class="no">2</span><span><b>학교별 시험분석이 가장 덜 읽힘</b><br>→ 수요 큰 학교부터, 학교별 허브글로 묶기</span></a>
+ <a href="#p3"><span class="no">3</span><span><b>핵심 내용이 이미지 속에 갇힘</b><br>→ 숫자·표·요약을 본문 글자로</span></a>
+ <a href="#p4"><span class="no">4</span><span><b>몰아서 올리고 한동안 비움</b><br>→ 주 5편, 저녁 9시 예약 발행</span></a>
+ <a href="#p5"><span class="no">5</span><span><b>강좌 홍보가 40%, 주제가 흩어짐</b><br>→ 카테고리 5개, 강사 브랜드관</span></a>
+ <a href="#p6"><span class="no">6</span><span><b>오래 읽히는 정보글이 없음</b><br>→ 등급컷·모의고사 일정 같은 상시 정보글</span></a>
+ <a href="#p7"><span class="no">7</span><span><b>블로그와 플레이스가 따로 놂</b><br>→ 글↔지도·플레이스 소식 서로 연결</span></a>
+ <a href="#p8"><span class="no">8</span><span><b>상담·등록으로 이어졌는지 알 수 없음</b><br>→ 상담 질문 1개 + 링크 꼬리표</span></a>
+</div>
+</section>
+
+<section id="start">
+<h2>처음 읽는 분께: 이 리포트 읽는 순서<span class="lv b1">시작</span></h2>
+<p>이 리포트는 <b>계단 4개</b>로 짜여 있습니다. 마케팅 용어가 낯설면 1단계부터, 이미 익숙하면 3단계부터 읽으면 됩니다. 각 문제 제목 아래에 "먼저 알아둘 말"을 달아 두었으니, 모르는 말은 눌러서 바로 뜻을 확인하세요.</p>
+<div class="stairs">
+ <a href="#basics"><b>1단계 기초</b>숫자 읽는 법<br><span class="muted">조회수·가운데 값·비중·상관, 학부모가 학원에 오기까지 5단계 (5분)</span></a>
+ <a href="#naver"><b>2단계 원리</b>네이버가 글을 고르는 법<br><span class="muted">C-Rank, D.I.A.+, 스마트블록, AI 브리핑 (10분)</span></a>
+ <a href="#p1"><b>3단계 진단</b>문제 8가지와 해결<br><span class="muted">그래프로 문제 확인 → 같은 번호의 해결, 단기·장기 (20분)</span></a>
+ <a href="#roadmap"><b>4단계 실행</b>로드맵·플랫폼별 방법·실행표<br><span class="muted">누가, 어느 메뉴에서, 무엇을, 언제 (실행할 때마다)</span></a>
+</div>
+<p class="muted" style="margin-top:10px">시간이 없으면: 맨 위 숫자 4개 → <a href="#index">한눈에 보는 8가지</a> → <a href="#roadmap">로드맵 한 장</a>만 봐도 전체 그림이 잡힙니다.</p>
+</section>
+
+<section id="basics">
+<h2>1단계 기초: 이 리포트의 숫자 읽는 법<span class="lv b1">1단계 기초</span></h2>
+<p>아래 다섯 가지만 알면 리포트의 그래프와 숫자를 모두 읽을 수 있습니다.</p>
+
+<div class="card" id="w-funnel" data-embeddable="">
+<h3>① 학부모가 학원에 오기까지 5단계</h3>
+<p>마케팅은 결국 아래 다섯 칸을 차례로 넓히는 일입니다. 오른쪽은 <b>지금 우리가 숫자로 볼 수 있는 것</b>입니다. 점선 칸은 숫자가 없는 곳입니다.</p>
+<div class="funnel">
+ <div class="fr"><div class="fb" style="width:100%;background:#3156a5">노출<br><span style="font-weight:400;font-size:12px">검색 결과에 우리 글이 보임</span></div><div class="fn">네이버 블로그 통계로는 알 수 없음. 서치어드바이저(티스토리·홈페이지)로 일부 확인 가능 → <a href="#p1">문제 1·2</a></div></div>
+ <div class="fr"><div class="fb" style="width:85%;background:#3d68b8">유입<br><span style="font-weight:400;font-size:12px">눌러서 블로그로 들어옴</span></div><div class="fn">어디서 들어왔나(유입경로): 11월 네이버 검색 <b>42.9%</b>, 블로그 안 이웃·피드 등 → <a href="#p6">문제 6</a></div></div>
+ <div class="fr"><div class="fb" style="width:70%;background:#5a82c8">읽기<br><span style="font-weight:400;font-size:12px">글을 열어 봄</span></div><div class="fn">조회수 <b>33,055회</b>(396편), 글 종류별·시간대별 → <a href="#p2">문제 2~5</a></div></div>
+ <div class="fr"><div class="fb miss" style="width:55%">문의<br><span style="font-weight:400;font-size:12px">전화·문자·방문 상담</span></div><div class="fn">기록 없음. 블로그 → 플레이스로 넘어간 것만 <b>160회</b> 보임 → <a href="#p7">문제 7</a>·<a href="#p8">8</a></div></div>
+ <div class="fr"><div class="fb miss" style="width:40%">등록<br><span style="font-weight:400;font-size:12px">수강 결정</span></div><div class="fn">기록 없음. 상담 때 "어떻게 알고 오셨어요?" 한 줄로 채움 → <a href="#p8">문제 8</a></div></div>
+</div>
+<p class="muted" style="margin-top:8px">문제 1~7은 위의 세 칸(노출·유입·읽기)을 넓히는 일, 문제 8은 아래 두 칸을 숫자로 보이게 만드는 일입니다.</p>
+</div>
+
+<div class="pair">
+ <div class="card" id="w-views">
+ <h3>② 조회수 · 순방문자 · 방문횟수</h3>
+ <p>같은 학부모 한 명이 이렇게 읽었다면:</p>
+ <div class="visit"><span class="dy">월요일</span><span class="pg">글 A</span><span class="pg">글 B</span><span class="pg">글 C</span><span class="sep"></span><span class="dy">목요일</span><span class="pg">글 A</span></div>
+ <div class="res3"><div><b>4회</b>조회수<br><span class="muted">글이 열린 횟수</span></div><div><b>2회</b>방문횟수<br><span class="muted">들어온 횟수</span></div><div><b>1명</b>순방문자<br><span class="muted">사람 수(하루 기준)</span></div></div>
+ <p class="muted" style="margin-top:8px">이 리포트는 주로 <b>조회수</b>를 씁니다. 글별로 비교할 수 있는 숫자가 조회수뿐이기 때문입니다.</p>
+ </div>
+ <div class="card" id="w-median">
+ <h3>③ 평균 대신 "가운데 값(중앙값)"을 쓰는 이유</h3>
+ <div class="mini"><svg viewBox="0 0 520 190" role="img" aria-label="평균과 가운데 값 비교 예시">
+<line x1="34" y1="150" x2="518" y2="150" stroke="currentColor" stroke-opacity=".3"></line>
+<rect x="40" y="142.6" width="40" height="7.4" rx="3" fill="#9aa7bd"></rect><text x="60" y="137.6" text-anchor="middle" class="k">8</text><rect x="94" y="136.1" width="40" height="13.9" rx="3" fill="#9aa7bd"></rect><text x="114" y="131.1" text-anchor="middle" class="k">15</text><rect x="148" y="127.7" width="40" height="22.3" rx="3" fill="#9aa7bd"></rect><text x="168" y="122.7" text-anchor="middle" class="k">24</text><rect x="202" y="119.4" width="40" height="30.6" rx="3" fill="#9aa7bd"></rect><text x="222" y="114.4" text-anchor="middle" class="k">33</text><rect x="256" y="102.6" width="40" height="47.4" rx="3" fill="#b0622a"></rect><text x="276" y="97.6" text-anchor="middle" class="k">51</text><rect x="310" y="92.4" width="40" height="57.6" rx="3" fill="#9aa7bd"></rect><text x="330" y="87.4" text-anchor="middle" class="k">62</text><rect x="364" y="75.7" width="40" height="74.3" rx="3" fill="#9aa7bd"></rect><text x="384" y="70.7" text-anchor="middle" class="k">80</text><rect x="418" y="38.6" width="40" height="111.4" rx="3" fill="#9aa7bd"></rect><text x="438" y="33.6" text-anchor="middle" class="k">120</text><rect x="472" y="20.0" width="40" height="130.0" rx="3" fill="#9aa7bd"></rect><text x="492" y="15.0" text-anchor="middle" class="k">560</text><path d="M470 48 l14 -6 l14 12 l14 -6" stroke="var(--color-panel,#fff)" stroke-width="5" fill="none"></path>
+<line x1="34" y1="51.7" x2="518" y2="51.7" stroke="currentColor" stroke-dasharray="5 4"></line>
+<text x="30" y="55.7" text-anchor="end" class="k">평균</text><text x="30" y="68.7" text-anchor="end">106</text>
+<text x="276.0" y="166" text-anchor="middle" style="fill:#b0622a;font-weight:600">가운데 값</text>
+<text x="492.0" y="166" text-anchor="middle">크게 터진 1편</text>
+<text x="34" y="186">글 9편의 조회수를 작은 것부터 줄 세운 예시(가상 숫자). 평균은 1편 때문에 106으로, 가운데 값은 51</text></svg></div>
+ <p>글을 조회수 순으로 줄 세웠을 때 <b>딱 가운데 있는 글의 조회수</b>가 가운데 값입니다. 크게 터진 글 한 편이 평균은 부풀려도 가운데 값은 거의 안 움직여서, "보통 글이 얼마나 읽히나"를 더 정직하게 보여줍니다.</p>
+ <p class="muted">실제 396편: 평균 약 83회, 가운데 값 51회. 시험분석 47회 vs 시간표·모집 133.5회 비교도 이 가운데 값입니다.</p>
+ </div>
+</div>
+
+<div class="pair">
+ <div class="card" id="w-share">
+ <h3>④ 비중(%): 전체를 100으로 놓고 나눈 몫</h3>
+ <p>"상위 20% 글이 조회의 54.6%"는 이런 그림입니다.</p>
+ <div style="font-size:12px;margin:8px 0 4px">글 수 (396편)</div>
+ <div style="display:flex;height:26px;border-radius:6px;overflow:hidden;font-size:12px;color:#fff;font-weight:600"><div style="width:20%;background:#b0622a;display:grid;place-items:center">20%</div><div style="width:80%;background:#9aa7bd;display:grid;place-items:center">나머지 80%</div></div>
+ <div style="font-size:12px;margin:10px 0 4px">조회수 (33,055회)</div>
+ <div style="display:flex;height:26px;border-radius:6px;overflow:hidden;font-size:12px;color:#fff;font-weight:600"><div style="width:54.6%;background:#b0622a;display:grid;place-items:center">54.6%</div><div style="width:45.4%;background:#9aa7bd;display:grid;place-items:center">45.4%</div></div>
+ <p style="margin-top:10px">79편이 절반 넘게 가져가고 317편이 나머지를 나눠 가졌다는 뜻입니다. 검색어 비중(문제 1), 유입경로 비중(문제 6)도 같은 방식으로 읽습니다.</p>
+ </div>
+ <div class="card" id="w-corr">
+ <h3>⑤ 상관: "같이 움직인다"는 뜻일 뿐</h3>
+ <div style="display:grid;grid-template-columns:1fr 1fr;gap:10px"><div class="mini"><svg viewBox="0 0 220 178" role="img" aria-label="같이 움직임">
+<line x1="18" y1="132" x2="202" y2="132" stroke="currentColor" stroke-opacity=".3"></line>
+<line x1="18" y1="18" x2="18" y2="132" stroke="currentColor" stroke-opacity=".3"></line>
+<circle cx="77.6" cy="95.3" r="4" fill="#3156a5" fill-opacity=".75"></circle><circle cx="31.3" cy="118.3" r="4" fill="#3156a5" fill-opacity=".75"></circle><circle cx="28.7" cy="126.1" r="4" fill="#3156a5" fill-opacity=".75"></circle><circle cx="97.8" cy="96.3" r="4" fill="#3156a5" fill-opacity=".75"></circle><circle cx="96.1" cy="83.6" r="4" fill="#3156a5" fill-opacity=".75"></circle><circle cx="59.1" cy="91.5" r="4" fill="#3156a5" fill-opacity=".75"></circle><circle cx="124.2" cy="60.6" r="4" fill="#3156a5" fill-opacity=".75"></circle><circle cx="26.6" cy="116.6" r="4" fill="#3156a5" fill-opacity=".75"></circle><circle cx="44.5" cy="119.5" r="4" fill="#3156a5" fill-opacity=".75"></circle><circle cx="168.2" cy="48.3" r="4" fill="#3156a5" fill-opacity=".75"></circle><circle cx="135.6" cy="62.9" r="4" fill="#3156a5" fill-opacity=".75"></circle><circle cx="29.6" cy="130.3" r="4" fill="#3156a5" fill-opacity=".75"></circle><circle cx="143.2" cy="62.1" r="4" fill="#3156a5" fill-opacity=".75"></circle><circle cx="125.7" cy="71.2" r="4" fill="#3156a5" fill-opacity=".75"></circle><circle cx="164.2" cy="47.7" r="4" fill="#3156a5" fill-opacity=".75"></circle><circle cx="123.7" cy="60.5" r="4" fill="#3156a5" fill-opacity=".75"></circle><circle cx="152.2" cy="47.6" r="4" fill="#3156a5" fill-opacity=".75"></circle><circle cx="39.7" cy="108.7" r="4" fill="#3156a5" fill-opacity=".75"></circle><circle cx="46.0" cy="117.3" r="4" fill="#3156a5" fill-opacity=".75"></circle><circle cx="141.0" cy="52.8" r="4" fill="#3156a5" fill-opacity=".75"></circle><circle cx="179.1" cy="38.2" r="4" fill="#3156a5" fill-opacity=".75"></circle><circle cx="127.4" cy="65.3" r="4" fill="#3156a5" fill-opacity=".75"></circle><circle cx="172.6" cy="34.9" r="4" fill="#3156a5" fill-opacity=".75"></circle><circle cx="140.2" cy="62.9" r="4" fill="#3156a5" fill-opacity=".75"></circle><text class="k" x="110.0" y="156" text-anchor="middle">같이 움직임</text><text x="110.0" y="172" text-anchor="middle">상관 0.8 근처</text></svg></div><div class="mini"><svg viewBox="0 0 220 178" role="img" aria-label="관계 없음">
+<line x1="18" y1="132" x2="202" y2="132" stroke="currentColor" stroke-opacity=".3"></line>
+<line x1="18" y1="18" x2="18" y2="132" stroke="currentColor" stroke-opacity=".3"></line>
+<circle cx="137.1" cy="18.8" r="4" fill="#3156a5" fill-opacity=".75"></circle><circle cx="70.4" cy="88.0" r="4" fill="#3156a5" fill-opacity=".75"></circle><circle cx="22.2" cy="79.4" r="4" fill="#3156a5" fill-opacity=".75"></circle><circle cx="39.5" cy="125.3" r="4" fill="#3156a5" fill-opacity=".75"></circle><circle cx="41.8" cy="103.8" r="4" fill="#3156a5" fill-opacity=".75"></circle><circle cx="178.3" cy="122.8" r="4" fill="#3156a5" fill-opacity=".75"></circle><circle cx="119.1" cy="31.3" r="4" fill="#3156a5" fill-opacity=".75"></circle><circle cx="177.0" cy="100.3" r="4" fill="#3156a5" fill-opacity=".75"></circle><circle cx="84.0" cy="31.2" r="4" fill="#3156a5" fill-opacity=".75"></circle><circle cx="45.8" cy="111.9" r="4" fill="#3156a5" fill-opacity=".75"></circle><circle cx="60.9" cy="76.7" r="4" fill="#3156a5" fill-opacity=".75"></circle><circle cx="66.3" cy="131.5" r="4" fill="#3156a5" fill-opacity=".75"></circle><circle cx="85.9" cy="67.4" r="4" fill="#3156a5" fill-opacity=".75"></circle><circle cx="145.1" cy="73.2" r="4" fill="#3156a5" fill-opacity=".75"></circle><circle cx="142.4" cy="125.8" r="4" fill="#3156a5" fill-opacity=".75"></circle><circle cx="161.5" cy="32.3" r="4" fill="#3156a5" fill-opacity=".75"></circle><circle cx="90.2" cy="86.5" r="4" fill="#3156a5" fill-opacity=".75"></circle><circle cx="134.7" cy="124.9" r="4" fill="#3156a5" fill-opacity=".75"></circle><circle cx="56.4" cy="113.5" r="4" fill="#3156a5" fill-opacity=".75"></circle><circle cx="27.7" cy="132.0" r="4" fill="#3156a5" fill-opacity=".75"></circle><circle cx="36.7" cy="90.5" r="4" fill="#3156a5" fill-opacity=".75"></circle><circle cx="178.9" cy="62.0" r="4" fill="#3156a5" fill-opacity=".75"></circle><circle cx="64.4" cy="92.4" r="4" fill="#3156a5" fill-opacity=".75"></circle><circle cx="40.6" cy="35.2" r="4" fill="#3156a5" fill-opacity=".75"></circle><text class="k" x="110.0" y="156" text-anchor="middle">관계 없음</text><text x="110.0" y="172" text-anchor="middle">상관 0 근처</text></svg></div></div>
+ <p>점 하나가 한 주(또는 한 달)입니다. 오른쪽 위로 몰리면 "하나가 많을 때 다른 것도 많았다"는 뜻이고, 1에 가까울수록 강합니다.</p>
+ <p class="muted">주의: 같이 움직였다고 <b>원인</b>이라는 뜻은 아닙니다. 문제 4의 0.80(발행 수↔조회수), 문제 7의 0.84(블로그↔플레이스)는 시험·모집 시즌처럼 같은 이유가 둘 다 움직였을 수 있습니다. 그래서 이 리포트는 전환을 "추정"으로만 씁니다.</p>
+ </div>
+</div>
+
+<div class="card" id="w-lens" style="margin-top:var(--cds-gap-md)">
+<h3>⑥ SEO · AEO · GEO: 검색에서 "보이는 자리" 세 곳</h3>
+<p>세 말 모두 "검색하는 사람에게 우리 글이 보이게 다듬는 일"인데, <b>보이는 자리</b>가 다릅니다. 해결 카드마다 붙은 SEO·AEO·GEO 표시는 이 세 자리 가운데 어디를 겨냥하는지 알려줍니다.</p>
+<div class="lens3">
+ <div class="card"><span class="tag l">SEO · 검색 결과 목록</span>
+ <div class="mock"><div class="q">🔍 백석고 수학 내신</div><div class="ln" style="width:80%"></div><div class="hi">[백석고 수학 내신] 2026 백석고1 기말 분석 · 대치명인</div><div class="ln" style="width:70%"></div><div class="ln" style="width:60%"></div></div>
+ <p><b>목록에 뜨고 눌리게</b> 하는 일. 네이버가 보는 것: 제목 속 검색어, 블로그의 주제 집중(C-Rank), 글 품질(D.I.A.+).</p>
+ <p class="muted">이 리포트에서: <a href="#p1">문제 1</a>·<a href="#p2">2</a>·<a href="#p5">5</a></p></div>
+ <div class="card"><span class="tag l">AEO · 질문에 대한 답 칸</span>
+ <div class="mock"><div class="q">🔍 백석고 기말 수학 어려웠나요?</div><div class="hi"><b>AI 브리핑</b><br>올해 백석고1 기말 수학은 서술형 비중이 늘어 … <u>출처: 대치명인 블로그</u></div><div class="ln" style="width:70%"></div></div>
+ <p><b>질문의 답으로 뽑히는</b> 일. 3줄 요약, 질문형 소제목, Q&amp;A, 글자로 된 표가 있으면 답으로 잘라 쓰기 쉽습니다.</p>
+ <p class="muted">이 리포트에서: <a href="#p3">문제 3</a>·<a href="#p6">6</a></p></div>
+ <div class="card"><span class="tag l">GEO · 생성형 AI의 답변</span>
+ <div class="mock"><div class="q">💬 일산 백마 고1 영어학원 어디가 좋아?</div><div class="ln" style="width:90%"></div><div class="hi">… 세원고 내신 분석을 꾸준히 공개하는 곳으로 대치명인 백마캠퍼스가 있습니다 [출처]</div></div>
+ <p>ChatGPT·Gemini·구글 AI 개요 같은 <b>AI가 답을 만들 때 출처로 인용</b>되는 일. 숫자·날짜·학교명이 분명한 문장, 누구나 열어볼 수 있는 공개 글(티스토리·홈페이지)이 유리합니다.</p>
+ <p class="muted">이 리포트에서: <a href="#p3">문제 3</a>·<a href="#p6">6</a>(8월 Google 유입 27%처럼 네이버 밖 검색도 실제로 들어옵니다)</p></div>
+</div>
+</div>
+
+<div class="card" id="words" style="margin-top:var(--cds-gap-md)">
+<h3>⑦ 용어 사전</h3>
+<p class="muted">단계: <span class="lv b1" style="margin:0">기초</span> 숫자를 읽는 말 · <span class="lv b2" style="margin:0">원리</span> 네이버가 움직이는 방식 · <span class="lv b4" style="margin:0">실행</span> 실제로 손대는 도구·방법. 오른쪽 링크를 누르면 해당 그림이나 문제로 이동합니다.</p>
+<div class="tw"><table class="glos"><thead><tr><th>용어</th><th>단계</th><th>쉬운 말</th><th>이 리포트에서</th></tr></thead><tbody>
+<tr id="w-views2"><td>조회수</td><td><span class="lv b1" style="margin:0">기초</span></td><td>글이 열린 횟수. 같은 사람이 두 번 열면 2회.</td><td><a href="#w-views">② 그림</a>, 맨 위 숫자</td></tr>
+<tr id="w-visitors"><td>순방문자 · 방문횟수</td><td><span class="lv b1" style="margin:0">기초</span></td><td>하루에 온 사람 수(같은 사람은 1명) · 들어온 횟수.</td><td><a href="#notes">자료 한계</a></td></tr>
+<tr id="w-median2"><td>중앙값(가운데 값)</td><td><span class="lv b1" style="margin:0">기초</span></td><td>줄 세웠을 때 가운데 있는 값. 한두 편이 크게 터져도 덜 흔들림.</td><td><a href="#w-median">③ 그림</a>, <a href="#p2">문제 2</a>·<a href="#p3">3</a></td></tr>
+<tr id="w-share2"><td>비중(%)</td><td><span class="lv b1" style="margin:0">기초</span></td><td>전체를 100으로 놓고 그중 얼마인지.</td><td><a href="#w-share">④ 그림</a>, <a href="#p1">문제 1</a>·<a href="#p6">6</a></td></tr>
+<tr id="w-corr2"><td>상관</td><td><span class="lv b1" style="margin:0">기초</span></td><td>두 숫자가 같이 오르내리는 정도(-1~1). 원인이라는 뜻은 아님.</td><td><a href="#w-corr">⑤ 그림</a>, <a href="#p4">문제 4</a>·<a href="#p7">7</a></td></tr>
+<tr id="w-route"><td>유입경로</td><td><span class="lv b1" style="margin:0">기초</span></td><td>블로그에 들어오기 직전에 있던 곳(네이버 검색, 이웃 새 글, Google 등).</td><td><a href="#p6">문제 6</a></td></tr>
+<tr id="w-query"><td>검색 유입어</td><td><span class="lv b1" style="margin:0">기초</span></td><td>학부모가 검색창에 쳐서 우리 글로 들어온 말.</td><td><a href="#p1">문제 1</a></td></tr>
+<tr id="w-brand"><td>브랜드 검색 · 탐색 검색</td><td><span class="lv b1" style="margin:0">기초</span></td><td>이름을 알고 찾는 검색("백마명인") · 학원을 고르는 중인 검색("일산 국어학원").</td><td><a href="#p1">문제 1</a></td></tr>
+<tr id="w-neighbor"><td>이웃 · 피드</td><td><span class="lv b1" style="margin:0">기초</span></td><td>우리 블로그를 구독(이웃 추가)한 사람에게 새 글이 뜨는 곳. 이미 아는 사람이 보는 통로.</td><td><a href="#p6">문제 6</a></td></tr>
+<tr id="w-conv"><td>전환</td><td><span class="lv b1" style="margin:0">기초</span></td><td>읽은 사람이 상담·등록 같은 다음 행동으로 넘어가는 것.</td><td><a href="#w-funnel">① 5단계</a>, <a href="#p8">문제 8</a></td></tr>
+<tr id="w-crank"><td>C-Rank</td><td><span class="lv b2" style="margin:0">원리</span></td><td>네이버가 블로그 전체를 보고 "이 주제를 꾸준히, 깊게 다루는 출처인가"를 매기는 방식.</td><td><a href="#naver">2단계</a>, <a href="#p2">문제 2</a>·<a href="#p4">4</a>·<a href="#p5">5</a></td></tr>
+<tr id="w-dia"><td>D.I.A.+</td><td><span class="lv b2" style="margin:0">원리</span></td><td>글 한 편이 검색한 사람에게 좋은 답인지(경험·충실·최신·의도) 보는 방식.</td><td><a href="#naver">2단계</a>, <a href="#p3">문제 3</a></td></tr>
+<tr id="w-smartblock"><td>스마트블록</td><td><span class="lv b2" style="margin:0">원리</span></td><td>검색 결과를 의도별 주제 묶음(예: "백석고 내신")으로 나눠 보여주는 방식.</td><td><a href="#naver">2단계</a>, <a href="#p1">문제 1</a></td></tr>
+<tr id="w-briefing"><td>AI 브리핑</td><td><span class="lv b2" style="margin:0">원리</span></td><td>검색 결과 맨 위에서 AI가 여러 글을 요약하고 출처 글을 링크하는 칸.</td><td><a href="#naver">2단계</a>, <a href="#p3">문제 3</a></td></tr>
+<tr id="w-similar"><td>유사문서</td><td><span class="lv b2" style="margin:0">원리</span></td><td>거의 같은 글이 여러 편이면 대표 글만 보여주는 네이버의 정리 방식.</td><td><a href="#naver">2단계</a>, <a href="#p4">문제 4</a></td></tr>
+<tr id="w-seo"><td>SEO</td><td><span class="lv b2" style="margin:0">원리</span></td><td>검색 결과 목록에 뜨고 눌리게 다듬는 일.</td><td><a href="#w-lens">⑥ 그림</a></td></tr>
+<tr id="w-aeo"><td>AEO</td><td><span class="lv b2" style="margin:0">원리</span></td><td>질문의 답(AI 브리핑·답 칸)으로 뽑히게 다듬는 일.</td><td><a href="#w-lens">⑥ 그림</a>, <a href="#p3">문제 3</a></td></tr>
+<tr id="w-geo"><td>GEO</td><td><span class="lv b2" style="margin:0">원리</span></td><td>ChatGPT·구글 AI 같은 생성형 AI 답변에 출처로 인용되게 다듬는 일.</td><td><a href="#w-lens">⑥ 그림</a>, <a href="#p6">문제 6</a></td></tr>
+<tr id="w-place"><td>스마트플레이스</td><td><span class="lv b2" style="margin:0">원리</span></td><td>네이버 지도에 뜨는 학원 정보 페이지. 블로그와 다른 기준(유사도·인기도·거리·충실성)으로 순위가 정해짐.</td><td><a href="#naver">2단계 ⑥</a>, <a href="#p7">문제 7</a></td></tr>
+<tr id="w-category"><td>카테고리</td><td><span class="lv b4" style="margin:0">실행</span></td><td>블로그 글을 나눠 담는 폴더. 주제 집중(C-Rank)을 보여주는 틀.</td><td><a href="#p5">문제 5</a>, <a href="#how5">실행 5</a></td></tr>
+<tr id="w-hub"><td>허브글</td><td><span class="lv b4" style="margin:0">실행</span></td><td>한 학교의 글들을 표로 모아 링크한 목차 글.</td><td><a href="#p2">문제 2</a>, <a href="#how2">실행 2</a></td></tr>
+<tr id="w-alt"><td>대체텍스트</td><td><span class="lv b4" style="margin:0">실행</span></td><td>이미지에 붙이는 설명 글자. 검색과 AI가 이미지 내용을 알아보는 단서.</td><td><a href="#p3">문제 3</a>, <a href="#how3">실행 3</a></td></tr>
+<tr id="w-reserve"><td>예약 발행</td><td><span class="lv b4" style="margin:0">실행</span></td><td>글을 미리 써 두고 정한 날짜·시간에 자동으로 올리는 기능.</td><td><a href="#p4">문제 4</a>, <a href="#how4">실행 4</a></td></tr>
+<tr id="w-evergreen"><td>상시 정보글</td><td><span class="lv b4" style="margin:0">실행</span></td><td>시기가 지나도 계속 찾는 정보(등급컷·모의고사 일정)를 같은 주소에서 해마다 고쳐 쓰는 글.</td><td><a href="#p6">문제 6</a>, <a href="#how6">실행 6</a></td></tr>
+<tr id="w-utm"><td>링크 꼬리표(UTM)</td><td><span class="lv b4" style="margin:0">실행</span></td><td>링크 끝에 붙여 "어디서 눌렀는지" 알게 하는 표시. 예: ?utm_source=blog</td><td><a href="#p8">문제 8</a>, <a href="#how8">실행 8</a></td></tr>
+<tr id="w-advisor"><td>서치어드바이저 · 서치콘솔</td><td><span class="lv b4" style="margin:0">실행</span></td><td>네이버·구글이 사이트의 노출·클릭 수를 알려주는 무료 관리 도구(티스토리·홈페이지용).</td><td><a href="#actions">실행표</a></td></tr>
+<tr id="w-term"><td>단기 · 장기</td><td><span class="lv b4" style="margin:0">실행</span></td><td>단기 = 바로~4주 안에 끝낼 일, 장기 = 분기~1년에 걸쳐 쌓을 일.</td><td><a href="#roadmap">로드맵</a></td></tr>
+</tbody></table></div>
+</div>
+</section>
+
+<section id="naver">
+<h2>먼저, 네이버는 어떻게 글을 골라 보여주나<span class="lv b2">2단계 원리</span></h2>
+<p>학부모가 네이버에 무언가를 검색하면, 네이버는 아래 순서로 보여줄 글을 고릅니다. 해결책 8개는 모두 이 단계 가운데 하나를 겨냥합니다. 단계별 이름과 원리는 네이버가 공식 블로그·고객센터·발표에서 밝힌 설명을 바탕으로 정리했고, 점수 계산식과 비중은 공개되지 않았습니다.</p>
+<div class="card" id="c-pipeline" data-embeddable="">
+<div class="flow">
+ <div class="st"><b>① 검색어의 의도 읽기</b>스마트블록·D.I.A.+<br><span class="muted">"백석고 수학" = 내신 정보를 찾는 학부모</span></div><div class="ar">→</div>
+ <div class="st"><b>② 믿을 만한 출처인가</b>C-Rank<br><span class="muted">이 블로그가 그 주제를 꾸준히, 깊게 다뤘나</span></div><div class="ar">→</div>
+ <div class="st"><b>③ 이 글이 좋은 답인가</b>D.I.A.+<br><span class="muted">경험·정보 충실·최신·의도 일치</span></div><div class="ar">→</div>
+ <div class="st"><b>④ 묶어서 보여주기</b>스마트블록<br><span class="muted">의도별 블록 안에 글 배치</span></div><div class="ar">→</div>
+ <div class="st"><b>⑤ AI가 요약·인용</b>AI 브리핑<br><span class="muted">본문 글자를 읽어 답하고 출처 표시</span></div>
+</div>
+<p class="muted" style="margin-top:10px">지도·플레이스 검색은 별도 기준(⑥)으로 움직입니다.</p>
+</div>
+<div class="mech">
+ <div class="card"><span class="tag l">C-Rank · 출처의 신뢰도</span>
+ <p>글 한 편이 아니라 <b>블로그(작성자) 전체</b>를 봅니다. 네이버가 공식 블로그에서 설명한 세 가지 축은 다음과 같습니다.</p>
+ <ul><li><b>맥락(Context)</b>: 한 주제에 얼마나 집중하는가. 입시·내신 글 사이에 행사 홍보가 섞일수록 주제가 흐려집니다.</li>
+ <li><b>내용(Content)</b>: 글의 정보가 얼마나 충실한가</li>
+ <li><b>연결(Chain)</b>: 글이 읽히고 공감·공유·재방문으로 이어지는가</li></ul>
+ <p>그래서 한 번에 몰아 쓰기보다 <b>같은 주제를 꾸준히</b> 쓰고, 글끼리 링크로 엮는 블로그가 유리합니다.</p>
+ <p class="muted">이 원리로 설명되는 것: 문제 2(허브글), 4(꾸준한 발행), 5(카테고리·주제 집중)</p></div>
+ <div class="card"><span class="tag l">D.I.A.+ · 문서 자체의 품질</span>
+ <p>출처와 별개로 <b>이 글 한 편</b>이 검색한 사람에게 좋은 답인지 봅니다. 네이버가 밝힌 판단 요소는 주제와의 적합도, <b>직접 경험</b>했는지, 정보가 <b>충실한지</b>, 글이 <b>최신</b>인지, 검색 <b>의도</b>(예: "가격"이 들어간 검색엔 가격 정보)와 맞는지입니다.</p>
+ <p>시험분석에 실제 문항 번호, 배점, 등급컷, "우리 학생들이 어디서 틀렸나" 같은 <b>현장 경험</b>이 글자로 있으면 이 점수가 오릅니다. 이미지 속 글자는 이 판단에 잘 쓰이지 않습니다.</p>
+ <p class="muted">이 원리로 설명되는 것: 문제 2(구체 정보), 3(글자로), 6(최신 갱신)</p></div>
+ <div class="card"><span class="tag l">스마트블록 · 의도별 묶음</span>
+ <p>예전처럼 "블로그 탭 1~10위"가 아니라, 검색어를 여러 의도로 나눠 <b>주제별 블록</b>으로 보여줍니다. 예를 들어 "백석고"를 검색하면 "백석고 내신", "백석고 학원", "백석고 입결" 같은 블록이 따로 뜰 수 있습니다.</p>
+ <p>그래서 글이 <b>어느 블록에 들어갈지 제목과 첫 문단에서 분명해야</b> 합니다. "▶문재경T 백석고1_1학기 기말고사 수학 완벽분석!!"보다 "[백석고 수학 내신] 2026 백석고1 1학기 기말고사 수학 분석"이 블록 주제와 정확히 맞습니다.</p>
+ <p class="muted">이 원리로 설명되는 것: 문제 1(검색어 제목), 2(학교 허브)</p></div>
+ <div class="card"><span class="tag l">AI 브리핑 · 요약과 인용</span>
+ <p>검색 결과 맨 위에서 AI가 여러 글을 읽고 <b>답을 요약하며 출처 글을 링크</b>합니다. 네이버 발표(2026-05)에 따르면 AI 브리핑이 인용한 콘텐츠의 <b>70%가 블로그·카페 같은 사용자 글</b>이었습니다(2026년 1월 기준). 블로그 프로필에서 인용 통계를 볼 수 있고, 인용 횟수는 우수 창작자 선정(네이버 메이트)에도 쓰입니다. 네이버는 인용 수뿐 아니라 품질·신뢰도와 작성자의 활동 패턴이 정상인지도 함께 본다고 밝혔습니다.</p>
+ <p>AI는 <b>본문 글자</b>를 읽으므로, 3줄 요약·질문형 소제목·Q&amp;A·글자 표가 있는 글이 인용되기 쉽습니다.</p>
+ <p class="muted">이 원리로 설명되는 것: 문제 3(요약·Q&amp;A), 6(정보글), AEO·GEO 전반</p></div>
+ <div class="card"><span class="tag l">유사문서 · 반복 글</span>
+ <p>네이버는 내용과 형식이 거의 같은 글이 반복되면 대표 글만 보여주고 나머지는 덜 보여주는 방향으로 검색 품질을 관리합니다. 키워드를 반복 나열하거나 다른 곳의 글을 그대로 옮긴 글도 신뢰도를 낮춥니다.</p>
+ <p>하루 19편처럼 같은 틀의 "○○고 분석"을 한꺼번에 올리면, 서로 비슷한 글끼리 경쟁해 일부만 노출될 수 있습니다. 티스토리에 옮길 때도 <b>복사가 아니라 다시 써야</b> 하는 이유입니다.</p>
+ <p class="muted">이 원리로 설명되는 것: 문제 4(나눠 올리기), 6(티스토리 재작성)</p></div>
+ <div class="card"><span class="tag l">⑥ 플레이스 순위 · 지도 검색</span>
+ <p>지도·플레이스 결과는 블로그와 다른 기준으로 정해집니다. 네이버 고객센터 안내 기준으로 정리하면 네 가지입니다.</p>
+ <ul><li><b>유사도(적합도)</b>: 검색어와 업체 정보·리뷰의 관련성. 업체 설명과 키워드에 "백석고", "내신"이 있어야 그 검색에 걸립니다.</li>
+ <li><b>인기도</b>: 업체가 얼마나 언급되고(블로그 글 등), 사진이 많고, 클릭되는가</li>
+ <li><b>거리</b>: 검색하는 사람의 위치</li>
+ <li><b>정보의 충실성</b>: 영업시간·전화·사진 등이 실제와 맞고 채워져 있는가</li></ul>
+ <p>블로그 글에 지도를 붙이고 학원 이름을 정확히 쓰면 <b>언급·클릭</b>이 플레이스로 이어집니다. 단, 대가성 리뷰·허위 예약은 금지이며(2026-01-28 공지) 한 번만 적발돼도 업체 단위 제재를 받을 수 있습니다.</p>
+ <p class="muted">이 원리로 설명되는 것: 문제 7</p></div>
+</div>
+</section>
+
+<section id="kw">
+<h2>키워드는 어떻게 작동하나<span class="lv b2">2단계 원리</span></h2>
+<p>키워드(검색어)는 <b>학부모 머릿속 질문이 검색창에 찍힌 말</b>입니다. 블로그 글은 이 말과 맞아야 학부모 앞에 나타납니다. 아래 다섯 그림은 "학부모가 친 말"이 "우리 글"과 만나기까지의 과정을 순서대로 보여줍니다.</p>
+
+<div class="card" id="kw-flow">
+<h3>① 검색어 하나가 결과가 되기까지</h3>
+<div class="flow">
+ <div class="st"><b>1. 질문</b><span class="muted">"우리 애 학교 기말, 어려웠다던데?"</span></div><div class="ar">→</div>
+ <div class="st"><b>2. 검색어</b>"백석고 기말 수학"<br><span class="muted">질문이 짧은 단어로 바뀜</span></div><div class="ar">→</div>
+ <div class="st"><b>3. 뜻 풀기</b><span class="muted">단어 쪼개기, 띄어쓰기·비슷한 말 묶기, 의도 판단(= 내신 정보)</span></div><div class="ar">→</div>
+ <div class="st"><b>4. 후보 찾기</b><span class="muted">제목·본문·표·태그·이미지 설명에 그 단어가 글자로 있는 글</span></div><div class="ar">→</div>
+ <div class="st"><b>5. 순서 정하기</b><span class="muted">출처 신뢰(C-Rank) + 글 품질(D.I.A.+) + 최신</span></div><div class="ar">→</div>
+ <div class="st"><b>6. 보여주기</b><span class="muted">스마트블록·AI 브리핑·플레이스에 배치</span></div>
+</div>
+<p class="muted" style="margin-top:10px">⑦ 학부모가 누르고, 오래 읽고, 다른 글로 넘어가는 반응이 다시 5번(순서)에 반영됩니다. 그래서 키워드는 "넣는 것"으로 끝나지 않고 "읽히는 것"까지 이어져야 합니다.</p>
+<p class="muted">4번이 핵심입니다. 이미지 속 글자는 후보 찾기에 잘 쓰이지 않습니다. 시험분석의 숫자가 이미지에만 있으면 그 글은 후보 명단에 오르기 어렵습니다(문제 3).</p>
+</div>
+
+<div class="card" id="kw-types" style="margin-top:var(--cds-gap-md)">
+<h3>② 키워드의 네 종류: 누가 치고, 우리는 얼마나 잡고 있나</h3>
+<p>같은 "검색"이라도 치는 사람이 다릅니다. 막대는 6개월 동안 우리 블로그로 들어온 검색어의 비중입니다(Creator Advisor 월 상위 100개 기준).</p>
+<div class="ktypes">
+ <div class="kt"><div class="kbar"><i style="height:100%;background:#9aa7bd"></i></div><b>브랜드</b><span class="big">63.6%</span><span class="ex">백마명인학원, 김정연국어, 백난영</span><span class="who">이미 우리를 아는 학부모</span><span class="tag p" style="margin-top:6px">경쟁 거의 없음 · 새 학부모 아님</span></div>
+ <div class="kt"><div class="kbar"><i style="height:40%;background:#3156a5"></i></div><b>학교·과목</b><span class="big">25.6%</span><span class="ex">백석고, 백석고 수학, 저현고</span><span class="who">내신 정보를 찾는 학부모(아직 우리를 모를 수 있음)</span><span class="tag s" style="margin-top:6px">경쟁 중간 · 가장 큰 기회</span></div>
+ <div class="kt"><div class="kbar"><i style="height:11.6%;background:#2b7a4b"></i></div><b>정보·시즌</b><span class="big">7.4%</span><span class="ex">모의고사 등급컷, 서바이벌 프로 일정</span><span class="who">시기마다 몰리는 정보 수요</span><span class="tag s" style="margin-top:6px">시즌마다 폭발 · 오래 읽힘</span></div>
+ <div class="kt"><div class="kbar"><i style="height:5.2%;background:#b0622a"></i></div><b>지역·탐색</b><span class="big">3.3%</span><span class="ex">일산 윈터스쿨, 백마 국어학원</span><span class="who">학원을 고르는 중인 학부모</span><span class="tag p" style="margin-top:6px">경쟁 큼 · 상담에 가장 가까움</span></div>
+</div>
+<p class="muted" style="margin-top:8px">브랜드 = 학원 이름 37.7% + 강사 25.8%. 정보·시즌 = 입시·학습 정보 3.9% + 모의고사·등급컷 3.5%. 목표는 오른쪽 세 칸을 키우는 것입니다.</p>
+</div>
+
+<div class="pair">
+ <div class="card" id="kw-tail">
+ <h3>③ 짧은 키워드 vs 긴 키워드</h3>
+ <div class="mini"><svg viewBox="0 0 440 210" role="img" aria-label="검색량과 구체성">
+  <path d="M30 20 C 80 150, 160 175, 420 182" fill="none" stroke="#3156a5" stroke-width="3"></path>
+  <path d="M30 20 C 80 150, 160 175, 420 182 L420 190 L30 190 Z" fill="#3156a5" fill-opacity=".08"></path>
+  <line x1="30" y1="190" x2="420" y2="190" stroke="currentColor" stroke-opacity=".3"></line>
+  <circle cx="44" cy="52" r="6" fill="#b0622a"></circle><text x="56" y="44" class="k">일산 수학학원</text><text x="56" y="58">검색 많음 · 학원 수백 곳이 경쟁</text>
+  <circle cx="150" cy="160" r="6" fill="#3156a5"></circle><text x="140" y="138" class="k">백석고 수학 내신</text><text x="140" y="152">중간 · 경쟁 적음</text>
+  <circle cx="330" cy="180" r="6" fill="#2b7a4b"></circle><text x="236" y="120" class="k">백석고1 2학기 기말 수학 분석</text><text x="236" y="134">검색 적음 · 경쟁 거의 없음</text><text x="236" y="148">찾는 사람 = 딱 우리 대상</text>
+  <text x="30" y="206">짧고 넓은 말</text><text x="420" y="206" text-anchor="end">길고 구체적인 말</text>
+ </svg></div>
+ <p>짧은 말은 검색이 많지만 경쟁이 커서 작은 블로그가 위에 뜨기 어렵습니다. 긴 말은 하나하나의 검색은 적어도 <b>경쟁이 거의 없고 찾는 사람이 정확히 우리 대상</b>입니다. 학교 8곳 × 학년 3개 × 과목 5개 × 시험 4번이면 긴 키워드만 480개입니다.</p>
+ <p class="muted">순서: 긴 키워드로 학교별 신뢰를 쌓고(문제 2) → 그 힘으로 "일산 ○○학원" 같은 짧은 키워드에 도전(문제 1).</p>
+ </div>
+ <div class="card" id="kw-place">
+ <h3>④ 글 안에서 키워드를 두는 자리</h3>
+ <div class="mock" style="font-size:12.5px">
+  <div class="hi"><b>❶ 제목 맨 앞</b> [백석고 수학 내신] 2026 백석고1 2학기 기말고사 수학 분석 | 서술형 40% · 문재경T</div>
+  <div style="margin-top:6px"><b>❷ 첫 3줄 요약</b> 백석고1 2학기 기말 수학은 서술형이 40%로 늘었고…</div>
+  <div class="ln" style="width:85%"></div>
+  <div><b>❸ 질문형 소제목</b> 백석고 기말 수학, 어디서 틀렸나요?</div>
+  <div style="margin:6px 0;border:1px solid var(--color-border-line);border-radius:6px;padding:4px 6px"><b>❹ 글자 표</b> 영역 | 문항 수 | 배점</div>
+  <div><b>❺ 이미지 대체텍스트</b> "백석고1 2학기 기말 수학 문항 구성표"</div>
+  <div style="margin-top:6px"><b>❻ Q&amp;A</b> · <b>❼ 태그</b> #백석고 #백석고수학 · <b>❽ 허브글 링크</b> "백석고 내신 총정리"</div>
+ </div>
+ <p>❶❷가 가장 중요합니다. 네이버가 "이 글이 무엇에 대한 글인가"를 가장 먼저 판단하는 곳입니다. 나머지는 같은 말을 <b>자연스럽게 다른 형태로</b> 받쳐 줍니다(학교 이름, 학년, 시험 이름, 과목).</p>
+ </div>
+</div>
+
+<div class="pair">
+ <div class="card prob" id="kw-dont">
+ <span class="tag p">하지 말 것</span>
+ <ul>
+ <li><b>같은 말 반복 나열</b>("백석고 수학 백석고 수학학원 백석고 수학 과외…"): 네이버는 키워드를 억지로 반복한 글의 신뢰도를 낮춥니다.</li>
+ <li><b>같은 키워드로 비슷한 글 여러 편</b>: 우리 글끼리 경쟁하고, 유사문서로 묶여 대표 글만 보입니다. 같은 반 홍보 3편보다 1편.</li>
+ <li><b>상관없는 인기 키워드 끼워 넣기</b>("수능 만점자" 등): 의도 불일치로 D.I.A.+ 판단에 불리하고, 들어온 사람도 바로 나갑니다.</li>
+ <li><b>제목 앞 기호·이모지·강사명</b>: 검색어와 제목 앞부분이 어긋납니다.</li>
+ </ul></div>
+ <div class="card sol" id="kw-find">
+ <span class="tag s">키워드 찾는 곳(무료)</span>
+ <ul>
+ <li><b>크리에이터 어드바이저 &gt; 유입분석 &gt; 검색 유입어</b>: 이미 우리에게 들어온 말. 월 1회.</li>
+ <li><b>네이버 검색창 자동완성·연관검색어</b>: "백석고"를 치면 따라 나오는 말이 학부모가 실제로 붙여 치는 말.</li>
+ <li><b>검색 결과의 스마트블록 제목</b>: 네이버가 그 검색어를 어떤 의도들로 나눴는지 보여줌.</li>
+ <li><b>네이버 데이터랩 &gt; 검색어트렌드</b>: "기말고사", "윈터스쿨"이 몇 월에 오르는지(시기 결정).</li>
+ <li><b>네이버 검색광고 &gt; 키워드 도구</b>: 월간 검색 수 확인(광고주 계정 필요, 조회는 무료).</li>
+ </ul></div>
+</div>
+
+<div class="card" id="kw-ours" style="margin-top:var(--cds-gap-md)">
+<h3>⑤ 우리 데이터로 본 키워드 처방</h3>
+<div class="tw"><table><thead><tr><th>지금 들어오는 말(실제)</th><th>뜻</th><th>할 일</th><th>실행 순위</th></tr></thead><tbody>
+<tr><td>백마명인학원 / 백마 명인학원 / 백마 명인 학원 / 대치명인 백마</td><td>같은 학원을 다섯 가지로 부름</td><td>정식 표기 통일, 플레이스와 같게</td><td><a href="#f17">지금 17</a></td></tr>
+<tr><td>백석고 · 백석고 수학 · 백석고 국어</td><td>학교 수요 1위, 학교명만 치는 경우가 많음</td><td>학교 허브글 + 제목 맨 앞 [백석고 ○○ 내신]</td><td><a href="#f4">지금 4</a>·<a href="#f12">12</a></td></tr>
+<tr><td>서바이벌 프로 일정, 모의고사 등급컷</td><td>시즌 정보 수요</td><td>같은 주소 상시 정보글</td><td><a href="#f9">지금 9</a>, <a href="#m6">관리 6</a></td></tr>
+<tr><td>일산 윈터스쿨, 백마 국어학원</td><td>학원을 고르는 중(새 학부모)</td><td>지역 탐색 글</td><td><a href="#f8">지금 8</a>·<a href="#f16">16</a></td></tr>
+<tr><td>김정연국어, 백난영, 수능영어 조원용</td><td>강사 이름 = 과목 브랜드</td><td>강사 브랜드관에서 학교 글로 연결</td><td><a href="#f18">지금 18</a></td></tr>
+</tbody></table></div>
+</div>
+</section>
+
+<section id="answer-first">
+<h2>글쓰기 방법: 첫 문단에서 답부터 하기<span class="lv b4">실행 · 글쓰기</span></h2>
+<p>학부모가 검색창에 친 말은 사실 <b>질문</b>입니다. 그래서 글의 첫 문단은 인사가 아니라 <b>그 질문에 대한 답</b>이어야 합니다. 답을 먼저 말하고, 그다음에 이유와 사례를 붙이는 방식입니다. 이렇게 쓰면 AI 브리핑이 우리 글의 첫 문장을 답으로 가져가기 쉽습니다(AEO).</p>
+
+<div class="pair">
+<div class="card" id="af-pyr">
+<h3>① 글의 순서: 위가 가장 중요</h3>
+<div class="pyr">
+ <div style="width:100%;background:#2b7a4b">1. 답 (첫 문단 2~3문장)<span>질문에 바로 답. 검색어를 첫 문장에 그대로</span></div>
+ <div style="width:86%;background:#3a8a5b">2. 근거<span>숫자·표·시험 자료</span></div>
+ <div style="width:72%;background:#5a9d76">3. 사례·설명<span>문항 예시, 학생들이 틀린 곳</span></div>
+ <div style="width:58%;background:#83b597">4. 다음 행동<span>대비 방법, 관련 글, 상담 안내</span></div>
+</div>
+<p class="muted" style="margin-top:8px">신문 기사와 같은 순서입니다. 첫 문단만 읽고 떠나도 답은 얻어 가게 씁니다.</p>
+</div>
+<div class="card" id="af-why">
+<h3>② 왜 첫 문단인가: 네이버가 이렇게 작동해서</h3>
+<ul>
+<li><b>AI 브리핑</b>은 여러 글에서 질문과 가장 가까운 문장을 골라 요약하고 출처를 붙입니다. 답이 첫 문단에 분명하게 있으면 그 문장이 뽑히기 쉽습니다.</li>
+<li><b>D.I.A.+</b>는 검색 의도와 맞는 글을 좋은 답으로 봅니다. 첫 문단이 의도에 바로 답하면 "이 글이 무엇에 대한 글인지"가 분명해집니다.</li>
+<li>휴대폰(조회의 72%)에서는 첫 화면에 3~4줄만 보입니다. 인사말로 그 자리를 쓰면 학부모가 답을 보기 전에 나갑니다.</li>
+</ul>
+<div class="why"><b class="h">우리 블로그에서 실제로 본 것(12/17 검색 화면 캡처)</b>"고국고 영어" 검색에서는 진교영T 12/11 글의 <b>첫 문장이 그대로</b> AI 브리핑에 인용됐습니다. 반대로 "정발고 수학" 글은 본문이 주소 안내뿐이고 내용이 이미지에 있어, 다른 글의 문장이 대신 쓰였습니다.</div>
+</div>
+</div>
+
+<div class="card" id="af-ex" style="margin-top:var(--cds-gap-md)">
+<h3>③ 전과 후 예시</h3>
+<p class="muted">[ ] 안은 글마다 실제 자료로 채우는 칸입니다. 숫자를 지어내지 말고 강사 자료에서 옮깁니다.</p>
+<div class="afx">
+ <div class="afx-h">겨울방학 안내 글 (탐색 검색: "예비고1 겨울방학 영어")</div>
+ <div class="ba"><div class="ba-c bef"><span class="rh">기존 방식</span>안녕하세요. 어느덧 겨울방학이 다가오고 있습니다. 많은 학부모님께서 예비 고1 영어 학습에 대해 궁금해하시는데요…</div><div class="ba-ar">→</div><div class="ba-c aft"><span class="rh">첫 문단에서 답하기</span>예비 고1 겨울방학 영어 학습에서는 어휘력, 구문 분석, 독해력, 학교 내신 유형 적응을 우선적으로 준비하는 것이 좋습니다. 학생의 현재 수준에 따라 구체적인 학습 비중은 달라질 수 있습니다.</div></div>
+ <p class="muted">그다음 소제목: "어휘는 어느 수준까지 해야 하나요?" → "구문 분석은 왜 먼저인가요?" → "백석고·백신고 내신 유형은 어떻게 다른가요?" → 겨울 수업 안내</p>
+</div>
+<div class="afx">
+ <div class="afx-h">시험분석 글 (학교·과목 검색: "백석고 기말 수학")</div>
+ <div class="ba"><div class="ba-c bef"><span class="rh">기존 방식</span>안녕하세요 ○○T입니다. 이번 기말고사도 학생들 정말 고생 많았는데요. 그럼 백석고1 기말 분석 시작하겠습니다! (이후 분석표 이미지 5장)</div><div class="ba-ar">→</div><div class="ba-c aft"><span class="rh">첫 문단에서 답하기</span>2026 백석고1 2학기 기말 수학은 [지난 중간고사보다 어려웠고], [서술형 ○문항·○점]이 등급을 갈랐습니다. 특히 [단원명] 문항에서 점수 차이가 컸습니다. 다음 시험은 [핵심 대비 한 줄]이 가장 중요합니다.</div></div>
+ <p class="muted">그다음: 문항 구성 표(글자) → "어디서 많이 틀렸나요?" → "다음 시험은 어떻게 준비하나요?" → 백석고 내신 총정리 링크·지도</p>
+</div>
+<div class="afx">
+ <div class="afx-h">상시 정보글 (정보 검색: "모의고사 등급컷")</div>
+ <div class="ba"><div class="ba-c bef"><span class="rh">기존 방식</span>오늘은 많은 분들이 궁금해하시는 등급컷에 대해 알아보려고 합니다~</div><div class="ba-ar">→</div><div class="ba-c aft"><span class="rh">첫 문단에서 답하기</span>[시험명] 국어 1등급 컷은 [원점수 ○점], 수학은 [○점], 영어는 절대평가라 90점 이상이 1등급입니다. 아래 표는 [출처: 평가원/교육청] 발표 기준이며 [날짜]에 업데이트했습니다.</div></div>
+</div>
+<div class="afx">
+ <div class="afx-h">지역 탐색 글 (탐색 검색: "일산 영어학원")</div>
+ <div class="ba"><div class="ba-c bef"><span class="rh">기존 방식</span>일산 백마 최고의 영어학원! 대치명인 백마캠퍼스를 소개합니다 ★</div><div class="ba-ar">→</div><div class="ba-c aft"><span class="rh">첫 문단에서 답하기</span>일산에서 고등 영어학원을 고를 때는 아이가 다니는 학교의 내신 유형을 분석해 주는지, 수준별 반이 나뉘는지, 시험 뒤 분석 자료를 공개하는지를 먼저 확인하는 것이 좋습니다. 아래에서 다섯 가지 기준을 하나씩 설명합니다.</div></div>
+ <p class="muted">학원 소개는 맨 마지막 1/3에 짧게. 첫 문단에 학원 자랑을 넣으면 질문의 답이 아니라 광고로 읽힙니다.</p>
+</div>
+</div>
+
+<div class="pair">
+<div class="card sol" id="af-rules">
+<span class="tag s">첫 문단 쓰는 규칙 6가지</span>
+<ol>
+<li><b>첫 문장 주어 = 검색어.</b> "백석고1 2학기 기말 수학은…", "예비 고1 겨울방학 영어 학습에서는…"</li>
+<li><b>2~3문장 안에 답을 끝낸다.</b> 길어지면 AI가 잘라 쓰기 어렵습니다.</li>
+<li><b>구체적인 말 하나 이상:</b> 숫자, 단원 이름, 문항 수, 날짜.</li>
+<li><b>조건 한 줄:</b> "학생 수준에 따라 달라질 수 있습니다"처럼 무리한 단정을 피합니다(신뢰).</li>
+<li><b>인사·날씨·홍보는 뒤로.</b> 인사는 생략하거나 맨 끝에.</li>
+<li><b>그다음 소제목은 질문형.</b> 학부모가 이어서 궁금해할 질문 순서대로.</li>
+</ol>
+</div>
+<div class="card" id="af-check">
+<span class="tag l">발행 전 30초 점검</span>
+<ul class="cklist">
+<li>첫 문장만 읽어도 질문의 답이 되나?</li>
+<li>첫 문장에 학교·학년·과목(또는 검색어)이 그대로 있나?</li>
+<li>첫 문단에 숫자나 구체적인 말이 하나 이상 있나?</li>
+<li>첫 문단이 이미지가 아니라 글자인가?</li>
+<li>"최고·1등" 같은 과장 없이 조건 한 줄이 있나?</li>
+</ul>
+<p class="muted">관련: <a href="#sol3">해결 3 자세히</a> · <a href="#f5">지금 할 일 5(템플릿)</a> · <a href="#m10">관리 10(품질 체크리스트)</a> · <a href="#w-aeo">AEO 뜻</a></p>
+</div>
+</div>
+</section>
+
+<section id="p1">
+<h2><span class="no" style="display:inline-grid;margin-right:8px">1</span>새 학부모가 검색으로 들어오지 않습니다<span class="lv b3">3단계 진단</span></h2>
+<p class="pre">먼저 알아둘 말: <a href="#w-query">검색 유입어</a>, <a href="#w-brand">브랜드 검색·탐색 검색</a>, <a href="#w-share">비중(%)</a>, <a href="#w-smartblock">스마트블록</a></p>
+<div class="card" id="c-intent" data-embeddable="">
+<h3>블로그로 들어온 검색어, 무엇을 찾았나</h3>
+<p class="muted">6~11월 Creator Advisor 월별 상위 100개 검색어의 비중 합을 100으로 본 구성</p>
+<div class="chart" data-draw="intent" data-source="intent" style="min-height:220px"><svg height="190" role="img" aria-label="검색 유입어 의도별 비중 막대그래프"><g transform="translate(0,4)"><text x="89.46875" y="15" dy=".1em" text-anchor="end" style="fill: var(--color-fg);">학원 이름</text><rect x="97.46875" y="5" height="18" rx="3" width="800.53125" style="fill: rgb(59, 111, 212);"></rect><text class="vl" x="904" y="15" dy=".1em">37.7%</text></g><g transform="translate(0,34)"><text x="89.46875" y="15" dy=".1em" text-anchor="end" style="fill: var(--color-fg);">강사</text><rect x="97.46875" y="5" height="18" rx="3" width="547.8436671087533" style="fill: rgb(59, 111, 212);"></rect><text class="vl" x="651.3124171087533" y="15" dy=".1em">25.8%</text></g><g transform="translate(0,64)"><text x="89.46875" y="15" dy=".1em" text-anchor="end" style="fill: var(--color-fg);">학교</text><rect x="97.46875" y="5" height="18" rx="3" width="543.5968169761273" style="fill: rgb(59, 111, 212);"></rect><text class="vl" x="647.0655669761273" y="15" dy=".1em">25.6%</text></g><g transform="translate(0,94)"><text x="89.46875" y="15" dy=".1em" text-anchor="end" style="fill: var(--color-fg);">입시·학습 정보</text><rect x="97.46875" y="5" height="18" rx="3" width="82.81357758620689" style="fill: rgb(59, 111, 212);"></rect><text class="vl" x="186.2823275862069" y="15" dy=".1em">3.9%</text></g><g transform="translate(0,124)"><text x="89.46875" y="15" dy=".1em" text-anchor="end" style="fill: var(--color-fg);">모의고사·등급컷</text><rect x="97.46875" y="5" height="18" rx="3" width="74.3198773209549" style="fill: rgb(59, 111, 212);"></rect><text class="vl" x="177.7886273209549" y="15" dy=".1em">3.5%</text></g><g transform="translate(0,154)"><text x="89.46875" y="15" dy=".1em" text-anchor="end" style="fill: var(--color-fg);">지역·특강 탐색</text><rect x="97.46875" y="5" height="18" rx="3" width="70.07302718832891" style="fill: var(--cds-chart-status-critical);"></rect><text class="vl" x="173.54177718832892" y="15" dy=".1em">3.3%</text></g></svg></div>
+</div>
+<div class="pair">
+ <div class="card prob"><span class="tag p">문제 1</span>
+ <p>들어온 검색어의 <b data-draw="kpi" data-k="brand_teacher" data-source="kpi" data-field="value" data-where="key=brand_teacher">63.6</b>%가 "백마명인학원", "김정연국어"처럼 <b>학원이나 강사 이름</b>입니다. 이미 우리를 아는 학부모가 확인하러 들어온 것입니다.</p>
+ <p>반대로 "일산 윈터스쿨", "백마 국어학원"처럼 <b>학원을 찾는 중인 학부모</b>의 검색어는 <b data-draw="kpi" data-k="discovery" data-source="kpi" data-field="value" data-where="key=discovery">3.3</b>%뿐입니다. 블로그가 새 학부모를 데려오는 입구 역할을 거의 못 하고 있습니다.</p>
+ <p class="muted">학교 이름 검색(25.6%)은 대부분 "백석고", "한민고"처럼 학교명만 친 것이라, 내신 정보를 찾는 학부모가 우리 글에 닿을 여지가 큽니다.</p></div>
+ <div class="card sol"><span class="tag s">해결 1</span>
+ <p><b>"학교+학년+과목+시험" 검색어를 제목 맨 앞에 두는 글</b>과 <b>"일산·백마+과목+학원" 지역 글</b>을 따로 만듭니다.</p>
+ <ul><li>제목 공식: <code>[백석고 수학 내신] 2026 백석고1 2학기 기말고사 수학 분석 | 핵심 숫자 · 강사T</code></li>
+ <li>지역 글 예: "일산 백마 영어학원 고르는 법: 학교별 내신 대비 기준 5가지"</li>
+ <li>본문 첫 3줄에 학교·학년·시험·결론 숫자를 글자로</li></ul>
+ <div class="why"><b class="h">네이버가 이렇게 작동해서</b>네이버 통합검색은 검색어의 의도(예: "백석고 수학" = 내신 정보를 찾는 사람)에 맞춰 결과를 블록으로 묶어 보여주는 <b>스마트블록</b> 방식입니다. 제목과 본문이 그 의도를 정확히 담은 글이 블록에 들어갑니다. 학원 이름을 모르는 학부모는 학원 이름으로 검색하지 않으니, 그들이 실제로 치는 단어로 써야 만납니다.</div>
+ <div class="lens"><span>SEO: 학교·학년·과목 키워드</span><span>AEO: "백석고 기말 어려웠나요?" 질문형 소제목</span><span>GEO: 숫자·출처가 분명한 문장</span></div></div>
+</div>
+<div class="term" id="term1"><div class="card tshort"><span class="tag s">해결 1 · 단기 (바로~4주)</span><ul><li>이번 기말 분석 제목을 전부 "[학교 과목 내신] 학교+학년 학기 시험 과목 분석" 공식으로</li><li>지역 글 2편: "일산 백마 국어학원 고르는 법", "일산 백마 영어학원 고르는 법"</li><li>조회 상위 시험분석 10편 제목 다시 쓰기(내용 유지, 제목만)</li></ul></div><div class="card tlong"><span class="tag l">해결 1 · 장기 (분기~1년)</span><ul><li>분기마다 검색어 지도 갱신: 서치어드바이저·Creator Advisor 검색어로 학교×학년×과목 표 새로 그리기</li><li>국·영·수·과·사 과목별 지역 글 5편을 상시 운영하고 시즌마다 갱신</li><li>목표(제안): "학원 이름이 아닌" 검색어 비중 36% → 1년 뒤 50%</li></ul></div></div>
+<p class="muted" style="margin-top:8px"><a href="#how1">→ 해결 1을 어느 플랫폼에서 어떻게 하는지 보기</a> · <a href="#naver">네이버 작동 원리 보기</a></p>
+<details class="sd" id="sol1" open=""><summary>해결 1 자세히 보기: 전과 후, 목표 숫자, 순서, 흔한 실수</summary>
+<div class="sd-b">
+<div class="ba"><div class="ba-c bef"><span class="rh">지금(전)</span>▶문재경T 백석고1_2학기 기말고사 수학 완벽분석!!</div><div class="ba-ar">→</div><div class="ba-c aft"><span class="rh">바꾼 뒤(후)</span>[백석고 수학 내신] 2026 백석고1 2학기 기말고사 수학 분석 | 서술형 40% · 문재경T</div></div>
+<p class="sd-why"><b>왜 이렇게 바꾸나:</b> 학부모는 "백석고 수학"으로 검색합니다. 바뀐 제목은 그 말이 맨 앞에 있고, 학년·학기·시험이 모두 글자로 있어 스마트블록 "백석고 내신" 묶음에 들어갈 조건을 갖춥니다. 강사 이름은 뒤로 옮겨 강사 검색도 계속 잡힙니다.</p>
+<div class="sd-g">
+ <div><span class="rh">목표 숫자(제안)</span><div class="tw" style="margin-top:4px"><table class="sd-t"><thead><tr><th>지표</th><th>지금</th><th>4주 뒤</th><th>분기 뒤</th></tr></thead><tbody><tr><td>탐색 검색 비중</td><td class="n">3.3%</td><td class="n">5%</td><td class="n">8~10%</td></tr><tr><td>학교·과목 검색 비중</td><td class="n">25.6%</td><td class="n">28%</td><td class="n">35%</td></tr></tbody></table></div>
+ <p class="muted" style="margin-top:6px">담당·시간: 강사: 분석 자료 제출(30분) / 마케팅: 제목·첫 3줄 편집(글당 15분)</p></div>
+ <div><span class="rh">자세한 순서</span><ol><li>새로 쓸 글 시트 1~10위 학교·과목 확인</li><li>제목 공식에 학교·학년·학기·시험·과목 채우기</li><li>첫 3줄에 같은 말을 문장으로 한 번 더("백석고1 2학기 기말 수학은…")</li><li>지역 탐색 글 2편은 학교 허브글과 플레이스로 연결</li><li>4주 뒤 검색 유입어에서 학교·탐색 비중 확인</li></ol></div>
+</div>
+<div class="sd-g">
+ <div class="sd-mk"><span class="rh">흔한 실수</span><ul><li>제목에 학교 이름을 3번 넣기(반복 나열은 감점)</li><li>"일산 최고 수학학원"처럼 과장 표현</li><li>학교 이름 없이 강사 이름만 쓰기</li></ul></div>
+ <div><span class="rh">관련 실행 순위</span><div class="rm" style="margin-top:4px"><a class="pc" href="#f4">지금 4</a> <a class="pc" href="#f6">지금 6</a> <a class="pc" href="#f8">지금 8</a> <a class="pc" href="#f16">지금 16</a> <a class="pc" href="#m4">관리 4</a> <a class="pc" href="#m14">관리 14</a></div></div>
+</div>
+</div></details>
+</section>
+
+<section id="p2">
+<h2><span class="no" style="display:inline-grid;margin-right:8px">2</span>학교별 시험분석이 가장 덜 읽힙니다<span class="lv b3">3단계 진단</span></h2>
+<p class="pre">먼저 알아둘 말: <a href="#w-median">중앙값(가운데 값)</a>, <a href="#w-hub">허브글</a>, <a href="#w-crank">C-Rank</a></p>
+<div class="card" id="c-types" data-embeddable="">
+<h3>글 종류별 조회수(가운데 값)</h3>
+<p class="muted">11/30 이전에 올린 330편, 12/16 기준 누적 조회수. 막대 옆 괄호는 편수</p>
+<div class="chart" data-draw="types" data-source="types" style="min-height:260px"><svg height="220" role="img" aria-label="글 종류별 조회수 중앙값 막대그래프"><g transform="translate(0,4)"><text x="80.84375" y="15" dy=".1em" text-anchor="end" style="fill: var(--color-fg);">성과·후기</text><rect x="88.84375" y="5" height="18" rx="3" width="809.15625" style="fill: rgb(59, 111, 212);"></rect><text class="vl" x="904" y="15" dy=".1em">167.5회  (6편)</text></g><g transform="translate(0,34)"><text x="80.84375" y="15" dy=".1em" text-anchor="end" style="fill: var(--color-fg);">시간표·모집</text><rect x="88.84375" y="5" height="18" rx="3" width="644.9096082089552" style="fill: rgb(59, 111, 212);"></rect><text class="vl" x="739.7533582089552" y="15" dy=".1em">133.5회  (22편)</text></g><g transform="translate(0,64)"><text x="80.84375" y="15" dy=".1em" text-anchor="end" style="fill: var(--color-fg);">모의고사·공지</text><rect x="88.84375" y="5" height="18" rx="3" width="541.0477611940298" style="fill: rgb(59, 111, 212);"></rect><text class="vl" x="635.8915111940298" y="15" dy=".1em">112회  (11편)</text></g><g transform="translate(0,94)"><text x="80.84375" y="15" dy=".1em" text-anchor="end" style="fill: var(--color-fg);">설명회·행사</text><rect x="88.84375" y="5" height="18" rx="3" width="364.72416044776116" style="fill: rgb(59, 111, 212);"></rect><text class="vl" x="459.56791044776116" y="15" dy=".1em">75.5회  (46편)</text></g><g transform="translate(0,124)"><text x="80.84375" y="15" dy=".1em" text-anchor="end" style="fill: var(--color-fg);">강좌 홍보</text><rect x="88.84375" y="5" height="18" rx="3" width="246.36996268656713" style="fill: rgb(59, 111, 212);"></rect><text class="vl" x="341.21371268656713" y="15" dy=".1em">51회  (137편)</text></g><g transform="translate(0,154)"><text x="80.84375" y="15" dy=".1em" text-anchor="end" style="fill: var(--color-fg);">입시 정보·칼럼</text><rect x="88.84375" y="5" height="18" rx="3" width="231.87761194029852" style="fill: rgb(59, 111, 212);"></rect><text class="vl" x="326.7213619402985" y="15" dy=".1em">48회  (16편)</text></g><g transform="translate(0,184)"><text x="80.84375" y="15" dy=".1em" text-anchor="end" style="fill: var(--color-fg);">시험분석</text><rect x="88.84375" y="5" height="18" rx="3" width="227.04682835820896" style="fill: var(--cds-chart-status-critical);"></rect><text class="vl" x="321.8905783582089" y="15" dy=".1em">47회  (92편)</text></g></svg></div>
+</div>
+<div class="card" id="c-heat" data-embeddable="" style="margin-top:14px">
+<h3>학교×과목: 사람들이 찾는 것과 우리가 쓴 것</h3>
+<p class="muted">칸 색이 진할수록 검색 수요가 큽니다(상위 검색어 비중 %, 6개월 합). 칸 아래 숫자는 6개월간 쓴 시험분석 편수. "학교명만"은 과목 없이 학교 이름만 검색한 비중</p>
+<div class="heat" data-draw="heat" data-source="demand" style="grid-template-columns: minmax(64px, auto) repeat(6, minmax(44px, 1fr));"><div class="hh"></div><div class="hh">학교명만</div><div class="hh">국어</div><div class="hh">영어</div><div class="hh">수학</div><div class="hh">과학</div><div class="hh">사회</div><div class="hs">백마고</div><div class="hc" style="background: color-mix(in srgb, rgb(49, 86, 165) 16%, transparent 84%); color: var(--color-fg);"><div style="font-weight: 600;">0.28</div></div><div class="hc" style="background: color-mix(in srgb, rgb(49, 86, 165) 9%, transparent 91%); color: var(--color-fg);"><div style="font-weight: 600;">0.07</div><div style="font-size: 11px; opacity: 0.85;">3편</div></div><div class="hc" style="background: color-mix(in srgb, rgb(49, 86, 165) 9%, transparent 91%); color: var(--color-fg);"><div style="font-weight: 600;">0.07</div><div style="font-size: 11px; opacity: 0.85;">2편</div></div><div class="hc" style="background: color-mix(in srgb, rgb(49, 86, 165) 23%, transparent 77%); color: var(--color-fg);"><div style="font-weight: 600;">0.45</div><div style="font-size: 11px; opacity: 0.85;">6편</div></div><div class="hc" style="background: color-mix(in srgb, rgb(49, 86, 165) 6%, transparent 94%); color: var(--color-fg);"><div style="font-weight: 600;">0.00</div><div style="font-size: 11px; opacity: 0.85;">2편</div></div><div class="hc" style="background: color-mix(in srgb, rgb(49, 86, 165) 6%, transparent 94%); color: var(--color-fg);"><div style="font-weight: 600;">0.00</div><div style="font-size: 11px; opacity: 0.85; color: var(--color-bad); font-weight: 700;">0편</div></div><div class="hs">백신고</div><div class="hc" style="background: color-mix(in srgb, rgb(49, 86, 165) 10%, transparent 90%); color: var(--color-fg);"><div style="font-weight: 600;">0.12</div></div><div class="hc" style="background: color-mix(in srgb, rgb(49, 86, 165) 23%, transparent 77%); color: var(--color-fg);"><div style="font-weight: 600;">0.45</div><div style="font-size: 11px; opacity: 0.85;">4편</div></div><div class="hc" style="background: color-mix(in srgb, rgb(49, 86, 165) 27%, transparent 73%); color: var(--color-fg);"><div style="font-weight: 600;">0.55</div><div style="font-size: 11px; opacity: 0.85;">3편</div></div><div class="hc" style="background: color-mix(in srgb, rgb(49, 86, 165) 17%, transparent 83%); color: var(--color-fg);"><div style="font-weight: 600;">0.29</div><div style="font-size: 11px; opacity: 0.85;">6편</div></div><div class="hc" style="background: color-mix(in srgb, rgb(49, 86, 165) 6%, transparent 94%); color: var(--color-fg);"><div style="font-weight: 600;">0.00</div><div style="font-size: 11px; opacity: 0.85;">1편</div></div><div class="hc" style="background: color-mix(in srgb, rgb(49, 86, 165) 6%, transparent 94%); color: var(--color-fg);"><div style="font-weight: 600;">0.00</div><div style="font-size: 11px; opacity: 0.85; color: var(--color-bad); font-weight: 700;">0편</div></div><div class="hs">백석고</div><div class="hc" style="background: color-mix(in srgb, rgb(49, 86, 165) 72%, transparent 28%); color: rgb(255, 255, 255);"><div style="font-weight: 600;">1.77</div></div><div class="hc" style="background: color-mix(in srgb, rgb(49, 86, 165) 24%, transparent 76%); color: var(--color-fg);"><div style="font-weight: 600;">0.48</div><div style="font-size: 11px; opacity: 0.85;">4편</div></div><div class="hc" style="background: color-mix(in srgb, rgb(49, 86, 165) 28%, transparent 72%); color: var(--color-fg);"><div style="font-weight: 600;">0.60</div><div style="font-size: 11px; opacity: 0.85;">10편</div></div><div class="hc" style="background: color-mix(in srgb, rgb(49, 86, 165) 86%, transparent 14%); color: rgb(255, 255, 255);"><div style="font-weight: 600;">2.14</div><div style="font-size: 11px; opacity: 0.85;">10편</div></div><div class="hc" style="background: color-mix(in srgb, rgb(49, 86, 165) 19%, transparent 81%); color: var(--color-fg);"><div style="font-weight: 600;">0.36</div><div style="font-size: 11px; opacity: 0.85;">2편</div></div><div class="hc" style="background: color-mix(in srgb, rgb(49, 86, 165) 6%, transparent 94%); color: var(--color-fg);"><div style="font-weight: 600;">0.00</div><div style="font-size: 11px; opacity: 0.85; color: var(--color-bad); font-weight: 700;">0편</div></div><div class="hs">저현고</div><div class="hc" style="background: color-mix(in srgb, rgb(49, 86, 165) 23%, transparent 77%); color: var(--color-fg);"><div style="font-weight: 600;">0.45</div></div><div class="hc" style="background: color-mix(in srgb, rgb(49, 86, 165) 13%, transparent 87%); color: var(--color-fg);"><div style="font-weight: 600;">0.20</div><div style="font-size: 11px; opacity: 0.85;">4편</div></div><div class="hc" style="background: color-mix(in srgb, rgb(49, 86, 165) 15%, transparent 85%); color: var(--color-fg);"><div style="font-weight: 600;">0.24</div><div style="font-size: 11px; opacity: 0.85;">3편</div></div><div class="hc" style="background: color-mix(in srgb, rgb(49, 86, 165) 13%, transparent 87%); color: var(--color-fg);"><div style="font-weight: 600;">0.20</div><div style="font-size: 11px; opacity: 0.85;">5편</div></div><div class="hc" style="background: color-mix(in srgb, rgb(49, 86, 165) 6%, transparent 94%); color: var(--color-fg);"><div style="font-weight: 600;">0.00</div><div style="font-size: 11px; opacity: 0.85; color: var(--color-bad); font-weight: 700;">0편</div></div><div class="hc" style="background: color-mix(in srgb, rgb(49, 86, 165) 6%, transparent 94%); color: var(--color-fg);"><div style="font-weight: 600;">0.00</div><div style="font-size: 11px; opacity: 0.85; color: var(--color-bad); font-weight: 700;">0편</div></div><div class="hs">세원고</div><div class="hc" style="background: color-mix(in srgb, rgb(49, 86, 165) 6%, transparent 94%); color: var(--color-fg);"><div style="font-weight: 600;">0.00</div></div><div class="hc" style="background: color-mix(in srgb, rgb(49, 86, 165) 6%, transparent 94%); color: var(--color-fg);"><div style="font-weight: 600;">0.00</div><div style="font-size: 11px; opacity: 0.85; color: var(--color-bad); font-weight: 700;">0편</div></div><div class="hc" style="background: color-mix(in srgb, rgb(49, 86, 165) 6%, transparent 94%); color: var(--color-fg);"><div style="font-weight: 600;">0.00</div><div style="font-size: 11px; opacity: 0.85;">1편</div></div><div class="hc" style="background: color-mix(in srgb, rgb(49, 86, 165) 8%, transparent 92%); color: var(--color-fg);"><div style="font-weight: 600;">0.05</div><div style="font-size: 11px; opacity: 0.85;">1편</div></div><div class="hc" style="background: color-mix(in srgb, rgb(49, 86, 165) 6%, transparent 94%); color: var(--color-fg);"><div style="font-weight: 600;">0.00</div><div style="font-size: 11px; opacity: 0.85; color: var(--color-bad); font-weight: 700;">0편</div></div><div class="hc" style="background: color-mix(in srgb, rgb(49, 86, 165) 6%, transparent 94%); color: var(--color-fg);"><div style="font-weight: 600;">0.00</div><div style="font-size: 11px; opacity: 0.85; color: var(--color-bad); font-weight: 700;">0편</div></div><div class="hs">정발고</div><div class="hc" style="background: color-mix(in srgb, rgb(49, 86, 165) 18%, transparent 82%); color: var(--color-fg);"><div style="font-weight: 600;">0.31</div></div><div class="hc" style="background: color-mix(in srgb, rgb(49, 86, 165) 13%, transparent 87%); color: var(--color-fg);"><div style="font-weight: 600;">0.19</div><div style="font-size: 11px; opacity: 0.85;">2편</div></div><div class="hc" style="background: color-mix(in srgb, rgb(49, 86, 165) 15%, transparent 85%); color: var(--color-fg);"><div style="font-weight: 600;">0.24</div><div style="font-size: 11px; opacity: 0.85;">3편</div></div><div class="hc" style="background: color-mix(in srgb, rgb(49, 86, 165) 8%, transparent 92%); color: var(--color-fg);"><div style="font-weight: 600;">0.06</div><div style="font-size: 11px; opacity: 0.85;">5편</div></div><div class="hc" style="background: color-mix(in srgb, rgb(49, 86, 165) 6%, transparent 94%); color: var(--color-fg);"><div style="font-weight: 600;">0.00</div><div style="font-size: 11px; opacity: 0.85; color: var(--color-bad); font-weight: 700;">0편</div></div><div class="hc" style="background: color-mix(in srgb, rgb(49, 86, 165) 6%, transparent 94%); color: var(--color-fg);"><div style="font-weight: 600;">0.00</div><div style="font-size: 11px; opacity: 0.85; color: var(--color-bad); font-weight: 700;">0편</div></div><div class="hs">풍동고</div><div class="hc" style="background: color-mix(in srgb, rgb(49, 86, 165) 9%, transparent 91%); color: var(--color-fg);"><div style="font-weight: 600;">0.09</div></div><div class="hc" style="background: color-mix(in srgb, rgb(49, 86, 165) 6%, transparent 94%); color: var(--color-fg);"><div style="font-weight: 600;">0.00</div><div style="font-size: 11px; opacity: 0.85;">2편</div></div><div class="hc" style="background: color-mix(in srgb, rgb(49, 86, 165) 15%, transparent 85%); color: var(--color-fg);"><div style="font-weight: 600;">0.24</div><div style="font-size: 11px; opacity: 0.85;">5편</div></div><div class="hc" style="background: color-mix(in srgb, rgb(49, 86, 165) 6%, transparent 94%); color: var(--color-fg);"><div style="font-weight: 600;">0.00</div><div style="font-size: 11px; opacity: 0.85;">5편</div></div><div class="hc" style="background: color-mix(in srgb, rgb(49, 86, 165) 6%, transparent 94%); color: var(--color-fg);"><div style="font-weight: 600;">0.00</div><div style="font-size: 11px; opacity: 0.85;">1편</div></div><div class="hc" style="background: color-mix(in srgb, rgb(49, 86, 165) 6%, transparent 94%); color: var(--color-fg);"><div style="font-weight: 600;">0.00</div><div style="font-size: 11px; opacity: 0.85; color: var(--color-bad); font-weight: 700;">0편</div></div><div class="hs">고양국제고</div><div class="hc" style="background: color-mix(in srgb, rgb(49, 86, 165) 83%, transparent 17%); color: rgb(255, 255, 255);"><div style="font-weight: 600;">2.06</div></div><div class="hc" style="background: color-mix(in srgb, rgb(49, 86, 165) 10%, transparent 90%); color: var(--color-fg);"><div style="font-weight: 600;">0.12</div><div style="font-size: 11px; opacity: 0.85; color: var(--color-bad); font-weight: 700;">0편</div></div><div class="hc" style="background: color-mix(in srgb, rgb(49, 86, 165) 20%, transparent 80%); color: var(--color-fg);"><div style="font-weight: 600;">0.37</div><div style="font-size: 11px; opacity: 0.85;">7편</div></div><div class="hc" style="background: color-mix(in srgb, rgb(49, 86, 165) 41%, transparent 59%); color: var(--color-fg);"><div style="font-weight: 600;">0.94</div><div style="font-size: 11px; opacity: 0.85;">12편</div></div><div class="hc" style="background: color-mix(in srgb, rgb(49, 86, 165) 6%, transparent 94%); color: var(--color-fg);"><div style="font-weight: 600;">0.00</div><div style="font-size: 11px; opacity: 0.85;">1편</div></div><div class="hc" style="background: color-mix(in srgb, rgb(49, 86, 165) 9%, transparent 91%); color: var(--color-fg);"><div style="font-weight: 600;">0.08</div><div style="font-size: 11px; opacity: 0.85; color: var(--color-bad); font-weight: 700;">0편</div></div></div>
+</div>
+<div class="pair">
+ <div class="card prob"><span class="tag p">문제 2</span>
+ <p>마케팅의 중심인 시험분석은 <b data-draw="kpi" data-k="exam_posts" data-source="kpi" data-field="value" data-where="key=exam_posts">125</b>편으로 많이 썼지만 한 편의 조회수 가운데 값이 <b data-draw="kpi" data-k="exam_median" data-source="kpi" data-field="value" data-where="key=exam_median">47</b>회로 모든 종류 중 가장 낮습니다. 시간표·모집 글은 <b data-draw="kpi" data-k="sched_median" data-source="kpi" data-field="value" data-where="key=sched_median">133.5</b>회입니다.</p>
+ <p>이유는 두 가지로 보입니다. 첫째, 한 학교 한 학년은 읽을 사람 자체가 적습니다. 둘째, 수요와 공급이 어긋났습니다. 백석고·고양국제고는 검색이 많은데, 고양국제고 국어와 모든 학교의 사회 과목(<b data-draw="kpi" data-k="social_exam" data-source="kpi" data-field="value" data-where="key=social_exam">0</b>편)은 비어 있고, 검색이 적은 학교에도 같은 양을 썼습니다.</p>
+ <p class="muted">조회수가 낮다고 가치가 없는 것은 아닙니다. 시험분석을 읽는 사람은 바로 그 학교 학부모라 상담 가능성이 높을 수 있습니다(전환 자료가 생기면 확인, 문제 8).</p></div>
+ <div class="card sol"><span class="tag s">해결 2</span>
+ <p><b>학교별 허브글 8편</b>을 만들고, 회차별 분석을 그 아래 시리즈로 묶습니다.</p>
+ <ul><li>"[백석고 내신 총정리] 학년·과목별 시험 분석 모음": 각 분석 글 링크, 학교 특징, 최근 출제 경향 요약</li>
+ <li>쓰는 순서: 검색 수요가 큰 칸부터(백석고·고양국제고·백신고). 수요가 작은 학교는 한 편에 국·영·수를 묶어 씀</li>
+ <li>빈 칸 채우기: 고양국제고 국어, 사회(통합사회)부터</li>
+ <li>이번 기말 빈 칸 <b data-draw="kpi" data-k="dec_gaps" data-source="kpi" data-field="value" data-where="key=dec_gaps">59</b>개 목록은 아래 실행표에</li></ul>
+ <div class="why"><b class="h">네이버가 이렇게 작동해서</b><b>C-Rank</b>는 글 한 편이 아니라 블로그가 한 주제를 얼마나 꾸준히, 깊게, 서로 연결해 다루는지를 봅니다. "일산 고교 내신"이라는 주제로 학교별 글이 허브로 연결되면 블로그 전체의 신뢰도가 쌓입니다. <b>D.I.A.</b>는 문서 자체의 정보성과 경험을 보므로, 실제 문항 번호·배점·등급컷 같은 구체적 정보가 있는 분석이 유리합니다.</div>
+ <div class="lens"><span>SEO: 허브글 = 학교명 단독 검색 받기</span><span>AEO: 학교별 FAQ</span><span>GEO: 학교 특징을 한 문단으로 정의</span></div></div>
+</div>
+<div class="term" id="term2"><div class="card tshort"><span class="tag s">해결 2 · 단기 (바로~4주)</span><ul><li>허브글 3편: 백석고·고양국제고·백신고</li><li>12월 기말 빈 칸 상위 10칸 작성(실행표)</li><li>수요 작은 학교는 국·영·수 묶음 1편</li></ul></div><div class="card tlong"><span class="tag l">해결 2 · 장기 (분기~1년)</span><ul><li>8개교 허브글 완성 후 매 시험(연 4회) 분석을 허브 아래 누적</li><li>학년말 "학교별 1년 출제 경향" 연간 리포트(설명회 자료로도 사용)</li><li>재원생 수·상담 기록이 쌓이면 학교 우선순위를 수요+등록 기준으로 다시 정하기</li></ul></div></div>
+<p class="muted" style="margin-top:8px"><a href="#how2">→ 해결 2을 어느 플랫폼에서 어떻게 하는지 보기</a> · <a href="#naver">네이버 작동 원리 보기</a></p>
+<details class="sd" id="sol2" open=""><summary>해결 2 자세히 보기: 전과 후, 목표 숫자, 순서, 흔한 실수</summary>
+<div class="sd-b">
+<div class="ba"><div class="ba-c bef"><span class="rh">지금(전)</span>백석고 분석 글 10편이 날짜순으로 흩어져 있고 서로 링크 없음</div><div class="ba-ar">→</div><div class="ba-c aft"><span class="rh">바꾼 뒤(후)</span>[백석고 내신 총정리] 허브글 1편 → 학년×과목 표에서 10편으로 연결, 각 글 끝에 "← 백석고 총정리"</div></div>
+<p class="sd-why"><b>왜 이렇게 바꾸나:</b> 한 글로 들어온 학부모가 같은 학교의 다른 학년·과목 글로 이어집니다. C-Rank의 연결(Chain)과 주제 집중이 함께 올라가고, 허브글 자체가 "백석고" 단독 검색(학교명만 1.77%)을 받는 문이 됩니다.</p>
+<div class="sd-g">
+ <div><span class="rh">목표 숫자(제안)</span><div class="tw" style="margin-top:4px"><table class="sd-t"><thead><tr><th>지표</th><th>지금</th><th>4주 뒤</th><th>분기 뒤</th></tr></thead><tbody><tr><td>시험분석 조회 가운데 값</td><td class="n">47회</td><td class="n">60회</td><td class="n">80회</td></tr><tr><td>학교 허브글</td><td class="n">0개</td><td class="n">1개(백석고)</td><td class="n">8개</td></tr></tbody></table></div>
+ <p class="muted" style="margin-top:6px">담당·시간: 마케팅: 허브글 1편 2시간, 이후 새 글마다 표 한 줄(5분)</p></div>
+ <div><span class="rh">자세한 순서</span><ol><li>학교×과목 수요 지도에서 수요 1위 학교 선택(백석고)</li><li>그 학교 기존 분석 글 목록 뽑기(396편 꼬리표 시트 필터)</li><li>허브글 작성: 학교 특징 → 학년×과목 표 → 최근 경향 3줄</li><li>기존 글 끝에 허브 링크 추가(수정 발행)</li><li>다음 학교로: 백신고 → 저현고 → 정발고 순</li></ol></div>
+</div>
+<div class="sd-g">
+ <div class="sd-mk"><span class="rh">흔한 실수</span><ul><li>허브글에 내용 없이 링크만 나열(얇은 글)</li><li>새 분석을 올리고 허브 표 갱신을 잊기</li><li>학교마다 제목 형식이 다른 허브</li></ul></div>
+ <div><span class="rh">관련 실행 순위</span><div class="rm" style="margin-top:4px"><a class="pc" href="#f6">지금 6</a> <a class="pc" href="#f12">지금 12</a> <a class="pc" href="#f13">지금 13</a> <a class="pc" href="#m2">관리 2</a> <a class="pc" href="#m5">관리 5</a></div></div>
+</div>
+</div></details>
+</section>
+
+<section id="p3">
+<h2><span class="no" style="display:inline-grid;margin-right:8px">3</span>핵심 내용이 이미지 속에 갇혀 있습니다<span class="lv b3">3단계 진단</span></h2>
+<p class="pre">먼저 알아둘 말: <a href="#w-alt">대체텍스트</a>, <a href="#w-aeo">AEO</a>, <a href="#w-briefing">AI 브리핑</a>, <a href="#w-dia">D.I.A.+</a></p>
+<div class="card" id="c-format" data-embeddable="">
+<h3>시험분석 글: 이미지 수별 조회수와 본문 글자 수(가운데 값)</h3>
+<p class="muted">11/30 이전 시험분석 92편</p>
+<div class="chart" data-draw="format" data-source="format" style="min-height:220px"><svg height="220" role="img" aria-label="시험분석 이미지 수별 조회수와 글자 수"><g transform="translate(82.15384615384613,0)"><rect x="8.325443786982248" width="95.74260355029587" y="92.16425120772946" height="97.83574879227054" rx="3" style="fill: rgb(59, 111, 212);"></rect><text class="vl" x="56.19674556213018" y="86.16425120772946" text-anchor="middle">61회</text><rect x="112.39349112426036" width="95.74260355029587" y="45.65217391304346" height="144.34782608695653" rx="3" style="fill: var(--cds-chart-muted);"></rect><text class="vl" x="160.2647928994083" y="39.65217391304346" text-anchor="middle">1,800자</text><text x="108.23076923076924" y="212" text-anchor="middle">이미지 0~2장 (27편)</text></g><g transform="translate(370.7692307692308,0)"><rect x="8.325443786982248" width="95.74260355029587" y="132.2608695652174" height="57.739130434782595" rx="3" style="fill: rgb(59, 111, 212);"></rect><text class="vl" x="56.19674556213018" y="126.2608695652174" text-anchor="middle">36회</text><rect x="112.39349112426036" width="95.74260355029587" y="104.9550724637681" height="85.0449275362319" rx="3" style="fill: var(--cds-chart-muted);"></rect><text class="vl" x="160.2647928994083" y="98.9550724637681" text-anchor="middle">1,060.5자</text><text x="108.23076923076924" y="212" text-anchor="middle">이미지 3~7장 (42편)</text></g><g transform="translate(659.3846153846155,0)"><rect x="8.325443786982248" width="95.74260355029587" y="98.57971014492752" height="91.42028985507248" rx="3" style="fill: rgb(59, 111, 212);"></rect><text class="vl" x="56.19674556213018" y="92.57971014492752" text-anchor="middle">57회</text><rect x="112.39349112426036" width="95.74260355029587" y="99.46183574879225" height="90.53816425120775" rx="3" style="fill: var(--cds-chart-muted);"></rect><text class="vl" x="160.2647928994083" y="93.46183574879225" text-anchor="middle">1,129자</text><text x="108.23076923076924" y="212" text-anchor="middle">이미지 8장 이상 (23편)</text></g></svg></div>
+<div class="legend"><span><i style="background: rgb(59, 111, 212);" data-draw="lg0"></i>조회수</span><span><i data-draw="lg1" style="background: var(--cds-chart-muted);"></i>본문 글자 수(÷20)</span></div>
+</div>
+<div class="pair">
+ <div class="card prob"><span class="tag p">문제 3</span>
+ <p>분석표를 이미지 3~7장으로 올린 시험분석은 조회 가운데 값이 <b data-draw="kpi" data-k="img_mid_median" data-source="kpi" data-field="value" data-where="key=img_mid_median">36</b>회로, 글자로 풀어 쓴 글(이미지 0~2장, <b data-draw="kpi" data-k="img_low_median" data-source="kpi" data-field="value" data-where="key=img_low_median">61</b>회)보다 낮습니다. 이미지 글은 본문 글자도 적습니다.</p>
+ <p>시험분석 중 고칠 점이 3개 이상인 글이 <b data-draw="kpi" data-k="rewrite_n" data-source="kpi" data-field="value" data-where="key=rewrite_n">59</b>편입니다(글자 부족, 해시태그 없음, 요약·Q&amp;A 없음 등). 12/15 백마고1 국어 기말 분석은 이미지에 "중간고사"라고 적혀 있어 바로 교체가 필요합니다.</p>
+ <p class="muted">이미지 장수만으로 원인을 단정할 수는 없습니다(학교·시기도 다름). 다만 방향은 일관됩니다.</p></div>
+ <div class="card sol"><span class="tag s">해결 3</span>
+ <p><b>이미지는 보조, 핵심은 글자로.</b> 분석 템플릿(/blog/ 폴더)을 그대로 씁니다.</p>
+ <ol><li>맨 위 3줄 요약: 난이도, 등급컷 예상, 가장 어려운 문항</li>
+ <li>문항 구성표를 글자 표로(이미지 표 X)</li><li>고난도 문항 3개를 문장으로 설명</li>
+ <li>Q&amp;A 3개: "다음 시험은 어떻게 준비하나요?"</li><li>이미지에는 대체 텍스트, 해시태그 10개 내외</li></ol>
+ <div class="why"><b class="h">네이버가 이렇게 작동해서</b>검색 로봇과 <b>AI 브리핑</b>은 본문 글자를 읽어 답을 만듭니다. 이미지 속 글자는 근거로 쓰이기 어렵습니다. 요약과 Q&amp;A가 글자로 있으면 AI 브리핑이 우리 글을 출처로 인용할 가능성이 생깁니다. 학부모의 72%가 휴대폰으로 보는데(12/14 하루 기준), 휴대폰에서 작은 글씨 이미지는 읽기도 어렵습니다.</div>
+ <div class="lens"><span>SEO: 본문 키워드</span><span>AEO: 3줄 요약 + Q&amp;A</span><span>GEO: 표·숫자를 글자로</span></div></div>
+</div>
+<div class="term" id="term3"><div class="card tshort"><span class="tag s">해결 3 · 단기 (바로~4주)</span><ul><li>백마고1 국어 기말 글 이미지 교체(오늘)</li><li>고쳐 쓸 글 상위 12편에 3줄 요약·글자 표·Q&amp;A 3개 추가</li><li>새 분석은 /blog/ 템플릿만 사용</li></ul></div><div class="card tlong"><span class="tag l">해결 3 · 장기 (분기~1년)</span><ul><li>강사 제출 양식을 엑셀·구글폼(문항 번호·배점·영역)으로 바꿔, 글자 표를 자동으로 만들기</li><li>이미지 대체 텍스트·파일 이름 규칙을 운영 매뉴얼로</li><li>매월 1회 주요 검색어로 AI 브리핑 인용 여부 점검·기록</li></ul></div></div>
+<p class="muted" style="margin-top:8px"><a href="#how3">→ 해결 3을 어느 플랫폼에서 어떻게 하는지 보기</a> · <a href="#naver">네이버 작동 원리 보기</a></p>
+<details class="sd" id="sol3" open=""><summary>해결 3 자세히 보기: 전과 후, 목표 숫자, 순서, 흔한 실수</summary>
+<div class="sd-b">
+<div class="ba"><div class="ba-c bef"><span class="rh">지금(전)</span>분석표·등급컷·문항 구성이 모두 이미지 5장. 본문 글자는 인사말과 강좌 홍보</div><div class="ba-ar">→</div><div class="ba-c aft"><span class="rh">바꾼 뒤(후)</span>맨 위 3줄 요약 + 에디터 표(영역·문항·배점) + 질문형 소제목 + Q&amp;A 3개. 이미지는 시험지 사진 2장(대체텍스트 입력)</div></div>
+<p class="sd-why"><b>왜 이렇게 바꾸나:</b> 검색 로봇과 AI 브리핑은 본문 글자를 읽습니다. 같은 정보라도 글자로 있어야 "후보 찾기" 단계에 오르고, 3줄 요약과 Q&amp;A는 AI가 답으로 잘라 쓰기 좋은 형태입니다. 휴대폰(72%)에서 작은 이미지 글씨보다 읽기도 쉽습니다.</p>
+<div class="sd-g">
+ <div><span class="rh">목표 숫자(제안)</span><div class="tw" style="margin-top:4px"><table class="sd-t"><thead><tr><th>지표</th><th>지금</th><th>4주 뒤</th><th>분기 뒤</th></tr></thead><tbody><tr><td>새 분석 글 이미지 수</td><td class="n">3~7장</td><td class="n">2장 이하</td><td class="n">2장 이하</td></tr><tr><td>AI 브리핑 인용 검색어</td><td class="n">확인 전</td><td class="n">1개</td><td class="n">5개</td></tr></tbody></table></div>
+ <p class="muted" style="margin-top:6px">담당·시간: 강사: 시트에 문항·배점 입력 / 마케팅: 표 붙여넣기·요약 작성(글당 20분)</p></div>
+ <div><span class="rh">자세한 순서</span><ol><li>강사 제출 시트에서 표 복사 → 스마트에디터 '표'에 붙여넣기</li><li>3줄 요약: 난이도 / 경향 / 다음 시험 대비</li><li>소제목을 질문으로: "어디서 많이 틀렸나요?"</li><li>사진 클릭 → 대체텍스트에 "학교 학년 학기 시험 과목 + 무엇"</li><li>끝에 Q&amp;A 3개, 지도·상담 링크</li></ol></div>
+</div>
+<div class="sd-g">
+ <div style="grid-column:1/-1"><a href="#answer-first">→ 첫 문단에서 답하기: 전과 후 예시 보기</a></div>
+<div class="sd-mk"><span class="rh">흔한 실수</span><ul><li>표를 이미지로 캡처해 붙이기</li><li>대체텍스트에 "이미지1"처럼 의미 없는 말</li><li>요약을 글 맨 끝에 두기(맨 위가 원칙)</li></ul></div>
+ <div><span class="rh">관련 실행 순위</span><div class="rm" style="margin-top:4px"><a class="pc" href="#f3">지금 3</a> <a class="pc" href="#f5">지금 5</a> <a class="pc" href="#f13">지금 13</a> <a class="pc" href="#m7">관리 7</a> <a class="pc" href="#m8">관리 8</a> <a class="pc" href="#m10">관리 10</a></div></div>
+</div>
+</div></details>
+</section>
+
+<section id="p4">
+<h2><span class="no" style="display:inline-grid;margin-right:8px">4</span>몰아서 올리고, 한동안 비웁니다<span class="lv b3">3단계 진단</span></h2>
+<p class="pre">먼저 알아둘 말: <a href="#w-reserve">예약 발행</a>, <a href="#w-corr">상관</a>, <a href="#w-similar">유사문서</a></p>
+<div class="card" id="c-weekly" data-embeddable="">
+<h3>주별 블로그 조회수와 그 주에 올린 글 수</h3>
+<p class="muted">9/21~12/14 주 단위(일요일 끝). 막대 = 발행 글 수, 선 = 조회수</p>
+<div class="chart" data-draw="weekly" data-source="weekly" style="min-height:260px"><svg height="260" role="img" aria-label="주별 발행 글 수와 조회수"><g transform="translate(45.21875,0)" fill="none" font-size="10" font-family="sans-serif" text-anchor="end"><g class="tick" opacity="1" transform="translate(0,226.5)"><line stroke="currentColor" x2="885.453125" style="stroke: var(--cds-chart-grid);"></line><text fill="currentColor" x="-3" dy="0.32em">0</text></g><g class="tick" opacity="1" transform="translate(0,184.5)"><line stroke="currentColor" x2="885.453125" style="stroke: var(--cds-chart-grid);"></line><text fill="currentColor" x="-3" dy="0.32em">1,000</text></g><g class="tick" opacity="1" transform="translate(0,142.5)"><line stroke="currentColor" x2="885.453125" style="stroke: var(--cds-chart-grid);"></line><text fill="currentColor" x="-3" dy="0.32em">2,000</text></g><g class="tick" opacity="1" transform="translate(0,100.5)"><line stroke="currentColor" x2="885.453125" style="stroke: var(--cds-chart-grid);"></line><text fill="currentColor" x="-3" dy="0.32em">3,000</text></g><g class="tick" opacity="1" transform="translate(0,58.499999999999986)"><line stroke="currentColor" x2="885.453125" style="stroke: var(--cds-chart-grid);"></line><text fill="currentColor" x="-3" dy="0.32em">4,000</text></g><g class="tick" opacity="1" transform="translate(0,16.5)"><line stroke="currentColor" x2="885.453125" style="stroke: var(--cds-chart-grid);"></line><text fill="currentColor" x="-3" dy="0.32em">5,000</text></g></g><g transform="translate(930.671875,0)" fill="none" font-size="10" font-family="sans-serif" text-anchor="start"><g class="tick" opacity="1" transform="translate(0,226.5)"><text fill="currentColor" x="9" dy="0.32em">0</text></g><g class="tick" opacity="1" transform="translate(0,184.5)"><text fill="currentColor" x="9" dy="0.32em">10</text></g><g class="tick" opacity="1" transform="translate(0,142.5)"><text fill="currentColor" x="9" dy="0.32em">20</text></g><g class="tick" opacity="1" transform="translate(0,100.5)"><text fill="currentColor" x="9" dy="0.32em">30</text></g><g class="tick" opacity="1" transform="translate(0,58.499999999999986)"><text fill="currentColor" x="9" dy="0.32em">40</text></g><g class="tick" opacity="1" transform="translate(0,16.5)"><text fill="currentColor" x="9" dy="0.32em">50</text></g></g><g transform="translate(0,226)" fill="none" font-size="10" font-family="sans-serif" text-anchor="middle"><path class="domain" stroke="currentColor" d="M45.71875,6V0.5H931.171875V6" style="stroke: var(--cds-chart-axis);"></path><g class="tick" opacity="1" transform="translate(88.49277490601499,0)"><text fill="currentColor" y="9" dy="0.71em">9/27</text></g><g class="tick" opacity="1" transform="translate(155.0681978383458,0)"><text fill="currentColor" y="9" dy="0.71em">10/4</text></g><g class="tick" opacity="1" transform="translate(221.64362077067665,0)"><text fill="currentColor" y="9" dy="0.71em">10/11</text></g><g class="tick" opacity="1" transform="translate(288.21904370300746,0)"><text fill="currentColor" y="9" dy="0.71em">10/18</text></g><g class="tick" opacity="1" transform="translate(354.7944666353383,0)"><text fill="currentColor" y="9" dy="0.71em">10/25</text></g><g class="tick" opacity="1" transform="translate(421.3698895676692,0)"><text fill="currentColor" y="9" dy="0.71em">11/1</text></g><g class="tick" opacity="1" transform="translate(487.9453125,0)"><text fill="currentColor" y="9" dy="0.71em">11/8</text></g><g class="tick" opacity="1" transform="translate(554.5207354323309,0)"><text fill="currentColor" y="9" dy="0.71em">11/15</text></g><g class="tick" opacity="1" transform="translate(621.0961583646617,0)"><text fill="currentColor" y="9" dy="0.71em">11/22</text></g><g class="tick" opacity="1" transform="translate(687.6715812969926,0)"><text fill="currentColor" y="9" dy="0.71em">11/29</text></g><g class="tick" opacity="1" transform="translate(754.2470042293235,0)"><text fill="currentColor" y="9" dy="0.71em">12/6</text></g><g class="tick" opacity="1" transform="translate(820.8224271616542,0)"><text fill="currentColor" y="9" dy="0.71em">12/13</text></g><g class="tick" opacity="1" transform="translate(887.3978500939851,0)"><text fill="currentColor" y="9" dy="0.71em">12/20</text></g></g><rect x="65.19137687969919" width="46.60279605263158" y="209.20000000000002" height="16.799999999999983" rx="2" style="fill: var(--cds-chart-muted);"></rect><rect x="131.76679981203003" width="46.60279605263158" y="100" height="126" rx="2" style="fill: var(--cds-chart-muted);"></rect><rect x="198.34222274436087" width="46.60279605263158" y="83.19999999999999" height="142.8" rx="2" style="fill: var(--cds-chart-muted);"></rect><rect x="264.9176456766917" width="46.60279605263158" y="104.20000000000002" height="121.79999999999998" rx="2" style="fill: var(--cds-chart-muted);"></rect><rect x="331.49306860902254" width="46.60279605263158" y="188.20000000000002" height="37.79999999999998" rx="2" style="fill: var(--cds-chart-muted);"></rect><rect x="398.0684915413534" width="46.60279605263158" y="192.4" height="33.599999999999994" rx="2" style="fill: var(--cds-chart-muted);"></rect><rect x="464.6439144736842" width="46.60279605263158" y="209.20000000000002" height="16.799999999999983" rx="2" style="fill: var(--cds-chart-muted);"></rect><rect x="531.219337406015" width="46.60279605263158" y="171.4" height="54.599999999999994" rx="2" style="fill: var(--cds-chart-muted);"></rect><rect x="597.7947603383459" width="46.60279605263158" y="205" height="21" rx="2" style="fill: var(--cds-chart-muted);"></rect><rect x="664.3701832706768" width="46.60279605263158" y="163" height="63" rx="2" style="fill: var(--cds-chart-muted);"></rect><rect x="730.9456062030076" width="46.60279605263158" y="146.20000000000002" height="79.79999999999998" rx="2" style="fill: var(--cds-chart-muted);"></rect><rect x="797.5210291353384" width="46.60279605263158" y="41.199999999999996" height="184.8" rx="2" style="fill: var(--cds-chart-muted);"></rect><rect x="864.0964520676692" width="46.60279605263158" y="209.20000000000002" height="16.799999999999983" rx="2" style="fill: var(--cds-chart-muted);"></rect><path fill="none" stroke-width="2.5" d="M88.493,183.034L155.068,126.376L221.644,97.06L288.219,106.888L354.794,154.894L421.37,148.888L487.945,165.184L554.521,147.586L621.096,116.548L687.672,100.168L754.247,79.294L820.822,43.384L887.398,196.642" style="stroke: rgb(59, 111, 212);"></path><circle cx="88.49277490601499" cy="183.034" r="3.5" style="fill: rgb(59, 111, 212);"></circle><circle cx="155.0681978383458" cy="126.37600000000002" r="3.5" style="fill: rgb(59, 111, 212);"></circle><circle cx="221.64362077067665" cy="97.06" r="3.5" style="fill: rgb(59, 111, 212);"></circle><circle cx="288.21904370300746" cy="106.88799999999999" r="3.5" style="fill: rgb(59, 111, 212);"></circle><circle cx="354.7944666353383" cy="154.89399999999998" r="3.5" style="fill: rgb(59, 111, 212);"></circle><circle cx="421.3698895676692" cy="148.888" r="3.5" style="fill: rgb(59, 111, 212);"></circle><circle cx="487.9453125" cy="165.18399999999997" r="3.5" style="fill: rgb(59, 111, 212);"></circle><circle cx="554.5207354323309" cy="147.586" r="3.5" style="fill: rgb(59, 111, 212);"></circle><circle cx="621.0961583646617" cy="116.548" r="3.5" style="fill: rgb(59, 111, 212);"></circle><circle cx="687.6715812969926" cy="100.168" r="3.5" style="fill: rgb(59, 111, 212);"></circle><circle cx="754.2470042293235" cy="79.294" r="3.5" style="fill: rgb(59, 111, 212);"></circle><circle cx="820.8224271616542" cy="43.38399999999999" r="3.5" style="fill: rgb(59, 111, 212);"></circle><circle cx="887.3978500939851" cy="196.64199999999997" r="3.5" style="fill: rgb(59, 111, 212);"></circle><rect x="55.20506343984957" width="66.57542293233084" y="16" height="210" style="fill: transparent;"></rect><rect x="121.7804863721804" width="66.57542293233084" y="16" height="210" style="fill: transparent;"></rect><rect x="188.35590930451124" width="66.57542293233084" y="16" height="210" style="fill: transparent;"></rect><rect x="254.93133223684205" width="66.57542293233084" y="16" height="210" style="fill: transparent;"></rect><rect x="321.5067551691729" width="66.57542293233084" y="16" height="210" style="fill: transparent;"></rect><rect x="388.08217810150376" width="66.57542293233084" y="16" height="210" style="fill: transparent;"></rect><rect x="454.65760103383457" width="66.57542293233084" y="16" height="210" style="fill: transparent;"></rect><rect x="521.2330239661654" width="66.57542293233084" y="16" height="210" style="fill: transparent;"></rect><rect x="587.8084468984963" width="66.57542293233084" y="16" height="210" style="fill: transparent;"></rect><rect x="654.3838698308272" width="66.57542293233084" y="16" height="210" style="fill: transparent;"></rect><rect x="720.959292763158" width="66.57542293233084" y="16" height="210" style="fill: transparent;"></rect><rect x="787.5347156954888" width="66.57542293233084" y="16" height="210" style="fill: transparent;"></rect><rect x="854.1101386278197" width="66.57542293233084" y="16" height="210" style="fill: transparent;"></rect></svg></div>
+<div class="legend"><span><i data-draw="lg2" style="background: var(--cds-chart-muted);"></i>발행 글 수</span><span><i data-draw="lg3" style="background: rgb(59, 111, 212);"></i>조회수</span></div>
+</div>
+<div class="pair">
+ <div class="card" id="c-hours" data-embeddable=""><h3>시간대별 평균 조회수</h3><p class="muted">네이버 통계 "전월 평균"(최근 한 달)</p><div class="chart" data-draw="hours" data-source="hours" style="min-height:200px"><svg height="200" role="img" aria-label="시간대별 평균 조회수"><g transform="translate(24.984375,0)" fill="none" font-size="10" font-family="sans-serif" text-anchor="end"><g class="tick" opacity="1" transform="translate(0,172.5)"><line stroke="currentColor" x2="418.015625" style="stroke: var(--cds-chart-grid);"></line><text fill="currentColor" x="-3" dy="0.32em">0</text></g><g class="tick" opacity="1" transform="translate(0,119.83333333333336)"><line stroke="currentColor" x2="418.015625" style="stroke: var(--cds-chart-grid);"></line><text fill="currentColor" x="-3" dy="0.32em">10</text></g><g class="tick" opacity="1" transform="translate(0,67.16666666666667)"><line stroke="currentColor" x2="418.015625" style="stroke: var(--cds-chart-grid);"></line><text fill="currentColor" x="-3" dy="0.32em">20</text></g><g class="tick" opacity="1" transform="translate(0,14.5)"><line stroke="currentColor" x2="418.015625" style="stroke: var(--cds-chart-grid);"></line><text fill="currentColor" x="-3" dy="0.32em">30</text></g></g><g transform="translate(0,172)" fill="none" font-size="10" font-family="sans-serif" text-anchor="middle"><path class="domain" stroke="currentColor" d="M25.484375,6V0.5H443.5V6" style="stroke: var(--cds-chart-axis);"></path><g class="tick" opacity="1" transform="translate(35.34839876033058,0)"><text fill="currentColor" y="9" dy="0.71em">0시</text></g><g class="tick" opacity="1" transform="translate(69.89514462809917,0)"><text fill="currentColor" y="9" dy="0.71em">2시</text></g><g class="tick" opacity="1" transform="translate(104.44189049586777,0)"><text fill="currentColor" y="9" dy="0.71em">4시</text></g><g class="tick" opacity="1" transform="translate(138.98863636363637,0)"><text fill="currentColor" y="9" dy="0.71em">6시</text></g><g class="tick" opacity="1" transform="translate(173.53538223140495,0)"><text fill="currentColor" y="9" dy="0.71em">8시</text></g><g class="tick" opacity="1" transform="translate(208.08212809917356,0)"><text fill="currentColor" y="9" dy="0.71em">10시</text></g><g class="tick" opacity="1" transform="translate(242.62887396694214,0)"><text fill="currentColor" y="9" dy="0.71em">12시</text></g><g class="tick" opacity="1" transform="translate(277.17561983471074,0)"><text fill="currentColor" y="9" dy="0.71em">14시</text></g><g class="tick" opacity="1" transform="translate(311.7223657024793,0)"><text fill="currentColor" y="9" dy="0.71em">16시</text></g><g class="tick" opacity="1" transform="translate(346.26911157024796,0)"><text fill="currentColor" y="9" dy="0.71em">18시</text></g><g class="tick" opacity="1" transform="translate(380.8158574380165,0)"><text fill="currentColor" y="9" dy="0.71em">20시</text></g><g class="tick" opacity="1" transform="translate(415.36260330578506,0)"><text fill="currentColor" y="9" dy="0.71em">22시</text></g></g><rect x="28.43904958677686" width="13.818698347107437" y="111.06466666666668" height="60.93533333333332" rx="2" style="fill: var(--cds-chart-muted);"></rect><rect x="45.71242252066116" width="13.818698347107437" y="130.02466666666666" height="41.97533333333334" rx="2" style="fill: var(--cds-chart-muted);"></rect><rect x="62.98579545454545" width="13.818698347107437" y="145.66666666666669" height="26.333333333333314" rx="2" style="fill: var(--cds-chart-muted);"></rect><rect x="80.25916838842974" width="13.818698347107437" y="163.94199999999998" height="8.058000000000021" rx="2" style="fill: var(--cds-chart-muted);"></rect><rect x="97.53254132231405" width="13.818698347107437" y="166.04866666666666" height="5.951333333333338" rx="2" style="fill: var(--cds-chart-muted);"></rect><rect x="114.80591425619835" width="13.818698347107437" y="163.41533333333334" height="8.584666666666664" rx="2" style="fill: var(--cds-chart-muted);"></rect><rect x="132.07928719008265" width="13.818698347107437" y="156.358" height="15.641999999999996" rx="2" style="fill: var(--cds-chart-muted);"></rect><rect x="149.35266012396693" width="13.818698347107437" y="143.402" height="28.598000000000013" rx="2" style="fill: var(--cds-chart-muted);"></rect><rect x="166.62603305785123" width="13.818698347107437" y="120.018" height="51.982" rx="2" style="fill: var(--cds-chart-muted);"></rect><rect x="183.89940599173553" width="13.818698347107437" y="94.738" height="77.262" rx="2" style="fill: var(--cds-chart-muted);"></rect><rect x="201.17277892561984" width="13.818698347107437" y="95.26466666666667" height="76.73533333333333" rx="2" style="fill: var(--cds-chart-muted);"></rect><rect x="218.4461518595041" width="13.818698347107437" y="108.8" height="63.2" rx="2" style="fill: var(--cds-chart-muted);"></rect><rect x="235.71952479338842" width="13.818698347107437" y="103.37533333333334" height="68.62466666666666" rx="2" style="fill: var(--cds-chart-muted);"></rect><rect x="252.99289772727272" width="13.818698347107437" y="88.418" height="83.582" rx="2" style="fill: var(--cds-chart-muted);"></rect><rect x="270.266270661157" width="13.818698347107437" y="75.462" height="96.538" rx="2" style="fill: var(--cds-chart-muted);"></rect><rect x="287.5396435950413" width="13.818698347107437" y="79.14866666666667" height="92.85133333333333" rx="2" style="fill: var(--cds-chart-muted);"></rect><rect x="304.8130165289256" width="13.818698347107437" y="63.13799999999999" height="108.86200000000001" rx="2" style="fill: var(--cds-chart-muted);"></rect><rect x="322.08638946280985" width="13.818698347107437" y="53.5" height="118.5" rx="2" style="fill: var(--cds-chart-muted);"></rect><rect x="339.35976239669424" width="13.818698347107437" y="61.400000000000006" height="110.6" rx="2" style="fill: var(--cds-chart-muted);"></rect><rect x="356.6331353305785" width="13.818698347107437" y="67.03533333333334" height="104.96466666666666" rx="2" style="fill: var(--cds-chart-muted);"></rect><rect x="373.9065082644628" width="13.818698347107437" y="44.91533333333333" height="127.08466666666666" rx="2" style="fill: var(--cds-chart-muted);"></rect><rect x="391.17988119834706" width="13.818698347107437" y="62.980000000000004" height="109.02" rx="2" style="fill: var(--cds-chart-muted);"></rect><rect x="408.45325413223134" width="13.818698347107437" y="41.755333333333326" height="130.24466666666666" rx="2" style="fill: rgb(59, 111, 212);"></rect><rect x="425.7266270661157" width="13.818698347107437" y="87.36466666666666" height="84.63533333333334" rx="2" style="fill: var(--cds-chart-muted);"></rect></svg></div></div>
+ <div class="card" id="c-dow" data-embeddable=""><h3>요일별 하루 평균 조회수</h3><p class="muted">9/17~12/15, 90일</p><div class="chart" data-draw="dow" data-source="dow" style="min-height:200px"><svg height="200" role="img" aria-label="요일별 하루 평균 조회수"><g transform="translate(32.90625,0)" fill="none" font-size="10" font-family="sans-serif" text-anchor="end"><g class="tick" opacity="1" transform="translate(0,172.5)"><line stroke="currentColor" x2="410.09375" style="stroke: var(--cds-chart-grid);"></line><text fill="currentColor" x="-3" dy="0.32em">0</text></g><g class="tick" opacity="1" transform="translate(0,140.9)"><line stroke="currentColor" x2="410.09375" style="stroke: var(--cds-chart-grid);"></line><text fill="currentColor" x="-3" dy="0.32em">100</text></g><g class="tick" opacity="1" transform="translate(0,109.3)"><line stroke="currentColor" x2="410.09375" style="stroke: var(--cds-chart-grid);"></line><text fill="currentColor" x="-3" dy="0.32em">200</text></g><g class="tick" opacity="1" transform="translate(0,77.7)"><line stroke="currentColor" x2="410.09375" style="stroke: var(--cds-chart-grid);"></line><text fill="currentColor" x="-3" dy="0.32em">300</text></g><g class="tick" opacity="1" transform="translate(0,46.099999999999994)"><line stroke="currentColor" x2="410.09375" style="stroke: var(--cds-chart-grid);"></line><text fill="currentColor" x="-3" dy="0.32em">400</text></g><g class="tick" opacity="1" transform="translate(0,14.5)"><line stroke="currentColor" x2="410.09375" style="stroke: var(--cds-chart-grid);"></line><text fill="currentColor" x="-3" dy="0.32em">500</text></g></g><g transform="translate(0,172)" fill="none" font-size="10" font-family="sans-serif" text-anchor="middle"><path class="domain" stroke="currentColor" d="M33.40625,6V0.5H443.5V6" style="stroke: var(--cds-chart-axis);"></path><g class="tick" opacity="1" transform="translate(67.08072916666669,0)"><text fill="currentColor" y="9" dy="0.71em">월</text></g><g class="tick" opacity="1" transform="translate(124.03819444444446,0)"><text fill="currentColor" y="9" dy="0.71em">화</text></g><g class="tick" opacity="1" transform="translate(180.99565972222226,0)"><text fill="currentColor" y="9" dy="0.71em">수</text></g><g class="tick" opacity="1" transform="translate(237.95312500000003,0)"><text fill="currentColor" y="9" dy="0.71em">목</text></g><g class="tick" opacity="1" transform="translate(294.9105902777778,0)"><text fill="currentColor" y="9" dy="0.71em">금</text></g><g class="tick" opacity="1" transform="translate(351.86805555555554,0)"><text fill="currentColor" y="9" dy="0.71em">토</text></g><g class="tick" opacity="1" transform="translate(408.82552083333337,0)"><text fill="currentColor" y="9" dy="0.71em">일</text></g></g><rect x="44.29774305555557" width="45.56597222222223" y="43.8304" height="128.1696" rx="2" style="fill: rgb(59, 111, 212);"></rect><rect x="101.25520833333334" width="45.56597222222223" y="50.87719999999999" height="121.12280000000001" rx="2" style="fill: var(--cds-chart-muted);"></rect><rect x="158.21267361111114" width="45.56597222222223" y="54.25839999999999" height="117.7416" rx="2" style="fill: var(--cds-chart-muted);"></rect><rect x="215.1701388888889" width="45.56597222222223" y="67.46719999999999" height="104.53280000000001" rx="2" style="fill: var(--cds-chart-muted);"></rect><rect x="272.1276041666667" width="45.56597222222223" y="64.9392" height="107.0608" rx="2" style="fill: var(--cds-chart-muted);"></rect><rect x="329.08506944444446" width="45.56597222222223" y="81.5608" height="90.4392" rx="2" style="fill: var(--cds-chart-muted);"></rect><rect x="386.0425347222223" width="45.56597222222223" y="64.1808" height="107.8192" rx="2" style="fill: var(--cds-chart-muted);"></rect></svg></div></div>
+</div>
+<div class="pair">
+ <div class="card prob"><span class="tag p">문제 4</span>
+ <p>10월 초 3주는 주 30편 안팎을 올리고, 11월 초에는 주 4~8편으로 줄었습니다. 하루 최다 <b data-draw="kpi" data-k="one_day_max" data-source="kpi" data-field="value" data-where="key=one_day_max">19</b>편을 한꺼번에 올린 날도 있습니다. 주별 조회수는 발행 수와 함께 오르내렸습니다(상관 <b data-draw="kpi" data-k="weekly_corr" data-source="kpi" data-field="value" data-where="key=weekly_corr">0.8</b>). 시험 시즌이 겹쳐 있어 "글을 많이 써서 조회가 늘었다"고 단정할 수는 없지만, 쉬는 주에 조회가 꺼지는 것은 분명합니다.</p>
+ <p>독자는 저녁(오후 8~10시)에 가장 많이 보고, 월요일이 가장 많고 토요일이 가장 적습니다.</p></div>
+ <div class="card sol"><span class="tag s">해결 4</span>
+ <p><b>주 5편(월~금), 저녁 8~9시 예약 발행</b>으로 고정합니다.</p>
+ <ul><li>시험 직후 분석이 몰리면 하루 2편까지만 올리고 나머지는 예약</li>
+ <li>강사는 매주 월요일까지 분석 자료만 제출 → 마케팅팀이 템플릿으로 편집(기존 결정)</li>
+ <li>월요일 아침에는 그 주 핵심 글(시간표·설명회)을 배치</li></ul>
+ <div class="why"><b class="h">네이버가 이렇게 작동해서</b>C-Rank는 블로그가 <b>꾸준히 활동하는지</b>도 봅니다. 또 형식이 거의 같은 글을 하루에 여러 편 올리면 네이버의 <b>유사문서 판단</b>에 묶여 일부만 노출될 수 있습니다. 같은 15편이라도 3주에 나누면 매주 새 글이 생기고, 학부모가 실제로 보는 저녁 시간에 최신 글이 걸립니다.</div></div>
+</div>
+<div class="term" id="term4"><div class="card tshort"><span class="tag s">해결 4 · 단기 (바로~4주)</span><ul><li>주 5편 발행 캘린더(월~금) 작성</li><li>예약 발행 저녁 8~9시, 하루 2편 상한</li><li>강사 자료 마감: 매주 월요일</li></ul></div><div class="card tlong"><span class="tag l">해결 4 · 장기 (분기~1년)</span><ul><li>학사일정 기반 연간 콘텐츠 캘린더: 시험 2주 전 대비글 → 시험 직후 분석 → 방학 4주 전 모집</li><li>비수기(시험 없는 달)용 정보글 10편 미리 비축</li><li>분기마다 요일·시간대 통계로 발행 시간 재조정</li></ul></div></div>
+<p class="muted" style="margin-top:8px"><a href="#how4">→ 해결 4을 어느 플랫폼에서 어떻게 하는지 보기</a> · <a href="#naver">네이버 작동 원리 보기</a></p>
+<details class="sd" id="sol4" open=""><summary>해결 4 자세히 보기: 전과 후, 목표 숫자, 순서, 흔한 실수</summary>
+<div class="sd-b">
+<div class="ba"><div class="ba-c bef"><span class="rh">지금(전)</span>8/6 하루 19편, 10월 초 주 30편, 11월 초 주 4~8편</div><div class="ba-ar">→</div><div class="ba-c aft"><span class="rh">바꾼 뒤(후)</span>월~금 하루 1편, 저녁 8~9시 예약. 시험 직후에도 하루 2편까지</div></div>
+<p class="sd-why"><b>왜 이렇게 바꾸나:</b> C-Rank는 꾸준함을 봅니다. 몰아 올린 같은 틀의 글은 서로 비슷해 유사문서로 묶일 수 있습니다. 독자가 가장 많은 저녁 8~10시에 새 글이 있어야 첫 반응이 빨리 붙습니다.</p>
+<div class="sd-g">
+ <div><span class="rh">목표 숫자(제안)</span><div class="tw" style="margin-top:4px"><table class="sd-t"><thead><tr><th>지표</th><th>지금</th><th>4주 뒤</th><th>분기 뒤</th></tr></thead><tbody><tr><td>주 발행 편수</td><td class="n">4~30편(들쭉날쭉)</td><td class="n">주 5편</td><td class="n">주 5편 유지율 90%</td></tr><tr><td>하루 3편 이상 발행한 날</td><td class="n">있음(최다 19편)</td><td class="n">0일</td><td class="n">0일</td></tr></tbody></table></div>
+ <p class="muted" style="margin-top:6px">담당·시간: 마케팅: 매주 금요일 다음 주 5편 예약(1시간)</p></div>
+ <div><span class="rh">자세한 순서</span><ol><li>구글 캘린더에 월~금 고정 칸</li><li>월 시간표·설명회 / 화~목 분석·정보 / 금 강사 브랜드관</li><li>글쓰기 → 발행 → 예약 → 20:30</li><li>시험 직후 몰리면 남는 글은 다음 날로 밀기</li><li>매주 금요일 발행 수 기록</li></ol></div>
+</div>
+<div class="sd-g">
+ <div class="sd-mk"><span class="rh">흔한 실수</span><ul><li>자료가 모였다고 한 번에 올리기</li><li>예약 시간을 오전으로(독자 적은 시간)</li><li>비는 주를 만들고 다음 주에 몰아서 보충</li></ul></div>
+ <div><span class="rh">관련 실행 순위</span><div class="rm" style="margin-top:4px"><a class="pc" href="#f7">지금 7</a> <a class="pc" href="#m1">관리 1</a> <a class="pc" href="#m9">관리 9</a> <a class="pc" href="#m19">관리 19</a></div></div>
+</div>
+</div></details>
+</section>
+
+<section id="p5">
+<h2><span class="no" style="display:inline-grid;margin-right:8px">5</span>강좌 홍보가 40%, 블로그 주제가 흩어져 있습니다<span class="lv b3">3단계 진단</span></h2>
+<p class="pre">먼저 알아둘 말: <a href="#w-category">카테고리</a>, <a href="#w-crank">C-Rank</a></p>
+<div class="pair">
+ <div class="card prob"><span class="tag p">문제 5</span>
+ <p>396편 중 <b data-draw="kpi" data-k="promo_share" data-source="kpi" data-field="value" data-where="key=promo_share">40.4</b>%가 "○○T 개강·특강" 같은 강좌 홍보입니다. 강사마다 제목 형식(▶, ≪≫, 이모지)이 달라 블로그가 한 학원의 정보 창구라기보다 강사별 게시판처럼 보입니다.</p>
+ <p>강좌 홍보 글의 조회 가운데 값은 51회로 평범하고, 같은 반을 여러 글로 나눠 알린 경우도 많습니다.</p></div>
+ <div class="card sol"><span class="tag s">해결 5</span>
+ <p><b>카테고리 5개</b>로 정리합니다(이미 정한 안): 학교별 분석 / 학년별 / 강사 브랜드관 / 입시·설명회 / 학원 안내.</p>
+ <ul><li>강사 이름은 과목 브랜드라 유지하되, "강사 브랜드관" 카테고리에 모으고 학교 분석 글과 서로 링크</li>
+ <li>제목 앞 기호·이모지는 빼고 "[학교 과목 내신]" 꼬리표로 통일</li>
+ <li>같은 반 홍보는 1편으로 합치고, 시간표 글(가운데 값 134회)로 연결</li></ul>
+ <div class="why"><b class="h">네이버가 이렇게 작동해서</b>C-Rank는 블로그의 <b>주제 일관성</b>을 봅니다. 카테고리가 학교·학년·과목 기준으로 정리되면 "일산 고교 내신"이라는 한 주제를 깊게 다루는 블로그로 읽힙니다. 학부모도 카테고리만 보고 우리 아이 학교 글을 찾을 수 있습니다.</div></div>
+</div>
+<div class="term" id="term5"><div class="card tshort"><span class="tag s">해결 5 · 단기 (바로~4주)</span><ul><li>카테고리 5개로 개편, 기존 글 이동</li><li>제목 앞 기호·이모지 빼기 규칙 공지</li><li>같은 반 홍보는 1편으로 통합하고 시간표 글로 연결</li></ul></div><div class="card tlong"><span class="tag l">해결 5 · 장기 (분기~1년)</span><ul><li>강사 브랜드관: 강사별 소개 + 성과 + 분석 글 모음 허브</li><li>글 구성 목표(제안): 강좌 홍보 40% → 30% 이하, 정보·분석 70% 이상</li><li>반기마다 카테고리별 조회·상담 기여 점검</li></ul></div></div>
+<p class="muted" style="margin-top:8px"><a href="#how5">→ 해결 5을 어느 플랫폼에서 어떻게 하는지 보기</a> · <a href="#naver">네이버 작동 원리 보기</a></p>
+<details class="sd" id="sol5" open=""><summary>해결 5 자세히 보기: 전과 후, 목표 숫자, 순서, 흔한 실수</summary>
+<div class="sd-b">
+<div class="ba"><div class="ba-c bef"><span class="rh">지금(전)</span>카테고리 = 강사 이름. 같은 반 홍보 글 여러 편, 제목 앞 ▶·≪≫·이모지</div><div class="ba-ar">→</div><div class="ba-c aft"><span class="rh">바꾼 뒤(후)</span>카테고리 5개(학교별 분석/학년별/강사 브랜드관/입시·설명회/학원 안내). 같은 반 홍보 1편 + 시간표 글 링크</div></div>
+<p class="sd-why"><b>왜 이렇게 바꾸나:</b> C-Rank의 맥락은 블로그가 한 주제에 얼마나 집중하는지 봅니다. 학교·학년 중심으로 정리되면 "일산 고교 내신" 출처로 읽히고, 강사 이름은 브랜드관에서 살아 있어 강사 검색도 놓치지 않습니다.</p>
+<div class="sd-g">
+ <div><span class="rh">목표 숫자(제안)</span><div class="tw" style="margin-top:4px"><table class="sd-t"><thead><tr><th>지표</th><th>지금</th><th>4주 뒤</th><th>분기 뒤</th></tr></thead><tbody><tr><td>강좌 홍보 비중</td><td class="n">40.4%</td><td class="n">35%</td><td class="n">30% 이하</td></tr><tr><td>카테고리 없는 글</td><td class="n">있음</td><td class="n">0편</td><td class="n">0편</td></tr></tbody></table></div>
+ <p class="muted" style="margin-top:6px">담당·시간: 마케팅: 카테고리 개편·글 이동 반나절, 이후 월말 비중 점검 15분</p></div>
+ <div><span class="rh">자세한 순서</span><ol><li>관리 → 메뉴·글·동영상 관리 → 카테고리 관리</li><li>상위 5개 만들고 학교 8개를 하위로</li><li>글 관리에서 기존 글 선택 → 카테고리 이동</li><li>강사 카테고리는 '강사 브랜드관' 아래로(삭제 금지)</li><li>월말 카테고리별 글 수로 홍보 비중 계산</li></ol></div>
+</div>
+<div class="sd-g">
+ <div class="sd-mk"><span class="rh">흔한 실수</span><ul><li>카테고리를 10개 넘게 잘게 쪼개기</li><li>강사 카테고리를 지워 기존 링크를 깨기</li><li>홍보 글을 정보 카테고리에 섞기</li></ul></div>
+ <div><span class="rh">관련 실행 순위</span><div class="rm" style="margin-top:4px"><a class="pc" href="#f11">지금 11</a> <a class="pc" href="#f18">지금 18</a> <a class="pc" href="#m11">관리 11</a> <a class="pc" href="#m16">관리 16</a></div></div>
+</div>
+</div></details>
+</section>
+
+<section id="p6">
+<h2><span class="no" style="display:inline-grid;margin-right:8px">6</span>오래 읽히는 정보글이 없습니다<span class="lv b3">3단계 진단</span></h2>
+<p class="pre">먼저 알아둘 말: <a href="#w-route">유입경로</a>, <a href="#w-neighbor">이웃·피드</a>, <a href="#w-evergreen">상시 정보글</a>, <a href="#w-geo">GEO</a></p>
+<div class="card" id="c-routes" data-embeddable="">
+<h3>블로그로 들어온 통로(월별 비중 %)</h3>
+<p class="muted">네이버 유입분석 원본 6~11월. 블로그 안 = 이웃 새 글·피드·블로그 홈</p>
+<div class="chart" data-draw="routes" data-source="routes" style="min-height:260px"><svg height="240" role="img" aria-label="월별 블로그 유입 경로 비중"><g transform="translate(37.109375,0)" fill="none" font-size="10" font-family="sans-serif" text-anchor="end"><g class="tick" opacity="1" transform="translate(0,212.5)"><line stroke="currentColor" x2="843.515625" style="stroke: var(--cds-chart-grid);"></line><text fill="currentColor" x="-3" dy="0.32em">0%</text></g><g class="tick" opacity="1" transform="translate(0,151.5769230769231)"><line stroke="currentColor" x2="843.515625" style="stroke: var(--cds-chart-grid);"></line><text fill="currentColor" x="-3" dy="0.32em">20%</text></g><g class="tick" opacity="1" transform="translate(0,90.65384615384615)"><line stroke="currentColor" x2="843.515625" style="stroke: var(--cds-chart-grid);"></line><text fill="currentColor" x="-3" dy="0.32em">40%</text></g><g class="tick" opacity="1" transform="translate(0,29.73076923076922)"><line stroke="currentColor" x2="843.515625" style="stroke: var(--cds-chart-grid);"></line><text fill="currentColor" x="-3" dy="0.32em">60%</text></g></g><g transform="translate(0,212)" fill="none" font-size="10" font-family="sans-serif" text-anchor="middle"><path class="domain" stroke="currentColor" d="M47.609375,6V0.5H881.125V6" style="stroke: var(--cds-chart-axis);"></path><g class="tick" opacity="1" transform="translate(47.609375,0)"><text fill="currentColor" y="9" dy="0.71em">6월</text></g><g class="tick" opacity="1" transform="translate(214.3125,0)"><text fill="currentColor" y="9" dy="0.71em">7월</text></g><g class="tick" opacity="1" transform="translate(381.015625,0)"><text fill="currentColor" y="9" dy="0.71em">8월</text></g><g class="tick" opacity="1" transform="translate(547.71875,0)"><text fill="currentColor" y="9" dy="0.71em">9월</text></g><g class="tick" opacity="1" transform="translate(714.421875,0)"><text fill="currentColor" y="9" dy="0.71em">10월</text></g><g class="tick" opacity="1" transform="translate(881.125,0)"><text fill="currentColor" y="9" dy="0.71em">11월</text></g></g><path fill="none" stroke-width="2.5" d="M47.109,60.606L213.813,42.329L380.516,63.043L547.219,65.175L713.922,45.68L880.625,74.923" style="stroke: rgb(59, 111, 212);"></path><circle cx="47.109375" cy="60.60615384615383" r="3" style="fill: rgb(59, 111, 212);"></circle><circle cx="213.8125" cy="42.32923076923075" r="3" style="fill: rgb(59, 111, 212);"></circle><circle cx="380.515625" cy="63.04307692307694" r="3" style="fill: rgb(59, 111, 212);"></circle><circle cx="547.21875" cy="65.1753846153846" r="3" style="fill: rgb(59, 111, 212);"></circle><circle cx="713.921875" cy="45.68000000000001" r="3" style="fill: rgb(59, 111, 212);"></circle><circle cx="880.625" cy="74.92307692307693" r="3" style="fill: rgb(59, 111, 212);"></circle><path fill="none" stroke-width="2.5" d="M47.109,124.575L213.813,117.265L380.516,152.6L547.219,131.886L713.922,109.345L880.625,81.32" style="stroke: rgb(217, 130, 43);"></path><circle cx="47.109375" cy="124.57538461538462" r="3" style="fill: rgb(217, 130, 43);"></circle><circle cx="213.8125" cy="117.26461538461538" r="3" style="fill: rgb(217, 130, 43);"></circle><circle cx="380.515625" cy="152.59999999999997" r="3" style="fill: rgb(217, 130, 43);"></circle><circle cx="547.21875" cy="131.88615384615386" r="3" style="fill: rgb(217, 130, 43);"></circle><circle cx="713.921875" cy="109.34461538461537" r="3" style="fill: rgb(217, 130, 43);"></circle><circle cx="880.625" cy="81.32" r="3" style="fill: rgb(217, 130, 43);"></circle><path fill="none" stroke-width="2.5" d="M47.109,173.314L213.813,184.585L380.516,129.449L547.219,160.52L713.922,189.154L880.625,188.849" style="stroke: rgb(42, 157, 110);"></path><circle cx="47.109375" cy="173.31384615384616" r="3" style="fill: rgb(42, 157, 110);"></circle><circle cx="213.8125" cy="184.5846153846154" r="3" style="fill: rgb(42, 157, 110);"></circle><circle cx="380.515625" cy="129.44923076923075" r="3" style="fill: rgb(42, 157, 110);"></circle><circle cx="547.21875" cy="160.51999999999998" r="3" style="fill: rgb(42, 157, 110);"></circle><circle cx="713.921875" cy="189.15384615384613" r="3" style="fill: rgb(42, 157, 110);"></circle><circle cx="880.625" cy="188.84923076923076" r="3" style="fill: rgb(42, 157, 110);"></circle><path fill="none" stroke-width="1.5" d="M47.109,194.332L213.813,204.08L380.516,206.212L547.219,197.683L713.922,204.385L880.625,207.431" style="stroke: var(--cds-chart-muted);"></path><circle cx="47.109375" cy="194.3323076923077" r="3" style="fill: var(--cds-chart-muted);"></circle><circle cx="213.8125" cy="204.07999999999998" r="3" style="fill: var(--cds-chart-muted);"></circle><circle cx="380.515625" cy="206.21230769230766" r="3" style="fill: var(--cds-chart-muted);"></circle><circle cx="547.21875" cy="197.68307692307692" r="3" style="fill: var(--cds-chart-muted);"></circle><circle cx="713.921875" cy="204.3846153846154" r="3" style="fill: var(--cds-chart-muted);"></circle><circle cx="880.625" cy="207.43076923076922" r="3" style="fill: var(--cds-chart-muted);"></circle><path fill="none" stroke-width="1.5" d="M47.109,209.868L213.813,212L380.516,208.345L547.219,209.868L713.922,212L880.625,208.345" style="stroke: var(--cds-chart-muted);"></path><circle cx="47.109375" cy="209.86769230769232" r="3" style="fill: var(--cds-chart-muted);"></circle><circle cx="213.8125" cy="212" r="3" style="fill: var(--cds-chart-muted);"></circle><circle cx="380.515625" cy="208.3446153846154" r="3" style="fill: var(--cds-chart-muted);"></circle><circle cx="547.21875" cy="209.86769230769232" r="3" style="fill: var(--cds-chart-muted);"></circle><circle cx="713.921875" cy="212" r="3" style="fill: var(--cds-chart-muted);"></circle><circle cx="880.625" cy="208.3446153846154" r="3" style="fill: var(--cds-chart-muted);"></circle><path fill="none" stroke-width="1.5" d="M47.109,204.689L213.813,207.126L380.516,207.735L547.219,202.252L713.922,206.822L880.625,206.212" style="stroke: var(--cds-chart-muted);"></path><circle cx="47.109375" cy="204.68923076923076" r="3" style="fill: var(--cds-chart-muted);"></circle><circle cx="213.8125" cy="207.12615384615387" r="3" style="fill: var(--cds-chart-muted);"></circle><circle cx="380.515625" cy="207.73538461538462" r="3" style="fill: var(--cds-chart-muted);"></circle><circle cx="547.21875" cy="202.25230769230768" r="3" style="fill: var(--cds-chart-muted);"></circle><circle cx="713.921875" cy="206.82153846153847" r="3" style="fill: var(--cds-chart-muted);"></circle><circle cx="880.625" cy="206.21230769230766" r="3" style="fill: var(--cds-chart-muted);"></circle><text x="886.625" y="74.92307692307693" dy=".32em" style="fill: rgb(59, 111, 212);">블로그 안</text><text x="886.625" y="89.92307692307693" dy=".32em" style="fill: rgb(217, 130, 43);">네이버 검색</text><text x="886.625" y="188.84923076923076" dy=".32em" style="fill: rgb(42, 157, 110);">Google</text><rect x="-36.2421875" width="166.703125" y="14" height="198" style="fill: transparent;"></rect><rect x="130.4609375" width="166.703125" y="14" height="198" style="fill: transparent;"></rect><rect x="297.1640625" width="166.703125" y="14" height="198" style="fill: transparent;"></rect><rect x="463.8671875" width="166.703125" y="14" height="198" style="fill: transparent;"></rect><rect x="630.5703125" width="166.703125" y="14" height="198" style="fill: transparent;"></rect><rect x="797.2734375" width="166.703125" y="14" height="198" style="fill: transparent;"></rect></svg></div>
+<div class="legend" data-draw="routesLegend"><span><i style="background: rgb(59, 111, 212);"></i>블로그 안(이웃·피드·블로그홈)</span><span><i style="background: rgb(217, 130, 43);"></i>네이버 검색</span><span><i style="background: rgb(42, 157, 110);"></i>Google</span><span><i style="background: var(--cds-chart-muted);"></i>네이버 메인</span><span><i style="background: var(--cds-chart-muted);"></i>플레이스</span><span><i style="background: var(--cds-chart-muted);"></i>기타</span></div>
+</div>
+<div class="pair">
+ <div class="card prob"><span class="tag p">문제 6</span>
+ <p>6개월 내내 가장 많이 읽힌 글 중 하나는 <b>3년 전 "2023년 9월 모의평가 등급컷"</b>입니다. 월간 상위 100에 잡힌 조회만 <b data-draw="kpi" data-k="gradecut_views" data-source="kpi" data-field="value" data-where="key=gradecut_views">3,075</b>회이고, 이 글 덕에 8월에는 Google 유입이 <b data-draw="kpi" data-k="google_aug" data-source="kpi" data-field="value" data-where="key=google_aug">27.1</b>%까지 올랐습니다.</p>
+ <p>6월에는 상위 100 조회의 <b data-draw="kpi" data-k="old_jun" data-source="kpi" data-field="value" data-where="key=old_jun">38.2</b>%가 이런 옛 글에서 왔지만, 11월에는 <b data-draw="kpi" data-k="old_nov" data-source="kpi" data-field="value" data-where="key=old_nov">6.6</b>%로 줄었습니다. 새 글은 시즌이 지나면 읽히지 않는 공지형이 대부분이라, 계속 사람을 데려오는 글이 쌓이지 않고 있습니다.</p></div>
+ <div class="card sol"><span class="tag s">해결 6</span>
+ <p><b>매년 같은 주소로 갱신하는 "상시 정보글"</b>을 만듭니다.</p>
+ <ul><li>2027 수능·모의평가 등급컷 총정리(시험 직후 갱신)</li>
+ <li>서바이벌 프로·더프리미엄 모의고사 일정·신청 총정리(검색어 "서프 일정"이 반복 등장)</li>
+ <li>통합사회 1·2 차이와 2028 수능 대비(검색어 "통합사회 1 2 차이")</li>
+ <li>5등급제 내신 Q&amp;A, 일산 윈터스쿨 고르는 법</li></ul>
+ <div class="why"><b class="h">네이버·Google·AI 검색이 이렇게 작동해서</b>Google은 오래 쓸모 있는 글을 계속 보여주고, 네이버 검색 유입도 6월 28.7%에서 11월 42.9%로 커졌습니다. ChatGPT 같은 AI 검색(<b>GEO</b>)과 네이버 AI 브리핑(<b>AEO</b>)은 날짜·표·정의가 분명한 글을 인용합니다. 회차 공지는 이 정보글로 연결해, 공지의 조회가 정보글에 쌓이게 합니다.</div></div>
+</div>
+<div class="term" id="term6"><div class="card tshort"><span class="tag s">해결 6 · 단기 (바로~4주)</span><ul><li>상시 정보글 3편: 서프·더프 일정 총정리, 통합사회 1·2 차이, 2027 등급컷</li><li>기존 회차 공지글에 정보글 링크 추가</li></ul></div><div class="card tlong"><span class="tag l">해결 6 · 장기 (분기~1년)</span><ul><li>상시 정보글 12편 연간 갱신표(같은 주소로 매년 업데이트)</li><li>티스토리·홈페이지에 재작성 사본으로 Google·AI 검색까지 확장</li><li>서치어드바이저·서치콘솔 등록 후 노출·클릭 월 1회 기록</li></ul></div></div>
+<p class="muted" style="margin-top:8px"><a href="#how6">→ 해결 6을 어느 플랫폼에서 어떻게 하는지 보기</a> · <a href="#naver">네이버 작동 원리 보기</a></p>
+<details class="sd" id="sol6" open=""><summary>해결 6 자세히 보기: 전과 후, 목표 숫자, 순서, 흔한 실수</summary>
+<div class="sd-b">
+<div class="ba"><div class="ba-c bef"><span class="rh">지금(전)</span>3년 전 '2023 9월 모평 등급컷' 글 하나가 6개월 3,075회. 새 등급컷 글은 매번 새 주소</div><div class="ba-ar">→</div><div class="ba-c aft"><span class="rh">바꾼 뒤(후)</span>[등급컷 총정리] 2027 수능·모의고사 등급컷(계속 업데이트) 1편을 같은 주소에서 시험마다 갱신</div></div>
+<p class="sd-why"><b>왜 이렇게 바꾸나:</b> 같은 주소를 고치면 그동안 쌓인 반응(Chain)과 최신성(D.I.A.+)을 함께 가집니다. 새 주소로 쓰면 반응이 흩어지고 비슷한 글끼리 경쟁합니다. 이런 글은 비수기에도 조회 바닥을 받쳐 줍니다.</p>
+<div class="sd-g">
+ <div><span class="rh">목표 숫자(제안)</span><div class="tw" style="margin-top:4px"><table class="sd-t"><thead><tr><th>지표</th><th>지금</th><th>4주 뒤</th><th>분기 뒤</th></tr></thead><tbody><tr><td>상시 정보글</td><td class="n">0편</td><td class="n">2편</td><td class="n">5편</td></tr><tr><td>6월 이전 글이 차지한 조회 비중</td><td class="n">6.6%(11월)</td><td class="n">10%</td><td class="n">20%</td></tr></tbody></table></div>
+ <p class="muted" style="margin-top:6px">담당·시간: 마케팅: 첫 작성 3시간, 시험마다 갱신 30분</p></div>
+ <div><span class="rh">자세한 순서</span><ol><li>주제 3개 정하기: 등급컷 / 모의고사(서프) 일정 / 통합사회 등 새 과목</li><li>제목에 '총정리'와 '(계속 업데이트)'</li><li>맨 위 '마지막 업데이트 날짜'</li><li>시험별 표를 글자로, 출처 명시</li><li>시험 끝나면 표 한 줄 추가 후 수정 발행</li></ol></div>
+</div>
+<div class="sd-g">
+ <div class="sd-mk"><span class="rh">흔한 실수</span><ul><li>해마다 새 글로 다시 쓰기</li><li>출처 없는 숫자</li><li>갱신 날짜를 안 바꾸기</li></ul></div>
+ <div><span class="rh">관련 실행 순위</span><div class="rm" style="margin-top:4px"><a class="pc" href="#f9">지금 9</a> <a class="pc" href="#f20">지금 20</a> <a class="pc" href="#m6">관리 6</a> <a class="pc" href="#m15">관리 15</a></div></div>
+</div>
+</div></details>
+</section>
+
+<section id="p7">
+<h2><span class="no" style="display:inline-grid;margin-right:8px">7</span>블로그와 스마트플레이스가 따로 놉니다<span class="lv b3">3단계 진단</span></h2>
+<p class="pre">먼저 알아둘 말: <a href="#w-place">스마트플레이스</a>, <a href="#w-corr">상관</a></p>
+<div class="card" id="c-place" data-embeddable="">
+<h3>블로그 월 조회수와 스마트플레이스 월 유입</h3>
+<p class="muted">6~11월. 두 숫자는 서로 다른 시스템의 값이라 크기를 직접 비교하지 않습니다</p>
+<div class="chart" data-draw="place" data-source="monthly" style="min-height:240px"><svg height="240" role="img" aria-label="블로그 월 조회수와 플레이스 월 유입"><g transform="translate(48.0625,0)" fill="none" font-size="10" font-family="sans-serif" text-anchor="end"><g class="tick" opacity="1" transform="translate(0,212.5)"><line stroke="currentColor" x2="893.9375" style="stroke: var(--cds-chart-grid);"></line><text fill="currentColor" x="-3" dy="0.32em">0</text></g><g class="tick" opacity="1" transform="translate(0,179.50000000000003)"><line stroke="currentColor" x2="893.9375" style="stroke: var(--cds-chart-grid);"></line><text fill="currentColor" x="-3" dy="0.32em">2,000</text></g><g class="tick" opacity="1" transform="translate(0,146.5)"><line stroke="currentColor" x2="893.9375" style="stroke: var(--cds-chart-grid);"></line><text fill="currentColor" x="-3" dy="0.32em">4,000</text></g><g class="tick" opacity="1" transform="translate(0,113.5)"><line stroke="currentColor" x2="893.9375" style="stroke: var(--cds-chart-grid);"></line><text fill="currentColor" x="-3" dy="0.32em">6,000</text></g><g class="tick" opacity="1" transform="translate(0,80.5)"><line stroke="currentColor" x2="893.9375" style="stroke: var(--cds-chart-grid);"></line><text fill="currentColor" x="-3" dy="0.32em">8,000</text></g><g class="tick" opacity="1" transform="translate(0,47.5)"><line stroke="currentColor" x2="893.9375" style="stroke: var(--cds-chart-grid);"></line><text fill="currentColor" x="-3" dy="0.32em">10,000</text></g><g class="tick" opacity="1" transform="translate(0,14.5)"><line stroke="currentColor" x2="893.9375" style="stroke: var(--cds-chart-grid);"></line><text fill="currentColor" x="-3" dy="0.32em">12,000</text></g></g><g transform="translate(0,212)" fill="none" font-size="10" font-family="sans-serif" text-anchor="middle"><path class="domain" stroke="currentColor" d="M58.5625,6V0.5H942.5V6" style="stroke: var(--cds-chart-axis);"></path><g class="tick" opacity="1" transform="translate(58.5625,0)"><text fill="currentColor" y="9" dy="0.71em">6월</text></g><g class="tick" opacity="1" transform="translate(235.35,0)"><text fill="currentColor" y="9" dy="0.71em">7월</text></g><g class="tick" opacity="1" transform="translate(412.1375,0)"><text fill="currentColor" y="9" dy="0.71em">8월</text></g><g class="tick" opacity="1" transform="translate(588.925,0)"><text fill="currentColor" y="9" dy="0.71em">9월</text></g><g class="tick" opacity="1" transform="translate(765.7125,0)"><text fill="currentColor" y="9" dy="0.71em">10월</text></g><g class="tick" opacity="1" transform="translate(942.5,0)"><text fill="currentColor" y="9" dy="0.71em">11월</text></g></g><path fill="none" stroke-width="2.5" d="M58.063,117.488L234.85,38.519L411.638,120.111L588.425,123.626L765.213,37.446L942,52.148" style="stroke: rgb(59, 111, 212);"></path><circle cx="58.0625" cy="117.48799999999999" r="3" style="fill: rgb(59, 111, 212);"></circle><circle cx="234.85" cy="38.519000000000005" r="3" style="fill: rgb(59, 111, 212);"></circle><circle cx="411.6375" cy="120.11149999999999" r="3" style="fill: rgb(59, 111, 212);"></circle><circle cx="588.425" cy="123.62599999999999" r="3" style="fill: rgb(59, 111, 212);"></circle><circle cx="765.2125" cy="37.446499999999986" r="3" style="fill: rgb(59, 111, 212);"></circle><circle cx="942" cy="52.147999999999996" r="3" style="fill: rgb(59, 111, 212);"></circle><path fill="none" stroke-width="2.5" d="M58.063,162.137L234.85,143.608L411.638,163.639L588.425,172.582L765.213,156.626L942,155.108" style="stroke: rgb(217, 130, 43);"></path><circle cx="58.0625" cy="162.137" r="3" style="fill: rgb(217, 130, 43);"></circle><circle cx="234.85" cy="143.6075" r="3" style="fill: rgb(217, 130, 43);"></circle><circle cx="411.6375" cy="163.6385" r="3" style="fill: rgb(217, 130, 43);"></circle><circle cx="588.425" cy="172.58150000000003" r="3" style="fill: rgb(217, 130, 43);"></circle><circle cx="765.2125" cy="156.62599999999998" r="3" style="fill: rgb(217, 130, 43);"></circle><circle cx="942" cy="155.108" r="3" style="fill: rgb(217, 130, 43);"></circle><rect x="-30.331249999999997" width="176.7875" y="14" height="198" style="fill: transparent;"></rect><rect x="146.45625" width="176.7875" y="14" height="198" style="fill: transparent;"></rect><rect x="323.24375" width="176.7875" y="14" height="198" style="fill: transparent;"></rect><rect x="500.03124999999994" width="176.7875" y="14" height="198" style="fill: transparent;"></rect><rect x="676.81875" width="176.7875" y="14" height="198" style="fill: transparent;"></rect><rect x="853.60625" width="176.7875" y="14" height="198" style="fill: transparent;"></rect></svg></div>
+<div class="legend"><span><i data-draw="lg4" style="background: rgb(59, 111, 212);"></i>블로그 조회수</span><span><i data-draw="lg5" style="background: rgb(217, 130, 43);"></i>플레이스 유입</span></div>
+</div>
+<div class="pair">
+ <div class="card prob"><span class="tag p">문제 7</span>
+ <p>스마트플레이스에는 6개월간 <b data-draw="kpi" data-k="place_total" data-source="kpi" data-field="value" data-where="key=place_total">19,291</b>회 들어왔는데, 그중 블로그에서 넘어간 것은 확인된 달 합계 <b data-draw="kpi" data-k="place_from_blog" data-source="kpi" data-field="value" data-where="key=place_from_blog">160</b>회뿐입니다. 반대로 블로그 방문 중 플레이스에서 온 비중은 평균 <b data-draw="kpi" data-k="blog_from_place" data-source="kpi" data-field="value" data-where="key=blog_from_place">0.6</b>%입니다.</p>
+ <p>두 채널은 같은 달에 함께 오르내리지만(상관 <b data-draw="kpi" data-k="place_corr" data-source="kpi" data-field="value" data-where="key=place_corr">0.84</b>), 이는 모집 시즌에 둘 다 관심이 늘어서일 가능성이 크고, 서로 사람을 보내준다는 뜻은 아닙니다. 12월 1~15일에는 플레이스 유입 중 네이버 검색(58%)이 지도(39%)를 앞섰습니다.</p></div>
+ <div class="card sol"><span class="tag s">해결 7</span>
+ <ul><li>모든 글 끝에 <b>네이버 지도(장소) 첨부</b> + "상담·위치 보기" 한 줄</li>
+ <li>스마트플레이스 <b>소식</b>에 주 1회 블로그 대표 글(시간표·설명회·학교 분석) 연결</li>
+ <li>플레이스 <b>블로그 리뷰</b> 탭에 우리 글이 걸리도록 학원명·주소 정확히 표기</li>
+ <li>상담 후 재원생 학부모께 플레이스 리뷰·저장 부탁(문자 템플릿)</li></ul>
+ <div class="why"><b class="h">네이버가 이렇게 작동해서</b>네이버 플레이스 순위는 검색어와의 <b>적합도</b>, 저장·리뷰·클릭 같은 <b>인기도</b>, <b>거리</b>를 함께 봅니다. 블로그 독자를 플레이스로 보내 저장·길찾기·전화로 이어지게 하면, 그 행동이 다시 플레이스 노출을 돕습니다. 플레이스는 학원을 "고르는" 단계, 블로그는 "믿게 되는" 단계라 서로 연결돼야 합니다.</div></div>
+</div>
+<div class="term" id="term7"><div class="card tshort"><span class="tag s">해결 7 · 단기 (바로~4주)</span><ul><li>새 글마다 네이버 지도 첨부 + "상담·위치 보기" 한 줄</li><li>플레이스 소식에 주 1회 대표 글 연결</li><li>스마트콜·네이버 예약 켜기</li></ul></div><div class="card tlong"><span class="tag l">해결 7 · 장기 (분기~1년)</span><ul><li>재원생 학부모 리뷰·저장 캠페인(학기마다)</li><li>플레이스 대표 키워드에 "학교명+학원" 반영, 업체 정보 정기 점검</li><li>분기마다 플레이스 유입 경로(검색·지도·블로그) 비교</li></ul></div></div>
+<p class="muted" style="margin-top:8px"><a href="#how7">→ 해결 7을 어느 플랫폼에서 어떻게 하는지 보기</a> · <a href="#naver">네이버 작동 원리 보기</a></p>
+<details class="sd" id="sol7" open=""><summary>해결 7 자세히 보기: 전과 후, 목표 숫자, 순서, 흔한 실수</summary>
+<div class="sd-b">
+<div class="ba"><div class="ba-c bef"><span class="rh">지금(전)</span>글에 지도·학원 위치 없음. 플레이스 소식과 블로그가 따로 운영</div><div class="ba-ar">→</div><div class="ba-c aft"><span class="rh">바꾼 뒤(후)</span>모든 글 하단에 지도(장소 첨부) + 상담 링크. 플레이스 소식에 주 1회 블로그 분석 글 요약·링크</div></div>
+<p class="sd-why"><b>왜 이렇게 바꾸나:</b> 플레이스 순위의 인기도는 업체가 언급되고 클릭되는 정도를 봅니다. 글이 학원 장소로 이어지면 언급·클릭이 쌓이고, 플레이스에서 블로그로 오는 길이 생기면 블로그의 연결(Chain)도 늘어납니다.</p>
+<div class="sd-g">
+ <div><span class="rh">목표 숫자(제안)</span><div class="tw" style="margin-top:4px"><table class="sd-t"><thead><tr><th>지표</th><th>지금</th><th>4주 뒤</th><th>분기 뒤</th></tr></thead><tbody><tr><td>블로그→플레이스 유입(월)</td><td class="n">약 40회</td><td class="n">100회</td><td class="n">200회</td></tr><tr><td>플레이스→블로그 비중</td><td class="n">0.6%</td><td class="n">2%</td><td class="n">5%</td></tr></tbody></table></div>
+ <p class="muted" style="margin-top:6px">담당·시간: 마케팅: 하단 블록 템플릿 30분, 소식 주 1회 15분</p></div>
+ <div><span class="rh">자세한 순서</span><ol><li>스마트에디터 → 장소 → '대치명인학원 백마캠퍼스' 첨부</li><li>하단 블록을 '자주 쓰는 글감'으로 저장</li><li>플레이스 관리자 → 소식 → 블로그 글 3줄 요약 + 링크</li><li>업체 설명에 대상 학교·과목 문장 추가</li><li>실제 학부모에게 리뷰 부탁(보상 금지)</li></ol></div>
+</div>
+<div class="sd-g">
+ <div class="sd-mk"><span class="rh">흔한 실수</span><ul><li>리뷰 이벤트·상품권(대가성 금지, 업체 단위 제재 가능)</li><li>지도 대신 주소만 글자로</li><li>플레이스 사진을 몇 년째 그대로 두기</li></ul></div>
+ <div><span class="rh">관련 실행 순위</span><div class="rm" style="margin-top:4px"><a class="pc" href="#f10">지금 10</a> <a class="pc" href="#f14">지금 14</a> <a class="pc" href="#f15">지금 15</a> <a class="pc" href="#m12">관리 12</a></div></div>
+</div>
+</div></details>
+</section>
+
+<section id="p8">
+<h2><span class="no" style="display:inline-grid;margin-right:8px">8</span>상담·등록으로 이어졌는지 알 수 없습니다<span class="lv b3">3단계 진단</span></h2>
+<p class="pre">먼저 알아둘 말: <a href="#w-conv">전환</a>, <a href="#w-utm">링크 꼬리표(UTM)</a>, <a href="#w-funnel">5단계 흐름</a></p>
+<div class="card">
+<h3>학부모가 지나가는 단계와 지금 볼 수 있는 것</h3>
+<div class="flow">
+ <div class="st"><b>① 검색·발견</b>검색 유입어, 유입 경로 비중 <span class="muted">있음</span></div><div class="ar">→</div>
+ <div class="st"><b>② 글 읽기</b>조회수, 평균 사용시간(2분 15초) <span class="muted">있음</span></div><div class="ar">→</div>
+ <div class="st"><b>③ 플레이스·문의</b>플레이스 유입 <span class="muted">일부</span>, 전화·길찾기 <span class="muted">없음</span></div><div class="ar">→</div>
+ <div class="st miss"><b>④ 상담</b>누가 어떤 글을 보고 왔는지 <span class="muted">없음</span></div><div class="ar">→</div>
+ <div class="st miss"><b>⑤ 등록</b>어떤 채널이 등록을 만들었는지 <span class="muted">없음</span></div>
+</div>
+</div>
+<div class="pair">
+ <div class="card prob"><span class="tag p">문제 8</span>
+ <p>네이버 통계는 개인이 어디서 시작해 무엇을 보고 상담했는지 알려주지 않습니다. 그래서 이 리포트의 "성과"는 모두 조회 단계까지이고, <b>어떤 글이 등록을 만들었는지는 추정조차 할 수 없습니다.</b></p>
+ <p>조회가 적은 시험분석이 실제로는 상담을 가장 많이 만들 수도 있습니다. 이걸 모르면 조회수만 보고 잘못 판단하게 됩니다.</p></div>
+ <div class="card sol"><span class="tag s">해결 8: 측정 설계 1장</span>
+ <ol><li><b>상담 끝에 한 질문</b>: "처음에 저희를 어떻게 알게 되셨어요?" 보기 9개 중 1개 기록(엑셀 "상담 경로 기록 양식" 시트, 드롭다운 포함). 검색했다면 검색어, 본 글 제목도</li>
+ <li><b>링크 꼬리표</b>: 블로그 글의 상담·설명회 신청 링크에 <code>?utm_source=naverblog&amp;utm_medium=post&amp;utm_campaign=2026-2final&amp;utm_content=baekseok1_math</code></li>
+ <li><b>채널별 신청 링크·카톡 문구 분리</b>: 블로그 버튼은 "[블로그] 상담 문의합니다"로 시작</li>
+ <li><b>스마트플레이스 스마트콜·네이버 예약 켜기</b>: 전화·예약 수를 숫자로</li>
+ <li><b>매주 월요일 집계</b>: 처음 알게 된 곳별 상담 수 → 등록 수</li></ol>
+ <div class="why"><b class="h">원장님께 요청</b>상담 선생님들이 1번 질문을 빠짐없이 기록해 주시면, 3개월 뒤에는 "어떤 글·채널이 등록을 만들었는지"를 숫자로 보고드릴 수 있습니다.</div></div>
+</div>
+<div class="term" id="term8"><div class="card tshort"><span class="tag s">해결 8 · 단기 (바로~4주)</span><ul><li>상담 끝 질문 1개 기록 시작(엑셀 양식)</li><li>신청 링크에 꼬리표(UTM), 카톡 시작 문구 채널별로 분리</li><li>매주 월요일 집계 시작</li></ul></div><div class="card tlong"><span class="tag l">해결 8 · 장기 (분기~1년)</span><ul><li>3개월 뒤: 채널별 상담 → 등록률 첫 보고</li><li>6개월 뒤: 글 종류별 등록 기여 추정, 조회수 대신 "상담 만든 글" 기준으로 평가</li><li>1년 뒤: 채널별 성과로 다음 해 마케팅 예산·인력 배분</li></ul></div></div>
+<p class="muted" style="margin-top:8px"><a href="#how8">→ 해결 8을 어느 플랫폼에서 어떻게 하는지 보기</a> · <a href="#naver">네이버 작동 원리 보기</a></p>
+<details class="sd" id="sol8" open=""><summary>해결 8 자세히 보기: 전과 후, 목표 숫자, 순서, 흔한 실수</summary>
+<div class="sd-b">
+<div class="ba"><div class="ba-c bef"><span class="rh">지금(전)</span>상담 기록에 '어떻게 알고 왔는지' 칸 없음. 블로그 링크에 꼬리표 없음</div><div class="ba-ar">→</div><div class="ba-c aft"><span class="rh">바꾼 뒤(후)</span>상담 첫 질문 "어떻게 알고 오셨어요?" + 드롭다운 기록. 블로그 링크 끝에 ?utm_source=naverblog&amp;utm_campaign=글번호</div></div>
+<p class="sd-why"><b>왜 이렇게 바꾸나:</b> 네이버는 조회까지만 압니다. 학원이 기록한 상담 경로와 링크 꼬리표 클릭을 나란히 놓아야 어느 글·채널이 문의 직전에 있었는지 추정할 수 있습니다(원인 단정이 아니라 추정).</p>
+<div class="sd-g">
+ <div><span class="rh">목표 숫자(제안)</span><div class="tw" style="margin-top:4px"><table class="sd-t"><thead><tr><th>지표</th><th>지금</th><th>4주 뒤</th><th>분기 뒤</th></tr></thead><tbody><tr><td>상담 경로 기록률</td><td class="n">0%</td><td class="n">80%</td><td class="n">95%</td></tr><tr><td>상담 중 출처 확인된 비중</td><td class="n">0%</td><td class="n">70%</td><td class="n">90%</td></tr></tbody></table></div>
+ <p class="muted" style="margin-top:6px">담당·시간: 데스크·실장: 상담마다 10초 / 마케팅: 주간 집계 20분</p></div>
+ <div><span class="rh">자세한 순서</span><ol><li>엑셀 '상담 경로 기록 양식'을 데스크 PC에</li><li>질문 문장 통일, 응답은 드롭다운</li><li>블로그면 "어떤 글이었어요?" 한 번 더</li><li>링크 꼬리표 규칙 시트대로 주소 만들기</li><li>월 1회 채널별 상담 수 집계 → 분기 리포트</li></ol></div>
+</div>
+<div class="sd-g">
+ <div class="sd-mk"><span class="rh">흔한 실수</span><ul><li>바쁠 때만 건너뛰기(빈칸이 많으면 숫자가 왜곡)</li><li>"인터넷"처럼 뭉뚱그린 답</li><li>꼬리표 규칙을 사람마다 다르게</li></ul></div>
+ <div><span class="rh">관련 실행 순위</span><div class="rm" style="margin-top:4px"><a class="pc" href="#f1">지금 1</a> <a class="pc" href="#f2">지금 2</a> <a class="pc" href="#f10">지금 10</a> <a class="pc" href="#m3">관리 3</a> <a class="pc" href="#m18">관리 18</a></div></div>
+</div>
+</div></details>
+</section>
+
+<section id="roadmap">
+<h2>단기·장기 로드맵 한 장<span class="lv b4">4단계 실행</span></h2>
+<p class="muted">왼쪽 두 칸이 단기(바로~4주), 오른쪽 두 칸이 장기(분기~1년)입니다. 숫자 목표는 이번 분석을 바탕으로 한 제안이며, 상담 기록이 쌓이면 다시 정합니다.</p>
+<div class="card" id="c-roadmap" data-embeddable="">
+<div class="lanes">
+<div class="lane hd"><div></div><div class="ph">1~2주</div><div class="ph">3~4주</div><div class="ph">1분기(~3개월)</div><div class="ph">1년</div></div>
+<div class="lane"><div class="ln">검색으로 새 학부모 (1·6)</div><div class="ph s">기말 분석 제목 공식 적용, 지역 글 2편</div><div class="ph s">상시 정보글 3편(서프 일정·통합사회·등급컷)</div><div class="ph l">검색어 지도 분기 갱신, 과목별 지역 글 5편</div><div class="ph l">정보글 12편 연간 갱신, 비브랜드 검색 50%</div></div>
+<div class="lane"><div class="ln">시험분석 (2·3)</div><div class="ph s">백마고1 이미지 교체, 빈 칸 상위 10칸</div><div class="ph s">허브글 3편, 고쳐 쓸 글 12편</div><div class="ph l">8개교 허브 완성, 강사 제출 양식 개편</div><div class="ph l">학교별 1년 출제 경향 연간 리포트</div></div>
+<div class="lane"><div class="ln">운영 리듬 (4·5)</div><div class="ph s">주 5편 캘린더, 저녁 예약 발행</div><div class="ph s">카테고리 5개 개편, 제목 기호 정리</div><div class="ph l">학사일정 기반 연간 캘린더, 강사 브랜드관</div><div class="ph l">홍보 30% 이하 · 정보 70% 이상</div></div>
+<div class="lane"><div class="ln">플레이스 연결 (7)</div><div class="ph s">새 글 지도 첨부, 스마트콜·예약 켜기</div><div class="ph s">플레이스 소식 주 1회 연결</div><div class="ph l">리뷰·저장 캠페인, 키워드 정비</div><div class="ph l">분기별 플레이스 경로 비교 정례화</div></div>
+<div class="lane"><div class="ln">측정 (8)</div><div class="ph s">상담 질문 1개, 링크 꼬리표 시작</div><div class="ph s">매주 월요일 집계 정착</div><div class="ph l">3개월: 채널별 상담→등록 첫 보고</div><div class="ph l">글·채널별 등록 기여로 예산 배분</div></div>
+</div>
+</div>
+</section>
+
+<section id="howto">
+<h2>플랫폼별 실행 방법: 어디서, 무엇을, 어떻게<span class="lv b4">4단계 실행</span></h2>
+<p class="muted">해결 1~8을 실제로 손을 움직이는 순서로 적었습니다. 메뉴 이름은 네이버·구글 화면 개편에 따라 조금 다를 수 있습니다. 같은 내용이 엑셀 "플랫폼별 실행 방법" 시트에 있어 담당자별로 나눠 쓸 수 있습니다.</p>
+<div class="hows"><div class="card how" id="how1"><h3><span class="no" style="display:inline-grid;margin-right:8px">1</span>검색으로 새 학부모 데려오기</h3><div class="plat"><div class="pn">네이버 블로그 (스마트에디터 ONE)</div><div class="pm">메뉴: 글쓰기 화면 제목 칸</div><ol><li>제목 맨 앞에 [학교 과목 내신] 꼬리표, 이어서 "2026 백석고1 2학기 기말고사 수학 분석 | 핵심 숫자 · 강사T" 순서로 쓴다</li><li>본문 첫 문단 3줄에 학교·학년·시험·결론 숫자를 글자로 쓴다(이미지 X)</li><li>소제목(인용구·소제목 서식)을 "백석고1 기말 수학, 얼마나 어려웠나요?"처럼 질문형으로</li></ol></div><div class="plat"><div class="pn">Creator Advisor (creator-advisor.naver.com)</div><div class="pm">메뉴: 유입 분석 → 검색어(월별)</div><ol><li>매월 1일 지난달 검색어 상위 100개를 내려받아 엑셀 "학교×과목 지도"에 붙인다</li><li>학원명·강사명이 아닌 검색어만 골라 다음 달 글 제목 후보로 쓴다</li></ol></div><div class="plat"><div class="pn">네이버 블로그</div><div class="pm">메뉴: 새 글: 지역 글</div><ol><li>"일산 백마 ○○학원 고르는 법" 글을 국·영·수 순서로 1편씩</li><li>본문에 우리 학원 이름은 2~3번만, 나머지는 "학교별 내신 대비 기준"처럼 학부모가 궁금한 내용으로</li></ol></div><p class="chk"><b>확인할 숫자</b> 매월 Creator Advisor 검색어에서 "학원 이름 아닌" 검색어 비중을 엑셀에 기록</p><p class="muted"><a href="#p1">↑ 문제 1 다시 보기</a></p></div>
+<div class="card how" id="how2"><h3><span class="no" style="display:inline-grid;margin-right:8px">2</span>학교별 허브글과 시험분석 정리</h3><div class="plat"><div class="pn">네이버 블로그</div><div class="pm">메뉴: 글쓰기 → 링크 첨부(OG 링크)</div><ol><li>허브글 제목: "[백석고 내신 총정리] 학년·과목별 시험 분석 모음 (2026)"</li><li>본문: 학교 특징 1문단 → 학년·과목별 표(글 제목 + 링크) → 최근 출제 경향 3줄</li><li>기존 분석 글 끝에 "← 백석고 내신 총정리로 돌아가기" 링크 추가</li><li>새 분석을 올릴 때마다 허브글 표에 한 줄 추가(수정 발행)</li></ol></div><div class="plat"><div class="pn">엑셀 (이번 분석 파일)</div><div class="pm">메뉴: "새로 쓸 글" 시트</div><ol><li>순위 1~10 칸을 이번 주 담당 강사에게 배정</li><li>작성되면 "396편 꼬리표" 시트처럼 학교·학년·과목을 기록해 빈 칸이 줄었는지 확인</li></ol></div><p class="chk"><b>확인할 숫자</b> 허브글 8편 완성 여부, 학교명 검색어 유입</p><p class="muted"><a href="#p2">↑ 문제 2 다시 보기</a></p></div>
+<div class="card how" id="how3"><h3><span class="no" style="display:inline-grid;margin-right:8px">3</span>숫자·표·요약을 글자로</h3><div class="plat"><div class="pn">네이버 블로그 (스마트에디터 ONE)</div><div class="pm">메뉴: 상단 메뉴 "표" 버튼</div><ol><li>문항 구성(영역·문항 수·배점)을 이미지가 아닌 에디터 "표"로 넣는다</li><li>이미지는 표지·문항 사진만, 사진 클릭 → "대체텍스트"에 "백석고1 2학기 기말 수학 문항 구성표"처럼 입력</li><li>글 맨 아래 Q&amp;A 3개: "다음 시험은 어떻게 준비하나요?" 등</li><li>해시태그 10개 내외: #백석고 #백석고1 #백석고수학 #기말고사분석 #일산수학학원 등</li></ol></div><div class="plat"><div class="pn">구글 스프레드시트 or 구글폼</div><div class="pm">메뉴: 강사 제출 양식(장기)</div><ol><li>강사가 문항 번호·배점·영역·난이도·한 줄 코멘트를 시트에 입력</li><li>마케팅팀이 시트 표를 복사해 에디터 표로 붙여넣기 → 이미지 표 제작 시간이 줄고 글자 표가 자동으로 생김</li></ol></div><div class="plat"><div class="pn">네이버 앱 (휴대폰)</div><div class="pm">메뉴: 검색창</div><ol><li>월 1회 "백석고 기말고사 분석" 등 주요 검색어 5개를 검색해 AI 브리핑에 우리 글이 출처로 뜨는지 확인</li><li>네이버가 블로그 프로필에서 보여주는 AI 브리핑 인용 통계를 월 1회 엑셀에 기록</li></ol></div><p class="chk"><b>확인할 숫자</b> 고쳐 쓸 글 상위 12편 완료 여부, AI 브리핑 인용 캡처 수</p><p class="muted"><a href="#p3">↑ 문제 3 다시 보기</a></p></div>
+<div class="card how" id="how4"><h3><span class="no" style="display:inline-grid;margin-right:8px">4</span>주 5편, 저녁 예약 발행</h3><div class="plat"><div class="pn">네이버 블로그</div><div class="pm">메뉴: 글쓰기 → 우측 상단 "발행" → 발행 시간 "예약"</div><ol><li>날짜와 시간(저녁 8~9시)을 지정해 예약 발행</li><li>시험 직후 분석이 몰리면 하루 2편까지만, 나머지는 다음 날 저녁으로 예약</li><li>예약된 글은 "글 관리"에서 확인·수정 가능</li></ol></div><div class="plat"><div class="pn">구글 캘린더 or 엑셀</div><div class="pm">메뉴: 콘텐츠 캘린더</div><ol><li>월~금 칸에 글 주제 1개씩 배정(월: 시간표·설명회, 화~목: 시험분석·정보글, 금: 강사 브랜드관)</li><li>강사 자료 마감은 매주 월요일 오전, 캘린더 알림 설정</li><li>학사일정(학교별 시험일)을 먼저 넣고 시험 2주 전 대비글 → 시험 직후 분석 → 방학 4주 전 모집 순으로 배치(장기)</li></ol></div><p class="chk"><b>확인할 숫자</b> 주별 발행 수(5편) 지켰는지, 주별 조회수</p><p class="muted"><a href="#p4">↑ 문제 4 다시 보기</a></p></div>
+<div class="card how" id="how5"><h3><span class="no" style="display:inline-grid;margin-right:8px">5</span>카테고리 5개, 강사 브랜드관</h3><div class="plat"><div class="pn">네이버 블로그</div><div class="pm">메뉴: 관리 → 메뉴·글·동영상 관리 → 블로그 → 카테고리 관리</div><ol><li>카테고리 5개 만들기: 학교별 분석 / 학년별 / 강사 브랜드관 / 입시·설명회 / 학원 안내</li><li>학교별 분석 아래 하위 카테고리 8개(백마고·백신고·백석고·저현고·세원고·정발고·풍동고·고양국제고)</li><li>강사 브랜드관 아래 강사(브랜드)별 하위 카테고리</li></ol></div><div class="plat"><div class="pn">네이버 블로그</div><div class="pm">메뉴: 관리 → 메뉴·글·동영상 관리 → 글 관리 (글 선택 → 카테고리 이동)</div><ol><li>엑셀 "396편 꼬리표"의 학교·글 종류 열로 정렬해, 한 번에 여러 글을 새 카테고리로 이동</li><li>제목 앞 ▶ ≪≫ 이모지 등은 새 글부터 금지, 기존 글은 조회 상위 글만 정리</li></ol></div><p class="chk"><b>확인할 숫자</b> 글 종류 비중(강좌 홍보 40% → 30% 이하)</p><p class="muted"><a href="#p5">↑ 문제 5 다시 보기</a></p></div>
+<div class="card how" id="how6"><h3><span class="no" style="display:inline-grid;margin-right:8px">6</span>상시 정보글과 Google·AI 검색</h3><div class="plat"><div class="pn">네이버 블로그</div><div class="pm">메뉴: 새 글 + 같은 주소로 수정 발행</div><ol><li>"서바이벌 프로·더프리미엄 모의고사 일정 총정리(2027)", "통합사회 1·2 차이와 2028 수능 대비", "2027 수능 등급컷 총정리" 3편</li><li>회차마다 새 글을 쓰지 않고 같은 글을 수정해 맨 위 "최종 업데이트: 날짜"를 바꿈</li><li>회차 공지 글 끝에 이 정보글 링크</li></ol></div><div class="plat"><div class="pn">티스토리 (baekma.tistory.com)</div><div class="pm">메뉴: 글쓰기 + 관리</div><ol><li>네이버 원본 2~3일 뒤 같은 주제를 다른 문장으로 재작성(복사 금지)</li><li>티스토리 템플릿 /blog/ 폴더의 .html(구조화 데이터 포함) 사용</li></ol></div><div class="plat"><div class="pn">네이버 서치어드바이저 (searchadvisor.naver.com)</div><div class="pm">메뉴: 웹마스터 도구 → 사이트 등록 → 요청 → 사이트맵·RSS 제출</div><ol><li>baekma.tistory.com 등록(인증 메타는 이미 있음)</li><li>사이트맵 https://baekma.tistory.com/sitemap.xml, RSS https://baekma.tistory.com/rss 제출</li></ol></div><div class="plat"><div class="pn">Google Search Console</div><div class="pm">메뉴: 속성 추가(URL 접두어) → Sitemaps</div><ol><li>https://baekma.tistory.com/ 속성 추가 후 사이트맵 제출</li><li>월 1회 실적(노출·클릭·검색어) 기록</li></ol></div><p class="chk"><b>확인할 숫자</b> Google 유입 비중, 정보글 월 조회, 서치콘솔 클릭</p><p class="muted"><a href="#p6">↑ 문제 6 다시 보기</a></p></div>
+<div class="card how" id="how7"><h3><span class="no" style="display:inline-grid;margin-right:8px">7</span>블로그 ↔ 스마트플레이스 연결</h3><div class="plat"><div class="pn">네이버 블로그 (스마트에디터 ONE)</div><div class="pm">메뉴: 상단 메뉴 "장소" 버튼</div><ol><li>"대치명인학원 백마캠퍼스" 검색 → 지도 첨부를 모든 새 글 끝에</li><li>바로 위에 "상담·위치 보기" 한 줄과 전화번호</li></ol></div><div class="plat"><div class="pn">스마트플레이스 (new.smartplace.naver.com)</div><div class="pm">메뉴: 업체정보 → 전화번호 → 스마트콜</div><ol><li>스마트콜(0507 번호)을 켜면 플레이스를 보고 건 전화 수가 통계로 남음</li><li>기존 대표번호는 그대로 받음(착신 전환)</li></ol></div><div class="plat"><div class="pn">스마트플레이스</div><div class="pm">메뉴: 예약·주문 → 네이버 예약 추가</div><ol><li>"입학 상담 예약"(무료, 30분 단위) 상품 만들기 → 예약 수가 숫자로 남음</li><li>리뷰는 실제 상담·재원 학부모에게만 부탁. 대가성 리뷰·허위 예약은 금지(스마트플레이스 2026-01-28 공지, 한 번 적발돼도 업체 단위 제재 가능)</li></ol></div><div class="plat"><div class="pn">스마트플레이스</div><div class="pm">메뉴: 소식 / 업체정보 → 대표키워드</div><ol><li>주 1회 소식에 대표 글(시간표·설명회·학교 허브) 요약 + 블로그 링크</li><li>대표키워드에 "일산학원", "백마학원", "백석고학원" 등 학교·지역 조합 반영</li></ol></div><p class="chk"><b>확인할 숫자</b> 스마트콜 통화 수, 예약 수, 플레이스 유입 중 블로그</p><p class="muted"><a href="#p7">↑ 문제 7 다시 보기</a></p></div>
+<div class="card how" id="how8"><h3><span class="no" style="display:inline-grid;margin-right:8px">8</span>상담·등록까지 측정</h3><div class="plat"><div class="pn">엑셀 (이번 분석 파일)</div><div class="pm">메뉴: "상담 경로 기록 양식" 시트</div><ol><li>상담 끝에 "처음에 저희를 어떻게 알게 되셨어요?" 묻고 드롭다운에서 1개 선택</li><li>블로그라면 기억나는 글 제목·검색어도 적기</li><li>파일을 구글 드라이브에 올려 상담 선생님들이 함께 입력(구글 스프레드시트로 열기)</li></ol></div><div class="plat"><div class="pn">구글폼</div><div class="pm">메뉴: 설문 ⋮ 메뉴 → "미리 채워진 링크 가져오기"</div><ol><li>설명회·상담 신청폼에 "어디서 보셨나요" 질문 추가</li><li>채널마다 그 답이 미리 선택된 링크를 따로 만든다: 블로그용(네이버 블로그 선택) / 인스타용 / 플레이스용 / 문자용</li><li>블로그 글에는 블로그용 링크만 넣음 → 응답 시트에서 채널별 신청 수가 바로 보임</li></ol></div><div class="plat"><div class="pn">리틀리 (litt.ly)</div><div class="pm">메뉴: 관리 → 링크 추가 / 통계</div><ol><li>프로필 링크를 채널별로 나눠 만들고 클릭 통계를 월 1회 기록</li><li>홈페이지로 가는 링크에는 utm 꼬리표(엑셀 "링크 꼬리표 규칙")</li></ol></div><div class="plat"><div class="pn">카카오톡 채널 관리자센터</div><div class="pm">메뉴: 채팅 → 자동응답(스마트채팅)</div><ol><li>채팅 시작 시 "어디서 보고 오셨나요?" 버튼 4개(블로그·플레이스·인스타·소개)를 띄움</li></ol></div><p class="chk"><b>확인할 숫자</b> 매주 월요일: 처음 알게 된 곳별 상담 수 → 등록 수</p><p class="muted"><a href="#p8">↑ 문제 8 다시 보기</a></p></div>
+</div>
+</section>
+
+<section id="actions">
+<h2>실행표: 이번 주부터<span class="lv b4">4단계 실행</span></h2>
+<div class="card" id="c-new" data-embeddable="">
+<h3>새로 쓸 글: 12월 기말 분석 빈 칸(우선순위 상위 12)</h3>
+<p class="muted">8개 학교 × 고1·고2 × 국영수과사 중 11/20 이후 분석이 없는 칸을 검색 수요 순으로. 전체 59칸과 상시 정보글 목록은 엑셀 "새로 쓸 글" 시트</p>
+<div class="tw"><table data-source="newposts" data-row-key="rank"><thead><tr><th data-field="rank">순위</th><th data-field="school">학교</th><th data-field="grade">학년</th><th data-field="subject">과목</th><th data-field="due">마감</th></tr></thead><tbody data-draw="newTable"><tr><td class="n">1</td><td>백석고</td><td>고2</td><td>영어</td><td>12/22까지</td></tr><tr><td class="n">2</td><td>백석고</td><td>고2</td><td>국어</td><td>12/22까지</td></tr><tr><td class="n">3</td><td>고양국제고</td><td>고1</td><td>국어</td><td>12/22까지</td></tr><tr><td class="n">4</td><td>백석고</td><td>고1</td><td>과학</td><td>12/22까지</td></tr><tr><td class="n">5</td><td>백석고</td><td>고1</td><td>사회</td><td>12/22까지</td></tr><tr><td class="n">6</td><td>고양국제고</td><td>고2</td><td>국어</td><td>12/22까지</td></tr><tr><td class="n">7</td><td>백석고</td><td>고2</td><td>과학</td><td>12/22까지</td></tr><tr><td class="n">8</td><td>백신고</td><td>고1</td><td>영어</td><td>12/22까지</td></tr><tr><td class="n">9</td><td>백석고</td><td>고2</td><td>사회</td><td>12/22까지</td></tr><tr><td class="n">10</td><td>고양국제고</td><td>고1</td><td>사회</td><td>12/22까지</td></tr><tr><td class="n">11</td><td>백마고</td><td>고1</td><td>수학</td><td>12/31까지</td></tr><tr><td class="n">12</td><td>고양국제고</td><td>고1</td><td>과학</td><td>12/31까지</td></tr></tbody></table></div>
+</div>
+<div class="card" id="c-rewrite" data-embeddable="" style="margin-top:14px">
+<h3>고쳐 쓸 기존 글(우선순위 상위 12)</h3>
+<p class="muted">학교 검색 수요 + 고칠 점 개수 + 이번 시즌 글 가점. 전체 125편은 엑셀 "고쳐 쓸 기존 글" 시트</p>
+<div class="tw"><table data-source="rewrite" data-row-key="rank"><thead><tr><th data-field="rank">순위</th><th data-field="title">제목</th><th data-field="views">조회수</th><th data-field="chars">글자 수</th><th data-field="fix">고칠 점</th></tr></thead><tbody data-draw="rwTable"><tr><td class="n">1</td><td>[백마고 국어 내신] 2026 백마고1 2학기 기말고사 분석 | 중세 국어 51점, 1등급 컷 80점대 중반 예상</td><td class="n">2</td><td class="n">1,346</td><td>Q&amp;A·요약 없음(AI 브리핑 인용 어려움) / 이미지에 "중간고사" 표기, 본문은 기말(오류)</td></tr><tr><td class="n">2</td><td>[생각하는 수학 -윤승중 T] 백석고2 수학 기말고사 분석</td><td class="n">17</td><td class="n">188</td><td>본문 글자 부족(내용이 이미지에 갇힘) / 해시태그 없음 / Q&amp;A·요약 없음(AI 브리핑 인용 어려움)</td></tr><tr><td class="n">3</td><td>[진교영 T] 백석고1 영어 기말고사 분석</td><td class="n">23</td><td class="n">270</td><td>본문 글자 부족(내용이 이미지에 갇힘) / 해시태그 없음 / Q&amp;A·요약 없음(AI 브리핑 인용 어려움)</td></tr><tr><td class="n">4</td><td>[장동주T] 백석고1 영어 기말고사 분석</td><td class="n">35</td><td class="n">1,035</td><td>본문 글자 부족(내용이 이미지에 갇힘) / 해시태그 없음 / Q&amp;A·요약 없음(AI 브리핑 인용 어려움)</td></tr><tr><td class="n">5</td><td>[1%수학-문재경 T] 백석고2 수학 기말고사 분석</td><td class="n">19</td><td class="n">1,087</td><td>본문 글자 부족(내용이 이미지에 갇힘) / 해시태그 없음 / Q&amp;A·요약 없음(AI 브리핑 인용 어려움)</td></tr><tr><td class="n">6</td><td>[윤준서 T] 백석고1 영어 기말고사 분석</td><td class="n">10</td><td class="n">3,664</td><td>해시태그 없음 / Q&amp;A·요약 없음(AI 브리핑 인용 어려움)</td></tr><tr><td class="n">7</td><td>[박진성 T] 백석고1 국어 기말고사 분석</td><td class="n">31</td><td class="n">190</td><td>본문 글자 부족(내용이 이미지에 갇힘) / Q&amp;A·요약 없음(AI 브리핑 인용 어려움)</td></tr><tr><td class="n">8</td><td>[1%수학-문재경 T] 백석고1 수학 기말고사 분석</td><td class="n">75</td><td class="n">1,898</td><td>Q&amp;A·요약 없음(AI 브리핑 인용 어려움)</td></tr><tr><td class="n">9</td><td>▶생각하는 수학 윤승중 T 백석고1 수학 총평</td><td class="n">78</td><td class="n">894</td><td>해시태그 없음 / 제목 공식 미충족(학교·학년·학기·시험·과목·강사) / 제목 앞 기호·이모지 / Q&amp;A·요약 없음(AI 브리핑 인용 어려움)</td></tr><tr><td class="n">10</td><td>▶문재경T 백석고1_1학기 기말고사 수학 완벽분석!!</td><td class="n">114</td><td class="n">620</td><td>본문 글자 부족(내용이 이미지에 갇힘) / 해시태그 없음 / 제목 앞 기호·이모지 / Q&amp;A·요약 없음(AI 브리핑 인용 어려움)</td></tr><tr><td class="n">11</td><td>🎯박진성T 백석고1 -1학기 기말고사 국어 완벽분석!!</td><td class="n">57</td><td class="n">196</td><td>본문 글자 부족(내용이 이미지에 갇힘) / 해시태그 없음 / 제목 앞 기호·이모지 / Q&amp;A·요약 없음(AI 브리핑 인용 어려움)</td></tr><tr><td class="n">12</td><td>▶문재경T 백석고2_1학기 기말고사 수학 완벽분석!!</td><td class="n">37</td><td class="n">581</td><td>본문 글자 부족(내용이 이미지에 갇힘) / 해시태그 없음 / 제목 앞 기호·이모지 / Q&amp;A·요약 없음(AI 브리핑 인용 어려움)</td></tr></tbody></table></div>
+</div>
+<div class="road">
+ <div class="card"><h3>1주차 (12/16~12/22)</h3><ul><li>백마고1 국어 기말 글 이미지 교체(문제 3)</li><li>새로 쓸 글 상위 10칸 작성 시작, 하루 2편 이내</li><li>상담 질문 1개 시작(문제 8)</li></ul></div>
+ <div class="card"><h3>2주차 (12/23~12/29)</h3><ul><li>학교 허브글 3편: 백석고·고양국제고·백신고(문제 2)</li><li>고쳐 쓸 글 상위 12편 요약·Q&amp;A 추가(문제 3)</li><li>카테고리 5개로 정리(문제 5)</li></ul></div>
+ <div class="card"><h3>3~4주차 (12/30~1/12)</h3><ul><li>상시 정보글 3편: 서프 일정, 통합사회 1·2, 등급컷(문제 6)</li><li>나머지 허브글 5편</li><li>모든 글에 지도 첨부, 플레이스 소식 연결(문제 7)</li></ul></div>
+ <div class="card"><h3>매주 볼 숫자</h3><ul><li>네이버 검색 유입 비중(목표: 45% 이상 유지)</li><li>"학원 이름 아닌" 검색어 비중(현재 36%)</li><li>상담 기록 중 "블로그 글" 응답 수</li><li>발행 수 주 5편 지켰는지</li></ul></div>
+</div>
+</section>
+
+<section id="first20">
+<h2>지금 먼저 할 일 20개(순위)<span class="lv b4">4단계 실행</span></h2>
+<p>앞으로 6주 동안 할 일을 <b>먼저 해야 하는 순서</b>로 매겼습니다. 순위를 정한 기준은 세 가지입니다. ① 지금 안 하면 다시 기회가 없는 일(기록, 시즌), ② 다른 일의 바탕이 되는 일(제목 공식, 템플릿), ③ 적은 노력으로 큰 효과가 나는 일. 각 항목을 누르면 "왜 먼저, 왜 중요, 해결하는 문제, 네이버 작동 원리, 자세한 순서"가 펼쳐집니다(1~3위는 펼쳐 둠).</p>
+<div class="card" id="f-timeline"><h3>6주 실행 순서 한눈에</h3><div class="tl"><div class="tl-col"><div class="tl-h">오늘~3일</div><a href="#f1"><span class="no">1</span>상담 때 "어떻게 알고 오셨어요?" 한 줄 기록 시작</a><a href="#f2"><span class="no">2</span>지금 숫자 기준선 기록(비교의 출발점)</a><a href="#f3"><span class="no">3</span>최근 글 사실 오류 고치기(12/15 백마고1 국어 '중간고사' 표기 등)</a><a href="#f4"><span class="no">4</span>제목 공식 통일(이번 주 발행분부터)</a><a href="#f5"><span class="no">5</span>시험분석 템플릿: 3줄 요약 + 글자 표 + Q&amp;A 3개 + 대체텍스트</a></div><div class="tl-col"><div class="tl-h">1~2주</div><a href="#f6"><span class="no">6</span>기말 분석 빈칸 59칸을 수요 큰 학교·과목부터 채우기</a><a href="#f7"><span class="no">7</span>예약 발행 캘린더: 주 5편, 저녁 8~9시, 하루 2편 상한</a><a href="#f8"><span class="no">8</span>예비고1 겨울방학·윈터스쿨 탐색 글(MI-올케어 1/7 개강 전)</a><a href="#f9"><span class="no">9</span>수능·모의고사 등급컷 상시 정보글(같은 주소에서 계속 갱신)</a><a href="#f10"><span class="no">10</span>글 하단 공통 블록: 지도(플레이스) + 상담 링크(꼬리표 붙임)</a></div><div class="tl-col"><div class="tl-h">3~4주</div><a href="#f11"><span class="no">11</span>카테고리 5개로 개편(학교별 분석/학년별/강사 브랜드관/입시·설명회/학원 안내)</a><a href="#f12"><span class="no">12</span>백석고 허브글 1호(수요 1위 학교)</a><a href="#f13"><span class="no">13</span>고쳐 쓸 기존 글 상위 12편 다시 쓰기</a><a href="#f14"><span class="no">14</span>스마트플레이스 정보 충실하게 채우기</a><a href="#f15"><span class="no">15</span>플레이스 '소식'에 블로그 분석 글 주 1회 연결</a></div><div class="tl-col"><div class="tl-h">5~6주</div><a href="#f16"><span class="no">16</span>지역 탐색 글 2편(일산 백마 국어·영어학원 고르는 법)</a><a href="#f17"><span class="no">17</span>학원 이름 표기 통일·블로그 프로필 정리</a><a href="#f18"><span class="no">18</span>강사 브랜드관 허브글(강사별 소개+분석 글 모음)</a><a href="#f19"><span class="no">19</span>서치어드바이저·서치콘솔에서 티스토리·홈페이지 확인</a><a href="#f20"><span class="no">20</span>티스토리 재작성 사본 규칙(2~3일 뒤, 복사 금지)</a></div></div></div>
+<div class="card" style="margin-top:var(--cds-gap-md)"><h3>20개가 각각 어느 문제를 해결하나</h3><p class="muted">세로 = 실행 순위, 가로 = 문제 번호. 점이 있는 칸이 그 일이 겨냥하는 문제입니다.</p><div class="mx"><div class="mx-h"></div><div class="mx-h">1</div><div class="mx-h">2</div><div class="mx-h">3</div><div class="mx-h">4</div><div class="mx-h">5</div><div class="mx-h">6</div><div class="mx-h">7</div><div class="mx-h">8</div><a class="mx-n" href="#f1">1. 상담 때 "어떻게 알고 오셨어요?" 한 …</a><div class="mx-c"></div><div class="mx-c"></div><div class="mx-c"></div><div class="mx-c"></div><div class="mx-c"></div><div class="mx-c"></div><div class="mx-c"></div><div class="mx-c"><i></i></div><a class="mx-n" href="#f2">2. 지금 숫자 기준선 기록(비교의 출발점)</a><div class="mx-c"><i></i></div><div class="mx-c"><i></i></div><div class="mx-c"><i></i></div><div class="mx-c"><i></i></div><div class="mx-c"><i></i></div><div class="mx-c"><i></i></div><div class="mx-c"><i></i></div><div class="mx-c"><i></i></div><a class="mx-n" href="#f3">3. 최근 글 사실 오류 고치기(12/15 백…</a><div class="mx-c"></div><div class="mx-c"></div><div class="mx-c"><i></i></div><div class="mx-c"></div><div class="mx-c"></div><div class="mx-c"></div><div class="mx-c"></div><div class="mx-c"></div><a class="mx-n" href="#f4">4. 제목 공식 통일(이번 주 발행분부터)</a><div class="mx-c"><i></i></div><div class="mx-c"><i></i></div><div class="mx-c"></div><div class="mx-c"></div><div class="mx-c"><i></i></div><div class="mx-c"></div><div class="mx-c"></div><div class="mx-c"></div><a class="mx-n" href="#f5">5. 시험분석 템플릿: 3줄 요약 + 글자 표…</a><div class="mx-c"></div><div class="mx-c"><i></i></div><div class="mx-c"><i></i></div><div class="mx-c"></div><div class="mx-c"></div><div class="mx-c"></div><div class="mx-c"></div><div class="mx-c"></div><a class="mx-n" href="#f6">6. 기말 분석 빈칸 59칸을 수요 큰 학교·…</a><div class="mx-c"><i></i></div><div class="mx-c"><i></i></div><div class="mx-c"></div><div class="mx-c"></div><div class="mx-c"></div><div class="mx-c"></div><div class="mx-c"></div><div class="mx-c"></div><a class="mx-n" href="#f7">7. 예약 발행 캘린더: 주 5편, 저녁 8~…</a><div class="mx-c"></div><div class="mx-c"></div><div class="mx-c"></div><div class="mx-c"><i></i></div><div class="mx-c"></div><div class="mx-c"></div><div class="mx-c"></div><div class="mx-c"></div><a class="mx-n" href="#f8">8. 예비고1 겨울방학·윈터스쿨 탐색 글(MI…</a><div class="mx-c"><i></i></div><div class="mx-c"></div><div class="mx-c"></div><div class="mx-c"></div><div class="mx-c"></div><div class="mx-c"></div><div class="mx-c"></div><div class="mx-c"></div><a class="mx-n" href="#f9">9. 수능·모의고사 등급컷 상시 정보글(같은 …</a><div class="mx-c"></div><div class="mx-c"></div><div class="mx-c"></div><div class="mx-c"></div><div class="mx-c"></div><div class="mx-c"><i></i></div><div class="mx-c"></div><div class="mx-c"></div><a class="mx-n" href="#f10">10. 글 하단 공통 블록: 지도(플레이스) +…</a><div class="mx-c"></div><div class="mx-c"></div><div class="mx-c"></div><div class="mx-c"></div><div class="mx-c"></div><div class="mx-c"></div><div class="mx-c"><i></i></div><div class="mx-c"><i></i></div><a class="mx-n" href="#f11">11. 카테고리 5개로 개편(학교별 분석/학년별…</a><div class="mx-c"></div><div class="mx-c"></div><div class="mx-c"></div><div class="mx-c"></div><div class="mx-c"><i></i></div><div class="mx-c"></div><div class="mx-c"></div><div class="mx-c"></div><a class="mx-n" href="#f12">12. 백석고 허브글 1호(수요 1위 학교)</a><div class="mx-c"></div><div class="mx-c"><i></i></div><div class="mx-c"></div><div class="mx-c"></div><div class="mx-c"></div><div class="mx-c"></div><div class="mx-c"></div><div class="mx-c"></div><a class="mx-n" href="#f13">13. 고쳐 쓸 기존 글 상위 12편 다시 쓰기</a><div class="mx-c"></div><div class="mx-c"><i></i></div><div class="mx-c"><i></i></div><div class="mx-c"></div><div class="mx-c"></div><div class="mx-c"></div><div class="mx-c"></div><div class="mx-c"></div><a class="mx-n" href="#f14">14. 스마트플레이스 정보 충실하게 채우기</a><div class="mx-c"></div><div class="mx-c"></div><div class="mx-c"></div><div class="mx-c"></div><div class="mx-c"></div><div class="mx-c"></div><div class="mx-c"><i></i></div><div class="mx-c"></div><a class="mx-n" href="#f15">15. 플레이스 '소식'에 블로그 분석 글 주 …</a><div class="mx-c"></div><div class="mx-c"></div><div class="mx-c"></div><div class="mx-c"></div><div class="mx-c"></div><div class="mx-c"></div><div class="mx-c"><i></i></div><div class="mx-c"></div><a class="mx-n" href="#f16">16. 지역 탐색 글 2편(일산 백마 국어·영어…</a><div class="mx-c"><i></i></div><div class="mx-c"></div><div class="mx-c"></div><div class="mx-c"></div><div class="mx-c"></div><div class="mx-c"></div><div class="mx-c"></div><div class="mx-c"></div><a class="mx-n" href="#f17">17. 학원 이름 표기 통일·블로그 프로필 정리</a><div class="mx-c"><i></i></div><div class="mx-c"></div><div class="mx-c"></div><div class="mx-c"></div><div class="mx-c"></div><div class="mx-c"></div><div class="mx-c"><i></i></div><div class="mx-c"></div><a class="mx-n" href="#f18">18. 강사 브랜드관 허브글(강사별 소개+분석 …</a><div class="mx-c"><i></i></div><div class="mx-c"></div><div class="mx-c"></div><div class="mx-c"></div><div class="mx-c"><i></i></div><div class="mx-c"></div><div class="mx-c"></div><div class="mx-c"></div><a class="mx-n" href="#f19">19. 서치어드바이저·서치콘솔에서 티스토리·홈페…</a><div class="mx-c"></div><div class="mx-c"></div><div class="mx-c"></div><div class="mx-c"></div><div class="mx-c"></div><div class="mx-c"><i></i></div><div class="mx-c"></div><div class="mx-c"><i></i></div><a class="mx-n" href="#f20">20. 티스토리 재작성 사본 규칙(2~3일 뒤,…</a><div class="mx-c"></div><div class="mx-c"></div><div class="mx-c"></div><div class="mx-c"><i></i></div><div class="mx-c"></div><div class="mx-c"><i></i></div><div class="mx-c"></div><div class="mx-c"></div></div></div>
+<div class="rks"><details class="rk" id="f1" open=""><summary><span class="rn">1</span><span class="rt"><b>상담 때 "어떻게 알고 오셨어요?" 한 줄 기록 시작</b><span class="rm"><span class="when">오늘</span><a class="pc" href="#p8">문제 8</a></span></span></summary>
+<div class="rb">
+<div class="rg">
+ <div class="rc first"><span class="rh">왜 이 순서(먼저)인가</span>기록은 거꾸로 채울 수 없습니다. 오늘 시작하지 않으면 아래 19개를 해도 상담·등록에 효과가 있었는지 끝내 알 수 없습니다. 비용 0원, 준비 10분이라 가장 먼저 합니다.</div>
+ <div class="rc imp"><span class="rh">왜 중요한가</span>지금은 블로그 조회 33,055회가 상담 몇 건으로 이어졌는지 0건인지조차 모릅니다. 이 한 줄이 쌓여야 예산·인력을 어느 채널에 둘지 숫자로 정할 수 있습니다.</div>
+ <div class="rc solve"><span class="rh">해결하려는 문제</span>문제 8: 상담·등록으로 이어졌는지 알 수 없음</div>
+ <div class="rc logic"><span class="rh">네이버가 이렇게 작동해서</span>네이버 통계(크리에이터 어드바이저)는 블로그 안에서 일어난 조회·유입까지만 보여주고, 학원 전화·문자·방문은 알지 못합니다. 네이버 밖에서 일어나는 마지막 두 칸(문의·등록)은 학원이 직접 기록해야만 연결됩니다.</div>
+</div>
+<div class="rsteps"><span class="rh">자세한 순서</span><ol><li>엑셀 '상담 경로 기록 양식' 시트를 데스크 PC와 공유 폴더에 둔다</li><li>상담 받는 모든 사람(원장님·실장님·데스크)에게 질문 문장을 똑같이 정해 준다: "저희 학원 어떻게 알고 오셨어요?"</li><li>답을 드롭다운에서 고른다(네이버 검색/블로그/플레이스/지인/설명회/기타). 블로그면 "어떤 글이었어요?"를 한 번 더 묻는다</li><li>매주 금요일 마케팅팀이 건수만 세어 둔다</li></ol></div>
+<div class="chk"><b>확인할 숫자</b> 주간 상담 건수, 그중 블로그·검색·플레이스 비중</div>
+</div></details>
+<details class="rk" id="f2" open=""><summary><span class="rn">2</span><span class="rt"><b>지금 숫자 기준선 기록(비교의 출발점)</b><span class="rm"><span class="when">오늘</span><a class="pc" href="#p1">문제 1</a><a class="pc" href="#p2">문제 2</a><a class="pc" href="#p3">문제 3</a><a class="pc" href="#p4">문제 4</a><a class="pc" href="#p5">문제 5</a><a class="pc" href="#p6">문제 6</a><a class="pc" href="#p7">문제 7</a><a class="pc" href="#p8">문제 8</a></span></span></summary>
+<div class="rb">
+<div class="rg">
+ <div class="rc first"><span class="rh">왜 이 순서(먼저)인가</span>고치기 전에 찍어 둬야 고친 뒤와 비교할 수 있습니다. 다음 주부터 글이 바뀌기 시작하면 '전' 숫자가 사라집니다.</div>
+ <div class="rc imp"><span class="rh">왜 중요한가</span>원장님께 4주·분기 뒤 "무엇이 얼마나 좋아졌나"를 보여줄 유일한 근거입니다.</div>
+ <div class="rc solve"><span class="rh">해결하려는 문제</span>모든 문제의 효과 측정</div>
+ <div class="rc logic"><span class="rh">네이버가 이렇게 작동해서</span>네이버 통계는 기간을 골라 다시 볼 수 있지만, 검색 유입어는 월 상위 100개만, 조회수 순위도 상위만 남습니다. 지금 상태를 엑셀에 고정해 두는 것이 안전합니다.</div>
+</div>
+<div class="rsteps"><span class="rh">자세한 순서</span><ol><li>엑셀 '읽는 법' 시트의 핵심 숫자 8개를 '기준선(12/16)' 열로 복사</li><li>크리에이터 어드바이저 &gt; 유입분석 &gt; 검색 유입어 12월 화면 캡처</li><li>스마트플레이스 &gt; 통계 &gt; 유입 12월 캡처</li><li>AI 브리핑 인용 수(블로그 프로필) 캡처</li></ol></div>
+<div class="chk"><b>확인할 숫자</b> 탐색 검색 비중 3.3%, 시험분석 중앙값 47회, 블로그→플레이스 160회</div>
+</div></details>
+<details class="rk" id="f3" open=""><summary><span class="rn">3</span><span class="rt"><b>최근 글 사실 오류 고치기(12/15 백마고1 국어 '중간고사' 표기 등)</b><span class="rm"><span class="when">오늘~2일</span><a class="pc" href="#p3">문제 3</a></span></span></summary>
+<div class="rb">
+<div class="rg">
+ <div class="rc first"><span class="rh">왜 이 순서(먼저)인가</span>틀린 정보가 달린 글은 새 글을 아무리 잘 써도 학부모 신뢰를 깎습니다. 고치는 데 몇 분이면 되고, 기말 분석이 가장 많이 읽히는 지금 고쳐야 합니다.</div>
+ <div class="rc imp"><span class="rh">왜 중요한가</span>시험분석은 학부모가 '이 학원이 우리 학교를 잘 아나'를 판단하는 글입니다. 학년·시험 이름이 틀리면 그 판단이 바로 뒤집힙니다.</div>
+ <div class="rc solve"><span class="rh">해결하려는 문제</span>문제 3(이미지 속 내용은 검수가 어려움), 신뢰도</div>
+ <div class="rc logic"><span class="rh">네이버가 이렇게 작동해서</span>D.I.A.+는 정보가 충실하고 정확한 글을 좋은 답으로 봅니다. 이미지 속 글자는 검수도 검색도 어렵기 때문에, 숫자·시험 이름은 본문 글자로 한 번 더 쓰면 오류를 찾기도 쉬워집니다.</div>
+</div>
+<div class="rsteps"><span class="rh">자세한 순서</span><ol><li>12월 발행 시험분석 글을 목록으로 뽑는다</li><li>제목·첫 줄·이미지 속 '학교/학년/학기/시험 이름'이 서로 같은지 대조</li><li>틀린 이미지는 다시 만들어 교체하고, 본문에 '2학기 기말고사'를 글자로 추가</li><li>수정 발행(새 글로 다시 올리지 않기)</li></ol></div>
+<div class="chk"><b>확인할 숫자</b> 12월 시험분석 글 오류 0건</div>
+</div></details>
+<details class="rk" id="f4" open=""><summary><span class="rn">4</span><span class="rt"><b>제목 공식 통일(이번 주 발행분부터)</b><span class="rm"><span class="when">1~3일</span><a class="pc" href="#p1">문제 1</a><a class="pc" href="#p2">문제 2</a><a class="pc" href="#p5">문제 5</a></span></span></summary>
+<div class="rb">
+<div class="rg">
+ <div class="rc first"><span class="rh">왜 이 순서(먼저)인가</span>앞으로 쓸 모든 글의 틀이라 먼저 정해야 뒤의 일이 다시 고칠 필요가 없습니다. 기말 분석이 쏟아지는 지금 적용해야 효과가 큽니다.</div>
+ <div class="rc imp"><span class="rh">왜 중요한가</span>학부모가 치는 말("백석고 수학")과 제목 맨 앞이 같아야 검색에 걸립니다. 지금 제목은 ▶, 강사명, '완벽분석!!'이 앞에 와서 검색어와 어긋납니다.</div>
+ <div class="rc solve"><span class="rh">해결하려는 문제</span>문제 1(새 학부모가 검색으로 안 들어옴), 문제 2(시험분석이 덜 읽힘), 문제 5(제목 형식이 제각각)</div>
+ <div class="rc logic"><span class="rh">네이버가 이렇게 작동해서</span>네이버는 검색어의 의도를 읽고(스마트블록) 그 의도에 맞는 제목·첫 문단을 가진 글을 블록에 넣습니다. 제목 앞부분의 단어가 검색어와 일치할수록 어느 블록에 넣을지 판단이 쉬워집니다.</div>
+</div>
+<div class="rsteps"><span class="rh">자세한 순서</span><ol><li>공식: [학교 과목 내신] 연도 학교+학년 학기 시험 과목 분석 | 핵심 숫자 · 강사T</li><li>예: [백석고 수학 내신] 2026 백석고1 2학기 기말고사 수학 분석 | 서술형 40% · 문재경T</li><li>기호(▶, ≪≫)·이모지·'완벽!!'은 빼기</li><li>강사 이름은 맨 뒤에 남겨 강사 브랜드 검색도 함께 잡기</li><li>공식을 A4 한 장으로 강사·편집자에게 공유</li></ol></div>
+<div class="chk"><b>확인할 숫자</b> 이번 주 발행 글 중 공식 적용 비율 100%</div>
+</div></details>
+<details class="rk" id="f5" open=""><summary><span class="rn">5</span><span class="rt"><b>시험분석 템플릿: 3줄 요약 + 글자 표 + Q&amp;A 3개 + 대체텍스트</b><span class="rm"><span class="when">1~3일</span><a class="pc" href="#p2">문제 2</a><a class="pc" href="#p3">문제 3</a></span></span></summary>
+<div class="rb">
+<div class="rg">
+ <div class="rc first"><span class="rh">왜 이 순서(먼저)인가</span>기말 분석 59칸을 채우기 전에 틀을 만들어야 59편이 모두 좋은 형태로 나옵니다. 순서를 바꾸면 59편을 다시 고쳐야 합니다.</div>
+ <div class="rc imp"><span class="rh">왜 중요한가</span>이미지 3~7장 시험분석의 조회 중앙값은 36회, 0~2장은 61회였습니다. 내용이 이미지에 갇히면 검색과 AI가 읽지 못합니다.</div>
+ <div class="rc solve"><span class="rh">해결하려는 문제</span>문제 3(핵심 내용이 이미지 속), 문제 2</div>
+ <div class="rc logic"><span class="rh">네이버가 이렇게 작동해서</span>D.I.A.+와 AI 브리핑은 본문 글자를 읽습니다. 3줄 요약은 AI가 답으로 잘라 쓰기 좋고, 질문형 소제목·Q&amp;A는 "백석고 기말 어려웠나요?" 같은 질문 검색과 바로 맞물립니다(AEO).</div>
+</div>
+<div class="rsteps"><span class="rh">자세한 순서</span><ol><li>맨 위 3줄 요약: 난이도, 출제 경향, 다음 시험 대비 한 줄</li><li>영역·문항 수·배점은 스마트에디터 '표'로(이미지 금지)</li><li>이미지는 시험지·풀이 사진만, 사진마다 대체텍스트 입력</li><li>끝에 Q&amp;A 3개(어려웠나/어디서 틀렸나/다음 시험 어떻게)</li><li>지도(플레이스)와 상담 링크를 하단 고정 블록으로</li></ol></div>
+<div class="chk"><b>확인할 숫자</b> 새 분석 글의 이미지 수 2장 이하, 표 1개 이상</div>
+</div></details>
+<details class="rk" id="f6" open=""><summary><span class="rn">6</span><span class="rt"><b>기말 분석 빈칸 59칸을 수요 큰 학교·과목부터 채우기</b><span class="rm"><span class="when">1~2주</span><a class="pc" href="#p2">문제 2</a><a class="pc" href="#p1">문제 1</a></span></span></summary>
+<div class="rb">
+<div class="rg">
+ <div class="rc first"><span class="rh">왜 이 순서(먼저)인가</span>시험 직후 2~3주가 학부모가 결과를 검색하는 기간입니다. 1월이 되면 수요가 끝나므로 지금이 유일한 기회입니다.</div>
+ <div class="rc imp"><span class="rh">왜 중요한가</span>학교 이름 검색은 전체의 25.6%로, 학원 이름 다음으로 큰 덩어리입니다. 그중 백석고(학교명만 1.77%, 수학 2.14%)처럼 수요가 큰 곳부터 채우면 같은 노력으로 더 많이 읽힙니다.</div>
+ <div class="rc solve"><span class="rh">해결하려는 문제</span>문제 2(시험분석이 가장 덜 읽힘), 문제 1</div>
+ <div class="rc logic"><span class="rh">네이버가 이렇게 작동해서</span>D.I.A.+는 최신 글을 선호하고, 같은 시험에 대한 글이라도 먼저 충실하게 올라온 글이 반응(클릭·체류)을 먼저 모아 유리합니다.</div>
+</div>
+<div class="rsteps"><span class="rh">자세한 순서</span><ol><li>엑셀 '새로 쓸 글' 시트의 순위 1~10을 이번 주 강사에게 배정</li><li>강사는 월요일까지 분석 자료(문항·배점·코멘트)만 제출</li><li>마케팅이 템플릿·제목 공식으로 편집해 예약 발행</li><li>하루 2편 넘지 않게 분산</li></ol></div>
+<div class="chk"><b>확인할 숫자</b> 2주 안 순위 1~20 발행, 글별 7일 조회수</div>
+</div></details>
+<details class="rk" id="f7" open=""><summary><span class="rn">7</span><span class="rt"><b>예약 발행 캘린더: 주 5편, 저녁 8~9시, 하루 2편 상한</b><span class="rm"><span class="when">1~2주</span><a class="pc" href="#p4">문제 4</a></span></span></summary>
+<div class="rb">
+<div class="rg">
+ <div class="rc first"><span class="rh">왜 이 순서(먼저)인가</span>6번에서 글이 한꺼번에 나오기 때문에 지금 리듬을 정하지 않으면 8월(하루 19편)처럼 몰아 올리기가 반복됩니다.</div>
+ <div class="rc imp"><span class="rh">왜 중요한가</span>주별 발행 수와 조회수의 상관이 0.80으로, 꾸준히 올린 주에 조회도 함께 올랐습니다. 독자는 저녁 8~10시에 가장 많이 봅니다.</div>
+ <div class="rc solve"><span class="rh">해결하려는 문제</span>문제 4(몰아서 올리고 한동안 비움)</div>
+ <div class="rc logic"><span class="rh">네이버가 이렇게 작동해서</span>C-Rank는 한 주제를 꾸준히 다루는 블로그를 믿을 만한 출처로 봅니다. 같은 틀의 글을 하루에 많이 올리면 유사문서로 묶여 일부만 노출될 수 있습니다.</div>
+</div>
+<div class="rsteps"><span class="rh">자세한 순서</span><ol><li>구글 캘린더(또는 엑셀)에 월~금 칸을 만든다</li><li>월: 시간표·설명회 / 화~목: 시험분석·정보글 / 금: 강사 브랜드관</li><li>글쓰기 &gt; 발행 &gt; 예약에서 날짜·시간(20:30 전후) 지정</li><li>시험 직후 몰릴 때도 하루 2편까지, 나머지는 다음 날로</li></ol></div>
+<div class="chk"><b>확인할 숫자</b> 주별 발행 5편 유지 여부, 하루 3편 이상 0회</div>
+</div></details>
+<details class="rk" id="f8" open=""><summary><span class="rn">8</span><span class="rt"><b>예비고1 겨울방학·윈터스쿨 탐색 글(MI-올케어 1/7 개강 전)</b><span class="rm"><span class="when">1~2주</span><a class="pc" href="#p1">문제 1</a></span></span></summary>
+<div class="rb">
+<div class="rg">
+ <div class="rc first"><span class="rh">왜 이 순서(먼저)인가</span>겨울 모집은 지금이 마감 직전입니다. "일산 윈터스쿨"은 실제 들어온 탐색 검색어 중 하나라 시기를 놓치면 1년을 기다려야 합니다.</div>
+ <div class="rc imp"><span class="rh">왜 중요한가</span>탐색 검색(학원을 고르는 중인 학부모)은 3.3%뿐입니다. 이 학부모가 가장 많이 움직이는 때가 방학 직전이라, 탐색 글의 첫 시험대로 가장 좋습니다.</div>
+ <div class="rc solve"><span class="rh">해결하려는 문제</span>문제 1(새 학부모 유입 부족)</div>
+ <div class="rc logic"><span class="rh">네이버가 이렇게 작동해서</span>스마트블록은 "일산 윈터스쿨", "예비고1 겨울방학"처럼 탐색 의도가 뚜렷한 검색어에 정보형 블록을 띄웁니다. 광고 문구보다 '고르는 기준·일정·비용 구조'를 담은 정보 글이 D.I.A.+의 '의도 일치'에 맞습니다.</div>
+</div>
+<div class="rsteps"><span class="rh">자세한 순서</span><ol><li>제목 예: 일산 백마 예비고1 겨울방학 계획: 고1 내신 대비 3가지 기준(2027)</li><li>본문: 고1 첫 내신 일정, 과목별 준비 순서, 학교별 차이(백석·백신·저현)</li><li>강좌 안내는 마지막 1/3에만, MI-올케어 시간표 글로 링크</li><li>지도·상담 링크 하단 블록 포함</li></ol></div>
+<div class="chk"><b>확인할 숫자</b> 글 조회수, 검색 유입어에 '윈터스쿨·예비고1' 등장 여부</div>
+</div></details>
+<details class="rk" id="f9" open=""><summary><span class="rn">9</span><span class="rt"><b>수능·모의고사 등급컷 상시 정보글(같은 주소에서 계속 갱신)</b><span class="rm"><span class="when">1~2주</span><a class="pc" href="#p6">문제 6</a></span></span></summary>
+<div class="rb">
+<div class="rg">
+ <div class="rc first"><span class="rh">왜 이 순서(먼저)인가</span>수능 직후인 지금 등급컷 검색이 가장 많습니다. 3년 전 '2023 9월 모평 등급컷' 글 하나가 6개월간 3,075회를 기록한 것이 수요의 증거입니다.</div>
+ <div class="rc imp"><span class="rh">왜 중요한가</span>한 번 자리 잡으면 해마다 같은 주소로 조회가 쌓이는 '자산 글'입니다. 6월에 조회 상위의 38.2%를 차지하던 옛 글 비중이 11월 6.6%로 줄어, 오래 읽히는 글이 사라지고 있습니다.</div>
+ <div class="rc solve"><span class="rh">해결하려는 문제</span>문제 6(오래 읽히는 정보글이 없음)</div>
+ <div class="rc logic"><span class="rh">네이버가 이렇게 작동해서</span>D.I.A.+는 최신성을 봅니다. 새 주소로 매번 새 글을 쓰면 반응이 흩어지지만, 같은 주소의 글을 시험마다 갱신하면 쌓인 반응(Chain)과 최신성을 함께 가져갑니다.</div>
+</div>
+<div class="rsteps"><span class="rh">자세한 순서</span><ol><li>제목: [등급컷 총정리] 2027 수능·모의고사 등급컷 (계속 업데이트)</li><li>맨 위 '마지막 업데이트: 날짜' 한 줄</li><li>시험별 표(국·수·영·탐) 글자로, 출처(평가원·교육청) 명시</li><li>시험이 끝날 때마다 표 한 줄 추가 후 수정 발행</li></ol></div>
+<div class="chk"><b>확인할 숫자</b> 월별 조회수, 시험 직후 1주 조회수</div>
+</div></details>
+<details class="rk" id="f10" open=""><summary><span class="rn">10</span><span class="rt"><b>글 하단 공통 블록: 지도(플레이스) + 상담 링크(꼬리표 붙임)</b><span class="rm"><span class="when">1~2주</span><a class="pc" href="#p7">문제 7</a><a class="pc" href="#p8">문제 8</a></span></span></summary>
+<div class="rb">
+<div class="rg">
+ <div class="rc first"><span class="rh">왜 이 순서(먼저)인가</span>이후 쓰는 모든 글에 붙는 부품이라 일찍 만들수록 누적 효과가 큽니다. 1번(상담 기록)과 짝을 이뤄 '어느 글에서 넘어왔나'를 알 수 있게 합니다.</div>
+ <div class="rc imp"><span class="rh">왜 중요한가</span>6개월 플레이스 유입 19,291회 중 블로그에서 온 것은 160회뿐입니다. 글을 읽고 '어디 있지, 어떻게 문의하지'에서 멈추고 있습니다.</div>
+ <div class="rc solve"><span class="rh">해결하려는 문제</span>문제 7(블로그와 플레이스가 따로 놂), 문제 8</div>
+ <div class="rc logic"><span class="rh">네이버가 이렇게 작동해서</span>플레이스 순위의 '인기도'에는 업체가 블로그 등에서 언급되고 클릭되는 정도가 들어갑니다. 글에 지도를 붙여 학원 이름을 정확히 연결하면 언급·클릭이 플레이스로 쌓입니다.</div>
+</div>
+<div class="rsteps"><span class="rh">자세한 순서</span><ol><li>스마트에디터 &gt; 장소 &gt; '대치명인학원 백마캠퍼스' 검색해 지도 첨부</li><li>상담 링크 주소 끝에 꼬리표: ?utm_source=naverblog&amp;utm_medium=post&amp;utm_campaign=글번호</li><li>이 두 줄과 안내 문구를 '자주 쓰는 글감'(템플릿)으로 저장</li><li>모든 새 글 맨 아래에 붙인다</li></ol></div>
+<div class="chk"><b>확인할 숫자</b> 블로그→플레이스 유입 월별, 링크 클릭 수</div>
+</div></details>
+<details class="rk" id="f11" open=""><summary><span class="rn">11</span><span class="rt"><b>카테고리 5개로 개편(학교별 분석/학년별/강사 브랜드관/입시·설명회/학원 안내)</b><span class="rm"><span class="when">3~4주</span><a class="pc" href="#p5">문제 5</a></span></span></summary>
+<div class="rb">
+<div class="rg">
+ <div class="rc first"><span class="rh">왜 이 순서(먼저)인가</span>허브글(12번)과 브랜드관(18번)이 들어갈 자리이므로 그 전에 틀을 만듭니다. 글이 더 쌓이기 전에 옮겨야 작업량이 적습니다.</div>
+ <div class="rc imp"><span class="rh">왜 중요한가</span>강좌 홍보 글이 40.4%이고 카테고리가 강사 이름 중심이라, 블로그가 한 학원의 정보 창구보다 강사별 게시판처럼 보입니다.</div>
+ <div class="rc solve"><span class="rh">해결하려는 문제</span>문제 5(강좌 홍보 40%, 주제가 흩어짐)</div>
+ <div class="rc logic"><span class="rh">네이버가 이렇게 작동해서</span>C-Rank의 '맥락(Context)'은 블로그가 한 주제에 얼마나 집중하는지 봅니다. 카테고리가 '일산 고교 내신'이라는 한 주제 아래 정리되면 그 주제의 출처로 읽히기 쉽습니다.</div>
+</div>
+<div class="rsteps"><span class="rh">자세한 순서</span><ol><li>관리 &gt; 메뉴·글·동영상 관리 &gt; 블로그 &gt; 카테고리 관리</li><li>5개 상위 카테고리 생성, 학교별 분석 아래에 학교 8개 하위 카테고리</li><li>기존 글을 '글 관리'에서 선택해 일괄 이동</li><li>강사 이름 카테고리는 '강사 브랜드관' 아래 하위로 유지(삭제하지 않음)</li></ol></div>
+<div class="chk"><b>확인할 숫자</b> 카테고리 없는 글 0편, 강좌 홍보 비중</div>
+</div></details>
+<details class="rk" id="f12" open=""><summary><span class="rn">12</span><span class="rt"><b>백석고 허브글 1호(수요 1위 학교)</b><span class="rm"><span class="when">3~4주</span><a class="pc" href="#p2">문제 2</a></span></span></summary>
+<div class="rb">
+<div class="rg">
+ <div class="rc first"><span class="rh">왜 이 순서(먼저)인가</span>수요가 가장 큰 학교부터 허브를 만들어야 효과를 가장 빨리 볼 수 있고, 나머지 7개 학교에 쓸 틀도 이때 완성됩니다.</div>
+ <div class="rc imp"><span class="rh">왜 중요한가</span>백석고는 학교명 검색 1.77%, 수학 2.14%로 학교 수요 1위인데, 분석 글이 흩어져 있어 한 곳에서 볼 수 없습니다.</div>
+ <div class="rc solve"><span class="rh">해결하려는 문제</span>문제 2(시험분석이 흩어지고 덜 읽힘)</div>
+ <div class="rc logic"><span class="rh">네이버가 이렇게 작동해서</span>C-Rank의 '연결(Chain)'은 글이 서로 이어지고 다시 읽히는지를 봅니다. 허브글 하나가 학교 글 전부를 묶으면 한 글을 읽은 학부모가 다른 글로 이어지고, 블로그가 '백석고 내신'의 깊은 출처로 보입니다.</div>
+</div>
+<div class="rsteps"><span class="rh">자세한 순서</span><ol><li>제목: [백석고 내신 총정리] 학년·과목별 시험 분석 모음(2026)</li><li>학교 특징 1문단 → 학년×과목 표(글 제목+링크) → 최근 출제 경향 3줄</li><li>기존 백석고 분석 글 끝에 '← 백석고 내신 총정리로' 링크 추가</li><li>새 분석을 올릴 때마다 표에 한 줄 추가</li></ol></div>
+<div class="chk"><b>확인할 숫자</b> 허브글 조회수, 허브→개별 글 이동</div>
+</div></details>
+<details class="rk" id="f13" open=""><summary><span class="rn">13</span><span class="rt"><b>고쳐 쓸 기존 글 상위 12편 다시 쓰기</b><span class="rm"><span class="when">3~4주</span><a class="pc" href="#p3">문제 3</a><a class="pc" href="#p2">문제 2</a></span></span></summary>
+<div class="rb">
+<div class="rg">
+ <div class="rc first"><span class="rh">왜 이 순서(먼저)인가</span>새 글은 처음부터 반응을 모아야 하지만, 이미 조금씩 읽히는 글은 고치기만 해도 바로 효과가 납니다. 템플릿(5번)이 생긴 뒤라 같은 틀로 고칠 수 있습니다.</div>
+ <div class="rc imp"><span class="rh">왜 중요한가</span>엑셀 '고쳐 쓸 기존 글'은 조회가 있으나 내용이 이미지에 갇힌 글을 순위로 정리했습니다. 이 글들이 숫자를 글자로 갖게 되면 검색·AI 브리핑 양쪽에 걸리기 시작합니다.</div>
+ <div class="rc solve"><span class="rh">해결하려는 문제</span>문제 3(이미지 속 내용), 문제 2</div>
+ <div class="rc logic"><span class="rh">네이버가 이렇게 작동해서</span>네이버는 글을 수정하면 다시 읽어 갑니다. 같은 주소를 유지한 채 본문 글자를 늘리면 기존 반응은 지키고 D.I.A.+의 '충실성' 판단에 쓰일 재료가 늘어납니다.</div>
+</div>
+<div class="rsteps"><span class="rh">자세한 순서</span><ol><li>엑셀 '고쳐 쓸 기존 글' 1~12위를 연다</li><li>제목을 공식으로 바꾸고, 이미지 속 핵심 숫자를 표·문장으로 옮긴다</li><li>3줄 요약·Q&amp;A 추가, 이미지 대체텍스트 입력</li><li>'수정' 발행(삭제 후 재발행 금지: 주소와 반응이 사라짐)</li></ol></div>
+<div class="chk"><b>확인할 숫자</b> 고친 글의 전후 4주 조회수</div>
+</div></details>
+<details class="rk" id="f14" open=""><summary><span class="rn">14</span><span class="rt"><b>스마트플레이스 정보 충실하게 채우기</b><span class="rm"><span class="when">3~4주</span><a class="pc" href="#p7">문제 7</a></span></span></summary>
+<div class="rb">
+<div class="rg">
+ <div class="rc first"><span class="rh">왜 이 순서(먼저)인가</span>블로그에서 플레이스로 보내기 시작했으니(10번) 도착한 곳이 충실해야 이탈하지 않습니다.</div>
+ <div class="rc imp"><span class="rh">왜 중요한가</span>플레이스 유입은 6개월 19,291회로 블로그보다 많은 '대문'입니다. 소개·사진·시간이 실제와 다르면 문의 직전에서 떠납니다.</div>
+ <div class="rc solve"><span class="rh">해결하려는 문제</span>문제 7</div>
+ <div class="rc logic"><span class="rh">네이버가 이렇게 작동해서</span>플레이스 순위 4요소 가운데 '정보의 충실성'과 '유사도'는 학원이 직접 고칠 수 있습니다. 소개문에 '백석고·백신고 내신', '국어·영어·수학'처럼 실제 검색어가 들어가야 그 검색에 걸립니다.</div>
+</div>
+<div class="rsteps"><span class="rh">자세한 순서</span><ol><li>스마트플레이스 관리자 &gt; 업체정보: 영업시간·전화·주소·홈페이지 확인</li><li>상세 설명에 대상 학교 8곳·과목·학년을 자연스러운 문장으로</li><li>대표 사진 10장 이상(외관·강의실·자습실·상담실)</li><li>키워드 설정에 학교·과목 조합 입력</li></ol></div>
+<div class="chk"><b>확인할 숫자</b> 플레이스 유입, 전화·길찾기 클릭</div>
+</div></details>
+<details class="rk" id="f15" open=""><summary><span class="rn">15</span><span class="rt"><b>플레이스 '소식'에 블로그 분석 글 주 1회 연결</b><span class="rm"><span class="when">3~4주</span><a class="pc" href="#p7">문제 7</a></span></span></summary>
+<div class="rb">
+<div class="rg">
+ <div class="rc first"><span class="rh">왜 이 순서(먼저)인가</span>플레이스 정보를 채운 바로 다음 단계입니다. 블로그에서 이미 만든 글을 재활용하므로 추가 작업이 적습니다.</div>
+ <div class="rc imp"><span class="rh">왜 중요한가</span>블로그 방문 중 플레이스에서 온 비중은 0.6%입니다. 플레이스를 본 학부모가 블로그의 깊은 정보로 넘어가는 길이 거의 없습니다.</div>
+ <div class="rc solve"><span class="rh">해결하려는 문제</span>문제 7(두 채널이 따로 놂)</div>
+ <div class="rc logic"><span class="rh">네이버가 이렇게 작동해서</span>플레이스 '소식'은 업체가 활발히 운영되는 신호이자, 플레이스에서 블로그로 가는 길입니다. 양쪽 방향으로 이어져야 블로그(C-Rank 연결)와 플레이스(인기도) 모두에 반응이 쌓입니다.</div>
+</div>
+<div class="rsteps"><span class="rh">자세한 순서</span><ol><li>매주 금요일 그 주 가장 좋은 분석 글 1편 선택</li><li>소식에 3줄 요약 + 대표 이미지 1장 + 블로그 링크</li><li>제목은 블로그 제목 공식 그대로</li><li>월 1회 소식 조회 수 기록</li></ol></div>
+<div class="chk"><b>확인할 숫자</b> 플레이스→블로그 유입 비중</div>
+</div></details>
+<details class="rk" id="f16" open=""><summary><span class="rn">16</span><span class="rt"><b>지역 탐색 글 2편(일산 백마 국어·영어학원 고르는 법)</b><span class="rm"><span class="when">5~6주</span><a class="pc" href="#p1">문제 1</a></span></span></summary>
+<div class="rb">
+<div class="rg">
+ <div class="rc first"><span class="rh">왜 이 순서(먼저)인가</span>기본 틀(제목·템플릿·카테고리·지도)이 다 갖춰진 뒤에 써야 들어온 새 학부모가 다른 글과 플레이스로 이어집니다.</div>
+ <div class="rc imp"><span class="rh">왜 중요한가</span>"일산 국어학원", "백마 영어학원" 같은 탐색 검색은 3.3%뿐입니다. 이 검색을 하는 학부모는 아직 우리를 모르는, 블로그가 데려와야 할 바로 그 사람들입니다.</div>
+ <div class="rc solve"><span class="rh">해결하려는 문제</span>문제 1(새 학부모가 검색으로 안 들어옴)</div>
+ <div class="rc logic"><span class="rh">네이버가 이렇게 작동해서</span>탐색 검색어는 학원이 많아 경쟁이 큽니다. 광고 글보다 '고르는 기준'을 학교별 내신 근거로 설명하는 글이 D.I.A.+의 경험·충실성 점수를 받고, 학교 허브글로 이어지면 C-Rank 연결도 생깁니다.</div>
+</div>
+<div class="rsteps"><span class="rh">자세한 순서</span><ol><li>제목 예: 일산 백마 국어학원 고르는 법: 학교별 내신 대비 기준 5가지</li><li>학교별 시험 특징을 근거로 '확인할 질문 5개' 제시</li><li>우리 학원 소개는 마지막에 짧게, 학교 허브글·플레이스 연결</li><li>광고 같은 과장 표현(최고·1등) 빼기</li></ol></div>
+<div class="chk"><b>확인할 숫자</b> 탐색 검색 유입 비중(3.3% → 목표 6%)</div>
+</div></details>
+<details class="rk" id="f17" open=""><summary><span class="rn">17</span><span class="rt"><b>학원 이름 표기 통일·블로그 프로필 정리</b><span class="rm"><span class="when">5~6주</span><a class="pc" href="#p1">문제 1</a><a class="pc" href="#p7">문제 7</a></span></span></summary>
+<div class="rb">
+<div class="rg">
+ <div class="rc first"><span class="rh">왜 이 순서(먼저)인가</span>브랜드 검색(37.7%)은 이미 잘 들어오므로 급하지 않지만, 플레이스·외부 기고가 늘기 전에 정리해야 혼선이 쌓이지 않습니다.</div>
+ <div class="rc imp"><span class="rh">왜 중요한가</span>검색어에 '백마명인학원', '백마 명인학원', '백마 명인 학원', '대치명인 백마', '대치명인학원 백마'가 모두 나옵니다. 이름이 흩어지면 학원이 한 곳이라는 연결이 약해집니다.</div>
+ <div class="rc solve"><span class="rh">해결하려는 문제</span>문제 1, 문제 7</div>
+ <div class="rc logic"><span class="rh">네이버가 이렇게 작동해서</span>네이버는 띄어쓰기가 다른 검색어를 상당 부분 같은 뜻으로 처리하지만, 블로그·플레이스·외부 글에서 같은 정식 이름이 반복될수록 같은 업체로 묶어 보기 쉽습니다.</div>
+</div>
+<div class="rsteps"><span class="rh">자세한 순서</span><ol><li>정식 표기 1개 결정: 대치명인학원 백마캠퍼스(본문 첫 언급), 이후 '백마명인'</li><li>블로그 이름·소개·프로필·플레이스 업체명을 같은 표기로</li><li>태그에 자주 검색되는 변형 2~3개만 넣기</li><li>강사·외부 기고 담당에게 표기 안내</li></ol></div>
+<div class="chk"><b>확인할 숫자</b> 채널별 표기 일치 여부</div>
+</div></details>
+<details class="rk" id="f18" open=""><summary><span class="rn">18</span><span class="rt"><b>강사 브랜드관 허브글(강사별 소개+분석 글 모음)</b><span class="rm"><span class="when">5~6주</span><a class="pc" href="#p5">문제 5</a><a class="pc" href="#p1">문제 1</a></span></span></summary>
+<div class="rb">
+<div class="rg">
+ <div class="rc first"><span class="rh">왜 이 순서(먼저)인가</span>카테고리(11번)가 생긴 뒤라 자리가 있고, 강사 이름 검색(25.8%)으로 들어온 학부모를 학교 글로 넓혀 주는 단계입니다.</div>
+ <div class="rc imp"><span class="rh">왜 중요한가</span>강사 이름으로 들어온 학부모는 이미 관심이 높은 사람입니다. 그 강사의 학교별 분석·성과가 한 곳에 모여 있으면 상담 직전 확신을 줍니다.</div>
+ <div class="rc solve"><span class="rh">해결하려는 문제</span>문제 5(강사별 게시판처럼 흩어짐), 문제 1</div>
+ <div class="rc logic"><span class="rh">네이버가 이렇게 작동해서</span>강사 이름 검색에는 그 이름이 들어간 글이 걸립니다. 브랜드관 허브글이 강사 글들을 묶고 학교 허브와 서로 링크하면, 강사 검색 유입이 학교 주제 글로도 이어져 C-Rank의 주제 집중과 연결이 함께 좋아집니다.</div>
+</div>
+<div class="rsteps"><span class="rh">자세한 순서</span><ol><li>제목: [강사 브랜드관] 백난영 국어: 담당 학교·수업·분석 모음</li><li>강사 소개 3줄, 담당 학교·학년, 최근 분석 글 표</li><li>학교 허브글과 서로 링크</li><li>강사 8명 순서대로 주 1편</li></ol></div>
+<div class="chk"><b>확인할 숫자</b> 강사명 검색 유입 → 다른 글 이동</div>
+</div></details>
+<details class="rk" id="f19" open=""><summary><span class="rn">19</span><span class="rt"><b>서치어드바이저·서치콘솔에서 티스토리·홈페이지 확인</b><span class="rm"><span class="when">5~6주</span><a class="pc" href="#p6">문제 6</a><a class="pc" href="#p8">문제 8</a></span></span></summary>
+<div class="rb">
+<div class="rg">
+ <div class="rc first"><span class="rh">왜 이 순서(먼저)인가</span>네이버 블로그 정비가 먼저이고, 그 다음 네이버 밖(구글·AI 검색)으로 넓히는 단계라 뒤에 둡니다.</div>
+ <div class="rc imp"><span class="rh">왜 중요한가</span>8월에는 블로그 유입의 27.1%가 Google이었습니다. 네이버 밖 검색도 실제 학부모를 데려오며, 티스토리·홈페이지는 노출·클릭 수까지 볼 수 있습니다.</div>
+ <div class="rc solve"><span class="rh">해결하려는 문제</span>문제 6, 문제 8(측정)</div>
+ <div class="rc logic"><span class="rh">네이버가 이렇게 작동해서</span>네이버 블로그는 네이버 안 통계만 주지만, 서치어드바이저(네이버)·서치콘솔(구글)은 사이트가 몇 번 노출되고 클릭됐는지 알려줍니다. 노출이 보여야 '안 보이는 것'과 '보여도 안 눌리는 것'을 구분할 수 있습니다.</div>
+</div>
+<div class="rsteps"><span class="rh">자세한 순서</span><ol><li>티스토리에는 이미 인증 메타가 있음: 두 도구에 로그인해 소유 확인 상태 점검</li><li>사이트맵(sitemap.xml) 제출</li><li>홈페이지(bm.myunginedu.co.kr)는 원장님께 관리 권한 확인 후 등록</li><li>월 1회 노출·클릭 상위 검색어 기록</li></ol></div>
+<div class="chk"><b>확인할 숫자</b> 티스토리 노출·클릭 수</div>
+</div></details>
+<details class="rk" id="f20" open=""><summary><span class="rn">20</span><span class="rt"><b>티스토리 재작성 사본 규칙(2~3일 뒤, 복사 금지)</b><span class="rm"><span class="when">5~6주</span><a class="pc" href="#p6">문제 6</a><a class="pc" href="#p4">문제 4</a></span></span></summary>
+<div class="rb">
+<div class="rg">
+ <div class="rc first"><span class="rh">왜 이 순서(먼저)인가</span>원본(네이버 블로그)의 품질과 리듬이 잡힌 뒤 사본을 만들어야 같은 실수가 두 곳에 퍼지지 않습니다.</div>
+ <div class="rc imp"><span class="rh">왜 중요한가</span>티스토리는 구글·AI 검색이 읽기 쉬운 공개 글이라 GEO(생성형 AI 인용)의 통로가 됩니다. 다만 그대로 복사하면 두 글이 서로 손해를 봅니다.</div>
+ <div class="rc solve"><span class="rh">해결하려는 문제</span>문제 6, 유사문서</div>
+ <div class="rc logic"><span class="rh">네이버가 이렇게 작동해서</span>네이버는 같은 내용이 여러 곳에 있으면 원본을 판단해 하나만 우대합니다. 네이버 블로그를 먼저(원본) 올리고, 티스토리는 2~3일 뒤 구성·문장을 바꿔 다시 써야 둘 다 살아납니다.</div>
+</div>
+<div class="rsteps"><span class="rh">자세한 순서</span><ol><li>네이버 발행 D+0, 티스토리 D+2~3</li><li>제목을 질문형으로, 본문 순서와 문장을 바꿔 재작성</li><li>표·숫자는 같게, 출처와 날짜 명시</li><li>티스토리 카테고리도 학교 중심으로</li></ol></div>
+<div class="chk"><b>확인할 숫자</b> 티스토리 방문·구글 유입</div>
+</div></details></div>
+</section>
+<section id="manage20">
+<h2>그 이후, 블로그 관리 20개(중요도 순)<span class="lv b4">4단계 실행</span></h2>
+<p>6주 정비가 끝난 뒤 계속 돌릴 관리 업무입니다. 순위는 <b>중요도</b>(빠지면 가장 크게 무너지는 것부터)입니다. 위쪽은 모든 것의 바탕(리듬·시험 분석·측정), 아래쪽은 주기가 길고 점검 성격인 일입니다.</p>
+<div class="card" id="m-cadence"><h3>얼마나 자주 하나</h3><div class="cd"><div class="cd-row"><div class="cd-h">매일·글마다</div><div class="cd-items"><a href="#m5"><span class="no">5</span>학교 허브글 8개 유지·갱신</a><a href="#m10"><span class="no">10</span>발행 전 품질 체크리스트</a><a href="#m13"><span class="no">13</span>댓글·문의 빠르게 답하기(24시간 안)</a></div></div><div class="cd-row"><div class="cd-h">매주</div><div class="cd-items"><a href="#m1"><span class="no">1</span>주 5편 리듬 유지 + 시험 일정 기반 연간 캘린더</a><a href="#m9"><span class="no">9</span>강사 자료 제출 → 마케팅 편집 흐름 유지(월요일 마감)</a><a href="#m12"><span class="no">12</span>플레이스 운영: 소식 주 1회, 사진 분기 갱신, 실제 학부모 리뷰 요청</a><a href="#m15"><span class="no">15</span>티스토리·홈페이지에 다시 쓴 사본(AI 검색용)</a></div></div><div class="cd-row"><div class="cd-h">매월</div><div class="cd-items"><a href="#m3"><span class="no">3</span>월 1회 상담 경로 집계와 글별 기여 추정</a><a href="#m4"><span class="no">4</span>월 1회 검색 유입어 점검과 '새로 쓸 글' 목록 갱신</a><a href="#m7"><span class="no">7</span>AI 브리핑 인용 점검</a><a href="#m11"><span class="no">11</span>강좌 홍보 비중 30% 이하 유지</a><a href="#m14"><span class="no">14</span>지역 탐색 글 월 1~2편</a><a href="#m16"><span class="no">16</span>글끼리 링크 점검(학교 글 ↔ 브랜드관 ↔ 허브)</a></div></div><div class="cd-row"><div class="cd-h">시즌·시험마다</div><div class="cd-items"><a href="#m2"><span class="no">2</span>시험 직후 2주 안에 학교×과목 분석 발행</a><a href="#m6"><span class="no">6</span>상시 정보글 갱신(등급컷·모의고사 일정·과목 정보)</a><a href="#m19"><span class="no">19</span>설명회·방학 모집 글 미리 예약</a></div></div><div class="cd-row"><div class="cd-h">분기·연간</div><div class="cd-items"><a href="#m8"><span class="no">8</span>잘 읽히는 옛 글 다시 다듬기(분기 리프레시)</a><a href="#m17"><span class="no">17</span>하지 말아야 할 것 점검</a><a href="#m18"><span class="no">18</span>분기 리포트(핵심 숫자 4개)</a><a href="#m20"><span class="no">20</span>연 1회 전면 점검: 카테고리·템플릿·키워드 지도·경쟁사</a></div></div></div></div>
+<div class="card" style="margin-top:var(--cds-gap-md)"><h3>20개가 각각 어느 문제를 지키나</h3><div class="mx"><div class="mx-h"></div><div class="mx-h">1</div><div class="mx-h">2</div><div class="mx-h">3</div><div class="mx-h">4</div><div class="mx-h">5</div><div class="mx-h">6</div><div class="mx-h">7</div><div class="mx-h">8</div><a class="mx-n" href="#m1">1. 주 5편 리듬 유지 + 시험 일정 기반 …</a><div class="mx-c"></div><div class="mx-c"><i></i></div><div class="mx-c"></div><div class="mx-c"><i></i></div><div class="mx-c"></div><div class="mx-c"></div><div class="mx-c"></div><div class="mx-c"></div><a class="mx-n" href="#m2">2. 시험 직후 2주 안에 학교×과목 분석 발…</a><div class="mx-c"><i></i></div><div class="mx-c"><i></i></div><div class="mx-c"></div><div class="mx-c"></div><div class="mx-c"></div><div class="mx-c"></div><div class="mx-c"></div><div class="mx-c"></div><a class="mx-n" href="#m3">3. 월 1회 상담 경로 집계와 글별 기여 추…</a><div class="mx-c"></div><div class="mx-c"></div><div class="mx-c"></div><div class="mx-c"></div><div class="mx-c"></div><div class="mx-c"></div><div class="mx-c"></div><div class="mx-c"><i></i></div><a class="mx-n" href="#m4">4. 월 1회 검색 유입어 점검과 '새로 쓸 …</a><div class="mx-c"><i></i></div><div class="mx-c"><i></i></div><div class="mx-c"></div><div class="mx-c"></div><div class="mx-c"></div><div class="mx-c"></div><div class="mx-c"></div><div class="mx-c"></div><a class="mx-n" href="#m5">5. 학교 허브글 8개 유지·갱신</a><div class="mx-c"></div><div class="mx-c"><i></i></div><div class="mx-c"></div><div class="mx-c"></div><div class="mx-c"></div><div class="mx-c"></div><div class="mx-c"></div><div class="mx-c"></div><a class="mx-n" href="#m6">6. 상시 정보글 갱신(등급컷·모의고사 일정·…</a><div class="mx-c"></div><div class="mx-c"></div><div class="mx-c"></div><div class="mx-c"></div><div class="mx-c"></div><div class="mx-c"><i></i></div><div class="mx-c"></div><div class="mx-c"></div><a class="mx-n" href="#m7">7. AI 브리핑 인용 점검</a><div class="mx-c"></div><div class="mx-c"></div><div class="mx-c"><i></i></div><div class="mx-c"></div><div class="mx-c"></div><div class="mx-c"><i></i></div><div class="mx-c"></div><div class="mx-c"></div><a class="mx-n" href="#m8">8. 잘 읽히는 옛 글 다시 다듬기(분기 리프…</a><div class="mx-c"></div><div class="mx-c"></div><div class="mx-c"><i></i></div><div class="mx-c"></div><div class="mx-c"></div><div class="mx-c"><i></i></div><div class="mx-c"></div><div class="mx-c"></div><a class="mx-n" href="#m9">9. 강사 자료 제출 → 마케팅 편집 흐름 유…</a><div class="mx-c"></div><div class="mx-c"></div><div class="mx-c"><i></i></div><div class="mx-c"><i></i></div><div class="mx-c"></div><div class="mx-c"></div><div class="mx-c"></div><div class="mx-c"></div><a class="mx-n" href="#m10">10. 발행 전 품질 체크리스트</a><div class="mx-c"><i></i></div><div class="mx-c"></div><div class="mx-c"><i></i></div><div class="mx-c"></div><div class="mx-c"></div><div class="mx-c"></div><div class="mx-c"></div><div class="mx-c"></div><a class="mx-n" href="#m11">11. 강좌 홍보 비중 30% 이하 유지</a><div class="mx-c"></div><div class="mx-c"></div><div class="mx-c"></div><div class="mx-c"></div><div class="mx-c"><i></i></div><div class="mx-c"></div><div class="mx-c"></div><div class="mx-c"></div><a class="mx-n" href="#m12">12. 플레이스 운영: 소식 주 1회, 사진 분…</a><div class="mx-c"></div><div class="mx-c"></div><div class="mx-c"></div><div class="mx-c"></div><div class="mx-c"></div><div class="mx-c"></div><div class="mx-c"><i></i></div><div class="mx-c"></div><a class="mx-n" href="#m13">13. 댓글·문의 빠르게 답하기(24시간 안)</a><div class="mx-c"></div><div class="mx-c"></div><div class="mx-c"></div><div class="mx-c"><i></i></div><div class="mx-c"></div><div class="mx-c"></div><div class="mx-c"></div><div class="mx-c"><i></i></div><a class="mx-n" href="#m14">14. 지역 탐색 글 월 1~2편</a><div class="mx-c"><i></i></div><div class="mx-c"></div><div class="mx-c"></div><div class="mx-c"></div><div class="mx-c"></div><div class="mx-c"></div><div class="mx-c"></div><div class="mx-c"></div><a class="mx-n" href="#m15">15. 티스토리·홈페이지에 다시 쓴 사본(AI …</a><div class="mx-c"></div><div class="mx-c"></div><div class="mx-c"></div><div class="mx-c"></div><div class="mx-c"></div><div class="mx-c"><i></i></div><div class="mx-c"></div><div class="mx-c"></div><a class="mx-n" href="#m16">16. 글끼리 링크 점검(학교 글 ↔ 브랜드관 …</a><div class="mx-c"></div><div class="mx-c"><i></i></div><div class="mx-c"></div><div class="mx-c"></div><div class="mx-c"><i></i></div><div class="mx-c"></div><div class="mx-c"></div><div class="mx-c"></div><a class="mx-n" href="#m17">17. 하지 말아야 할 것 점검</a><div class="mx-c"></div><div class="mx-c"></div><div class="mx-c"></div><div class="mx-c"><i></i></div><div class="mx-c"></div><div class="mx-c"><i></i></div><div class="mx-c"><i></i></div><div class="mx-c"></div><a class="mx-n" href="#m18">18. 분기 리포트(핵심 숫자 4개)</a><div class="mx-c"><i></i></div><div class="mx-c"><i></i></div><div class="mx-c"></div><div class="mx-c"></div><div class="mx-c"></div><div class="mx-c"></div><div class="mx-c"><i></i></div><div class="mx-c"><i></i></div><a class="mx-n" href="#m19">19. 설명회·방학 모집 글 미리 예약</a><div class="mx-c"><i></i></div><div class="mx-c"></div><div class="mx-c"></div><div class="mx-c"><i></i></div><div class="mx-c"></div><div class="mx-c"></div><div class="mx-c"></div><div class="mx-c"></div><a class="mx-n" href="#m20">20. 연 1회 전면 점검: 카테고리·템플릿·키…</a><div class="mx-c"><i></i></div><div class="mx-c"><i></i></div><div class="mx-c"><i></i></div><div class="mx-c"><i></i></div><div class="mx-c"><i></i></div><div class="mx-c"><i></i></div><div class="mx-c"><i></i></div><div class="mx-c"><i></i></div></div></div>
+<div class="rks"><details class="rk" id="m1" open=""><summary><span class="rn">1</span><span class="rt"><b>주 5편 리듬 유지 + 시험 일정 기반 연간 캘린더</b><span class="rm"><span class="when">매주</span><a class="pc" href="#p4">문제 4</a><a class="pc" href="#p2">문제 2</a></span></span></summary>
+<div class="rb">
+<div class="rg">
+ <div class="rc first"><span class="rh">왜 이 순위인가</span>모든 관리의 바탕입니다. 리듬이 무너지면 나머지 19개가 모두 흔들립니다.</div>
+ <div class="rc imp"><span class="rh">왜 중요한가</span>발행 수와 조회수가 함께 움직였습니다(상관 0.80). 비는 주가 생기면 조회도 함께 빠집니다.</div>
+ <div class="rc solve"><span class="rh">해결하려는 문제</span>문제 4</div>
+ <div class="rc logic"><span class="rh">네이버가 이렇게 작동해서</span>C-Rank는 주제를 꾸준히 다루는지를 오래 지켜봅니다. 한 달 몰아 쓰고 한 달 쉬는 것보다 매주 비슷한 양이 '살아 있는 출처'로 읽힙니다.</div>
+</div>
+<div class="rsteps"><span class="rh">자세한 순서</span><ol><li>연초에 학교별 시험일을 캘린더에 먼저 입력</li><li>시험 2주 전 대비글 → 시험 직후 분석 → 방학 4주 전 모집 순으로 배치</li><li>비수기 달은 상시 정보글 10편을 미리 써 둔다</li><li>매주 금요일 다음 주 5편 예약 확인</li></ol></div>
+<div class="chk"><b>확인할 숫자</b> 주 5편 달성 주 비율</div>
+</div></details>
+<details class="rk" id="m2" open=""><summary><span class="rn">2</span><span class="rt"><b>시험 직후 2주 안에 학교×과목 분석 발행</b><span class="rm"><span class="when">시험마다</span><a class="pc" href="#p2">문제 2</a><a class="pc" href="#p1">문제 1</a></span></span></summary>
+<div class="rb">
+<div class="rg">
+ <div class="rc first"><span class="rh">왜 이 순위인가</span>학부모가 결과를 검색하는 시간이 짧습니다. 늦으면 같은 글도 읽히지 않습니다.</div>
+ <div class="rc imp"><span class="rh">왜 중요한가</span>학교 검색은 전체 25.6%로 브랜드 다음 큰 수요이며, 블로그가 새 학부모를 만나는 가장 큰 입구입니다.</div>
+ <div class="rc solve"><span class="rh">해결하려는 문제</span>문제 2, 문제 1</div>
+ <div class="rc logic"><span class="rh">네이버가 이렇게 작동해서</span>D.I.A.+는 최신 정보를 선호하고, 먼저 올라와 반응을 모은 글이 블록 안에서 유리합니다.</div>
+</div>
+<div class="rsteps"><span class="rh">자세한 순서</span><ol><li>시험 끝난 주 월요일까지 강사 자료 제출</li><li>수요 큰 학교·과목 순서로 편집</li><li>하루 2편 상한 지키며 2주 안에 마무리</li><li>학교 허브글 표 갱신</li></ol></div>
+<div class="chk"><b>확인할 숫자</b> 시험 후 14일 내 발행률</div>
+</div></details>
+<details class="rk" id="m3" open=""><summary><span class="rn">3</span><span class="rt"><b>월 1회 상담 경로 집계와 글별 기여 추정</b><span class="rm"><span class="when">매월</span><a class="pc" href="#p8">문제 8</a></span></span></summary>
+<div class="rb">
+<div class="rg">
+ <div class="rc first"><span class="rh">왜 이 순위인가</span>무엇이 효과가 있는지 알아야 나머지 일의 순서를 고칠 수 있습니다.</div>
+ <div class="rc imp"><span class="rh">왜 중요한가</span>이 숫자가 있어야 원장님께 '블로그 덕분에 상담 몇 건'을 근거와 함께 말할 수 있습니다.</div>
+ <div class="rc solve"><span class="rh">해결하려는 문제</span>문제 8</div>
+ <div class="rc logic"><span class="rh">네이버가 이렇게 작동해서</span>네이버는 조회까지만 압니다. 상담 기록 + 링크 꼬리표 클릭을 맞춰 보면 어느 글·채널이 문의 직전에 있었는지 추정할 수 있습니다(원인 단정은 금지).</div>
+</div>
+<div class="rsteps"><span class="rh">자세한 순서</span><ol><li>상담 경로 시트 월 합계</li><li>블로그 응답 중 '어떤 글'을 글 종류별로 묶기</li><li>링크 꼬리표 클릭 수와 나란히 비교</li><li>다음 달 새로 쓸 글 순위에 반영</li></ol></div>
+<div class="chk"><b>확인할 숫자</b> 상담 중 블로그·검색·플레이스 비중</div>
+</div></details>
+<details class="rk" id="m4" open=""><summary><span class="rn">4</span><span class="rt"><b>월 1회 검색 유입어 점검과 '새로 쓸 글' 목록 갱신</b><span class="rm"><span class="when">매월</span><a class="pc" href="#p1">문제 1</a><a class="pc" href="#p2">문제 2</a></span></span></summary>
+<div class="rb">
+<div class="rg">
+ <div class="rc first"><span class="rh">왜 이 순위인가</span>키워드는 계절·시험에 따라 바뀝니다. 지난달 목록으로 계속 쓰면 수요와 어긋납니다.</div>
+ <div class="rc imp"><span class="rh">왜 중요한가</span>브랜드 검색(63.6%) 대비 탐색 검색(3.3%)이 늘고 있는지가 블로그가 새 학부모를 데려오는지의 핵심 지표입니다.</div>
+ <div class="rc solve"><span class="rh">해결하려는 문제</span>문제 1</div>
+ <div class="rc logic"><span class="rh">네이버가 이렇게 작동해서</span>스마트블록은 실제 검색 의도로 블록을 만듭니다. 유입 검색어에 새로 등장한 말(예: '서바이벌 프로 일정')은 학부모가 실제로 찾는 의도이므로 그 말로 글을 쓰면 블록에 들어갈 가능성이 큽니다.</div>
+</div>
+<div class="rsteps"><span class="rh">자세한 순서</span><ol><li>크리에이터 어드바이저 &gt; 유입분석 &gt; 검색 유입어 상위 100 내려받기</li><li>브랜드/강사/학교/정보/탐색으로 분류(엑셀 규칙 그대로)</li><li>새로 나온 검색어 5개 → 새 글 후보</li><li>네이버 자동완성·연관검색어로 한 번 더 확인</li></ol></div>
+<div class="chk"><b>확인할 숫자</b> 탐색 검색 비중 월별 추이</div>
+</div></details>
+<details class="rk" id="m5" open=""><summary><span class="rn">5</span><span class="rt"><b>학교 허브글 8개 유지·갱신</b><span class="rm"><span class="when">글마다</span><a class="pc" href="#p2">문제 2</a></span></span></summary>
+<div class="rb">
+<div class="rg">
+ <div class="rc first"><span class="rh">왜 이 순위인가</span>허브가 낡으면 학부모가 최신 글로 못 가고, 허브의 장점(연결)이 사라집니다.</div>
+ <div class="rc imp"><span class="rh">왜 중요한가</span>학교별로 모든 학년·과목 분석이 한 곳에 모이는 유일한 페이지입니다.</div>
+ <div class="rc solve"><span class="rh">해결하려는 문제</span>문제 2</div>
+ <div class="rc logic"><span class="rh">네이버가 이렇게 작동해서</span>C-Rank의 연결(Chain): 글끼리 이어지고 다시 읽히는 구조가 블로그 신뢰를 올립니다. 허브를 수정하면 최신성도 함께 갱신됩니다.</div>
+</div>
+<div class="rsteps"><span class="rh">자세한 순서</span><ol><li>새 분석 발행 직후 해당 학교 허브 표에 한 줄 추가</li><li>학기마다 '최근 출제 경향' 3줄 갱신</li><li>허브 제목 연도 바꾸기(2027)</li><li>깨진 링크 점검</li></ol></div>
+<div class="chk"><b>확인할 숫자</b> 허브 8개의 월 조회수</div>
+</div></details>
+<details class="rk" id="m6" open=""><summary><span class="rn">6</span><span class="rt"><b>상시 정보글 갱신(등급컷·모의고사 일정·과목 정보)</b><span class="rm"><span class="when">시즌</span><a class="pc" href="#p6">문제 6</a></span></span></summary>
+<div class="rb">
+<div class="rg">
+ <div class="rc first"><span class="rh">왜 이 순위인가</span>한 번 써 둔 자산 글이 해마다 다시 살아나는 시점이 정해져 있습니다.</div>
+ <div class="rc imp"><span class="rh">왜 중요한가</span>등급컷 글 하나가 6개월 3,075회. 이런 글이 3~5편 있으면 비수기에도 블로그 조회 바닥이 올라갑니다.</div>
+ <div class="rc solve"><span class="rh">해결하려는 문제</span>문제 6</div>
+ <div class="rc logic"><span class="rh">네이버가 이렇게 작동해서</span>같은 주소를 갱신하면 쌓인 반응과 최신성을 함께 가집니다. 새 주소로 쓰면 반응이 흩어지고 유사문서로 묶일 수 있습니다.</div>
+</div>
+<div class="rsteps"><span class="rh">자세한 순서</span><ol><li>모평(6·9월)·수능(11월)·학평 직후 등급컷 표 갱신</li><li>서바이벌 프로·더프리미엄 일정은 시즌 시작 전 갱신</li><li>통합사회1·2 같은 새 과목 정보는 교육과정 발표 때</li><li>갱신 날짜 맨 위 표시</li></ol></div>
+<div class="chk"><b>확인할 숫자</b> 상시 정보글 월 조회 합</div>
+</div></details>
+<details class="rk" id="m7" open=""><summary><span class="rn">7</span><span class="rt"><b>AI 브리핑 인용 점검</b><span class="rm"><span class="when">매월</span><a class="pc" href="#p3">문제 3</a><a class="pc" href="#p6">문제 6</a></span></span></summary>
+<div class="rb">
+<div class="rg">
+ <div class="rc first"><span class="rh">왜 이 순위인가</span>검색 결과 맨 위 자리를 차지하는 칸이라 영향이 크지만, 효과가 쌓이는 데 시간이 걸려 월 1회면 충분합니다.</div>
+ <div class="rc imp"><span class="rh">왜 중요한가</span>AI 브리핑 인용의 70%가 블로그·카페 같은 사용자 글입니다(네이버 2026-05 발표). 학원 블로그가 들어갈 자리가 실제로 있습니다.</div>
+ <div class="rc solve"><span class="rh">해결하려는 문제</span>문제 3, 문제 6</div>
+ <div class="rc logic"><span class="rh">네이버가 이렇게 작동해서</span>AI 브리핑은 본문 글자를 읽어 요약하고 출처를 답니다. 3줄 요약·Q&amp;A·글자 표가 있는 글이 인용되기 쉽고, 블로그 프로필의 인용 통계로 확인할 수 있습니다.</div>
+</div>
+<div class="rsteps"><span class="rh">자세한 순서</span><ol><li>주요 검색어 5개(예: 백석고 기말 수학)를 휴대폰 네이버 앱으로 검색</li><li>AI 브리핑 출처에 우리 글이 있는지 캡처</li><li>블로그 프로필의 AI 브리핑 인용 수 기록</li><li>인용된 글의 형식을 다음 템플릿에 반영</li></ol></div>
+<div class="chk"><b>확인할 숫자</b> 월 인용 수, 인용된 검색어 수</div>
+</div></details>
+<details class="rk" id="m8" open=""><summary><span class="rn">8</span><span class="rt"><b>잘 읽히는 옛 글 다시 다듬기(분기 리프레시)</b><span class="rm"><span class="when">분기</span><a class="pc" href="#p3">문제 3</a><a class="pc" href="#p6">문제 6</a></span></span></summary>
+<div class="rb">
+<div class="rg">
+ <div class="rc first"><span class="rh">왜 이 순위인가</span>새 글보다 적은 노력으로 큰 효과가 나는 일이지만, 새 글 리듬이 잡힌 뒤에 해야 합니다.</div>
+ <div class="rc imp"><span class="rh">왜 중요한가</span>상위 20% 글(79편)이 조회의 54.6%를 가져갑니다. 이 글들을 최신으로 유지하는 것이 전체 조회를 지키는 지름길입니다.</div>
+ <div class="rc solve"><span class="rh">해결하려는 문제</span>문제 3, 문제 6</div>
+ <div class="rc logic"><span class="rh">네이버가 이렇게 작동해서</span>수정 발행하면 네이버가 다시 읽어 갑니다. 연도·수치를 최신으로 바꾸면 D.I.A.+ 최신성 판단에 유리합니다.</div>
+</div>
+<div class="rsteps"><span class="rh">자세한 순서</span><ol><li>분기마다 조회 상위 20편 추출</li><li>연도·수치·링크 최신화, 이미지 속 숫자는 글자로</li><li>3줄 요약·Q&amp;A 없는 글에 추가</li><li>수정 발행(새 글로 다시 올리지 않기)</li></ol></div>
+<div class="chk"><b>확인할 숫자</b> 리프레시 글 전후 조회</div>
+</div></details>
+<details class="rk" id="m9" open=""><summary><span class="rn">9</span><span class="rt"><b>강사 자료 제출 → 마케팅 편집 흐름 유지(월요일 마감)</b><span class="rm"><span class="when">매주</span><a class="pc" href="#p4">문제 4</a><a class="pc" href="#p3">문제 3</a></span></span></summary>
+<div class="rb">
+<div class="rg">
+ <div class="rc first"><span class="rh">왜 이 순위인가</span>글의 재료가 끊기면 리듬(1번)도 끊깁니다.</div>
+ <div class="rc imp"><span class="rh">왜 중요한가</span>강사는 분석만, 마케팅은 형식을 맡아 품질이 고르게 나옵니다.</div>
+ <div class="rc solve"><span class="rh">해결하려는 문제</span>문제 3, 문제 4, 문제 5</div>
+ <div class="rc logic"><span class="rh">네이버가 이렇게 작동해서</span>같은 형식으로 꾸준히 나오는 블로그는 C-Rank에서 주제 집중과 꾸준함을 동시에 얻습니다.</div>
+</div>
+<div class="rsteps"><span class="rh">자세한 순서</span><ol><li>강사 제출 양식(구글폼/시트): 문항·배점·영역·난이도·코멘트</li><li>월요일 오전 마감 알림</li><li>마케팅이 템플릿으로 편집, 강사는 사실만 확인</li><li>제출률을 강사별로 월 공유</li></ol></div>
+<div class="chk"><b>확인할 숫자</b> 강사별 제출률</div>
+</div></details>
+<details class="rk" id="m10" open=""><summary><span class="rn">10</span><span class="rt"><b>발행 전 품질 체크리스트</b><span class="rm"><span class="when">글마다</span><a class="pc" href="#p3">문제 3</a><a class="pc" href="#p1">문제 1</a></span></span></summary>
+<div class="rb">
+<div class="rg">
+ <div class="rc first"><span class="rh">왜 이 순위인가</span>좋은 습관이 무너지는 것을 막는 가장 싼 장치입니다.</div>
+ <div class="rc imp"><span class="rh">왜 중요한가</span>제목 공식·글자 표·대체텍스트·지도가 빠지면 그 글은 검색·AI·플레이스 연결을 모두 잃습니다.</div>
+ <div class="rc solve"><span class="rh">해결하려는 문제</span>문제 1, 3, 7</div>
+ <div class="rc logic"><span class="rh">네이버가 이렇게 작동해서</span>네이버의 여러 판단(스마트블록 제목, D.I.A.+ 충실성, AI 브리핑 글자, 플레이스 언급)은 모두 글 안의 요소에서 나옵니다. 체크리스트는 그 요소를 빠짐없이 넣는 도구입니다.</div>
+</div>
+<div class="rsteps"><span class="rh">자세한 순서</span><ol><li>제목 공식 / 3줄 요약 / 글자 표 / 대체텍스트 / Q&amp;A / 지도·상담 링크 / 오탈자·학교명·시험명</li><li>8개 중 하나라도 빠지면 예약 보류</li><li>편집자와 검수자를 다르게</li></ol></div>
+<div class="chk"><b>확인할 숫자</b> 체크리스트 통과율</div>
+</div></details>
+<details class="rk" id="m11" open=""><summary><span class="rn">11</span><span class="rt"><b>강좌 홍보 비중 30% 이하 유지</b><span class="rm"><span class="when">매월</span><a class="pc" href="#p5">문제 5</a></span></span></summary>
+<div class="rb">
+<div class="rg">
+ <div class="rc first"><span class="rh">왜 이 순위인가</span>홍보 글은 늘어나기 쉬워서 매달 확인하지 않으면 다시 40%로 돌아갑니다.</div>
+ <div class="rc imp"><span class="rh">왜 중요한가</span>홍보만 많은 블로그는 학부모가 정보를 얻으러 오지 않습니다.</div>
+ <div class="rc solve"><span class="rh">해결하려는 문제</span>문제 5</div>
+ <div class="rc logic"><span class="rh">네이버가 이렇게 작동해서</span>C-Rank의 맥락은 주제 집중을 봅니다. 정보·분석이 70% 이상이어야 '일산 고교 내신' 정보 출처로 보입니다.</div>
+</div>
+<div class="rsteps"><span class="rh">자세한 순서</span><ol><li>월말 카테고리별 글 수 집계</li><li>홍보 30% 넘으면 같은 반 홍보는 1편으로 합치기</li><li>홍보 글은 시간표 글로 링크해 하나로 모으기</li></ol></div>
+<div class="chk"><b>확인할 숫자</b> 월 홍보 글 비중</div>
+</div></details>
+<details class="rk" id="m12" open=""><summary><span class="rn">12</span><span class="rt"><b>플레이스 운영: 소식 주 1회, 사진 분기 갱신, 실제 학부모 리뷰 요청</b><span class="rm"><span class="when">매주</span><a class="pc" href="#p7">문제 7</a></span></span></summary>
+<div class="rb">
+<div class="rg">
+ <div class="rc first"><span class="rh">왜 이 순위인가</span>플레이스는 블로그보다 유입이 많은 대문이라 꾸준히 관리해야 합니다.</div>
+ <div class="rc imp"><span class="rh">왜 중요한가</span>플레이스 유입 19,291회(6개월)는 블로그 새 글 조회보다 적지 않은 규모입니다.</div>
+ <div class="rc solve"><span class="rh">해결하려는 문제</span>문제 7</div>
+ <div class="rc logic"><span class="rh">네이버가 이렇게 작동해서</span>플레이스 순위의 인기도·충실성은 운영 활동과 실제 리뷰가 쌓여 오릅니다. 단, 대가성 리뷰·허위 예약은 금지이며(2026-01-28 공지) 한 번 적발로 업체 단위 제재가 가능합니다.</div>
+</div>
+<div class="rsteps"><span class="rh">자세한 순서</span><ol><li>매주 소식 1건(블로그 글 요약+링크)</li><li>분기마다 사진 교체(시즌 수업 모습)</li><li>상담·등록 학부모에게 리뷰를 '부탁'만, 보상 금지</li><li>리뷰에 24시간 내 답글</li></ol></div>
+<div class="chk"><b>확인할 숫자</b> 플레이스 유입·리뷰 수</div>
+</div></details>
+<details class="rk" id="m13" open=""><summary><span class="rn">13</span><span class="rt"><b>댓글·문의 빠르게 답하기(24시간 안)</b><span class="rm"><span class="when">매일</span><a class="pc" href="#p8">문제 8</a><a class="pc" href="#p4">문제 4</a></span></span></summary>
+<div class="rb">
+<div class="rg">
+ <div class="rc first"><span class="rh">왜 이 순위인가</span>작지만 매일 하는 일이라 습관으로 만들어야 합니다.</div>
+ <div class="rc imp"><span class="rh">왜 중요한가</span>댓글로 묻는 학부모는 상담 직전 단계입니다. 늦으면 다른 학원으로 갑니다.</div>
+ <div class="rc solve"><span class="rh">해결하려는 문제</span>문제 8</div>
+ <div class="rc logic"><span class="rh">네이버가 이렇게 작동해서</span>C-Rank의 연결(Chain)에는 글이 공감·댓글·재방문으로 이어지는지가 포함됩니다. 대화가 오가는 글은 살아 있는 글로 읽힙니다.</div>
+</div>
+<div class="rsteps"><span class="rh">자세한 순서</span><ol><li>블로그 앱 알림 켜기</li><li>답은 짧게 + 상담 링크</li><li>같은 질문이 3번 나오면 그 질문으로 새 글</li></ol></div>
+<div class="chk"><b>확인할 숫자</b> 평균 응답 시간</div>
+</div></details>
+<details class="rk" id="m14" open=""><summary><span class="rn">14</span><span class="rt"><b>지역 탐색 글 월 1~2편</b><span class="rm"><span class="when">매월</span><a class="pc" href="#p1">문제 1</a></span></span></summary>
+<div class="rb">
+<div class="rg">
+ <div class="rc first"><span class="rh">왜 이 순위인가</span>새 학부모 유입이라는 가장 큰 목표의 직접 수단이지만, 기반이 갖춰진 뒤 꾸준히 쌓는 일입니다.</div>
+ <div class="rc imp"><span class="rh">왜 중요한가</span>탐색 검색 3.3%를 6%, 10%로 올리는 것이 블로그 성장의 핵심 목표입니다.</div>
+ <div class="rc solve"><span class="rh">해결하려는 문제</span>문제 1</div>
+ <div class="rc logic"><span class="rh">네이버가 이렇게 작동해서</span>경쟁이 큰 탐색 검색어는 한 편으로 자리 잡기 어렵습니다. 같은 주제(학원 고르기·학년 로드맵)를 꾸준히 쓰면 C-Rank가 그 주제 출처로 인정합니다.</div>
+</div>
+<div class="rsteps"><span class="rh">자세한 순서</span><ol><li>주제 예: 학년별 로드맵, 과목별 학원 고르는 법, 방학 계획</li><li>학교 근거·실제 사례 넣기</li><li>학교 허브·플레이스 연결</li></ol></div>
+<div class="chk"><b>확인할 숫자</b> 탐색 검색 비중</div>
+</div></details>
+<details class="rk" id="m15" open=""><summary><span class="rn">15</span><span class="rt"><b>티스토리·홈페이지에 다시 쓴 사본(AI 검색용)</b><span class="rm"><span class="when">매주</span><a class="pc" href="#p6">문제 6</a></span></span></summary>
+<div class="rb">
+<div class="rg">
+ <div class="rc first"><span class="rh">왜 이 순위인가</span>네이버 밖 검색과 생성형 AI 답변에 우리 정보가 나오게 하는 장기 투자입니다.</div>
+ <div class="rc imp"><span class="rh">왜 중요한가</span>8월 Google 유입 27.1%처럼 네이버 밖에서도 학부모가 옵니다.</div>
+ <div class="rc solve"><span class="rh">해결하려는 문제</span>문제 6</div>
+ <div class="rc logic"><span class="rh">네이버가 이렇게 작동해서</span>원본은 네이버 블로그, 사본은 2~3일 뒤 다시 써서 올려야 유사문서 판단을 피합니다. 숫자·날짜·출처가 분명한 공개 글이 GEO(생성형 AI 인용)에 유리합니다.</div>
+</div>
+<div class="rsteps"><span class="rh">자세한 순서</span><ol><li>주 2~3편 선택해 재작성</li><li>질문형 제목, 표·숫자 유지</li><li>서치콘솔로 노출 확인</li></ol></div>
+<div class="chk"><b>확인할 숫자</b> 티스토리 노출·클릭</div>
+</div></details>
+<details class="rk" id="m16" open=""><summary><span class="rn">16</span><span class="rt"><b>글끼리 링크 점검(학교 글 ↔ 브랜드관 ↔ 허브)</b><span class="rm"><span class="when">매월</span><a class="pc" href="#p2">문제 2</a><a class="pc" href="#p5">문제 5</a></span></span></summary>
+<div class="rb">
+<div class="rg">
+ <div class="rc first"><span class="rh">왜 이 순위인가</span>링크는 쓰다 보면 빠지기 쉬워 월 1회 점검합니다.</div>
+ <div class="rc imp"><span class="rh">왜 중요한가</span>한 글로 들어온 학부모가 두세 글을 더 보게 만드는 장치입니다.</div>
+ <div class="rc solve"><span class="rh">해결하려는 문제</span>문제 2, 문제 5</div>
+ <div class="rc logic"><span class="rh">네이버가 이렇게 작동해서</span>C-Rank의 연결은 글과 글이 이어지는 구조를 봅니다. 링크가 끊긴 글은 고립됩니다.</div>
+</div>
+<div class="rsteps"><span class="rh">자세한 순서</span><ol><li>그 달 새 글에 허브·브랜드관 링크가 있는지</li><li>허브에서 새 글로 가는 링크가 있는지</li><li>깨진 링크 수정</li></ol></div>
+<div class="chk"><b>확인할 숫자</b> 링크 누락 글 수</div>
+</div></details>
+<details class="rk" id="m17" open=""><summary><span class="rn">17</span><span class="rt"><b>하지 말아야 할 것 점검</b><span class="rm"><span class="when">분기</span><a class="pc" href="#p4">문제 4</a><a class="pc" href="#p6">문제 6</a><a class="pc" href="#p7">문제 7</a></span></span></summary>
+<div class="rb">
+<div class="rg">
+ <div class="rc first"><span class="rh">왜 이 순위인가</span>잘하는 것보다 잃지 않는 것이 먼저일 때가 있습니다. 한 번의 위반이 쌓은 것을 무너뜨릴 수 있습니다.</div>
+ <div class="rc imp"><span class="rh">왜 중요한가</span>키워드 반복, 다른 글 복사, 같은 틀 대량 발행, 대가성 리뷰는 노출 제한이나 제재로 이어질 수 있습니다.</div>
+ <div class="rc solve"><span class="rh">해결하려는 문제</span>문제 4, 6, 7</div>
+ <div class="rc logic"><span class="rh">네이버가 이렇게 작동해서</span>네이버는 키워드를 반복 나열하거나 다른 곳의 글을 옮긴 글의 신뢰도를 낮추고, 비슷한 글이 반복되면 대표 글만 보여줍니다. 플레이스는 대가성 리뷰를 금지합니다.</div>
+</div>
+<div class="rsteps"><span class="rh">자세한 순서</span><ol><li>분기마다 무작위 10편 점검: 키워드 반복, 복붙</li><li>하루 3편 이상 발행한 날 있었는지</li><li>리뷰 이벤트·보상 여부 확인</li></ol></div>
+<div class="chk"><b>확인할 숫자</b> 위반 0건</div>
+</div></details>
+<details class="rk" id="m18" open=""><summary><span class="rn">18</span><span class="rt"><b>분기 리포트(핵심 숫자 4개)</b><span class="rm"><span class="when">분기</span><a class="pc" href="#p1">문제 1</a><a class="pc" href="#p2">문제 2</a><a class="pc" href="#p7">문제 7</a><a class="pc" href="#p8">문제 8</a></span></span></summary>
+<div class="rb">
+<div class="rg">
+ <div class="rc first"><span class="rh">왜 이 순위인가</span>방향이 맞는지 확인하고 다음 분기 우선순위를 다시 정하는 시점입니다.</div>
+ <div class="rc imp"><span class="rh">왜 중요한가</span>원장님께 성과를 숫자로 보고하고 예산·인력을 정하는 근거가 됩니다.</div>
+ <div class="rc solve"><span class="rh">해결하려는 문제</span>모든 문제</div>
+ <div class="rc logic"><span class="rh">네이버가 이렇게 작동해서</span>네이버의 평가는 쌓이는 데 시간이 걸려 주 단위 숫자는 흔들립니다. 분기 단위로 봐야 추세가 보입니다.</div>
+</div>
+<div class="rsteps"><span class="rh">자세한 순서</span><ol><li>탐색 검색 비중 / 시험분석 조회 중앙값 / 블로그→플레이스 / 상담 중 블로그 비중</li><li>기준선(12/16)과 비교</li><li>잘 된 것 3개, 안 된 것 3개, 다음 분기 바꿀 것 3개</li></ol></div>
+<div class="chk"><b>확인할 숫자</b> 4개 숫자의 기준선 대비 변화</div>
+</div></details>
+<details class="rk" id="m19" open=""><summary><span class="rn">19</span><span class="rt"><b>설명회·방학 모집 글 미리 예약</b><span class="rm"><span class="when">시즌</span><a class="pc" href="#p4">문제 4</a><a class="pc" href="#p1">문제 1</a></span></span></summary>
+<div class="rb">
+<div class="rg">
+ <div class="rc first"><span class="rh">왜 이 순위인가</span>시즌 글은 날짜가 정해져 있어 늦으면 쓸모가 없습니다.</div>
+ <div class="rc imp"><span class="rh">왜 중요한가</span>시간표·모집 글은 조회 중앙값 133.5회로 가장 많이 읽히는 종류입니다.</div>
+ <div class="rc solve"><span class="rh">해결하려는 문제</span>문제 4, 문제 1</div>
+ <div class="rc logic"><span class="rh">네이버가 이렇게 작동해서</span>검색 수요는 방학·설명회 몇 주 전부터 오릅니다. 그때 이미 글이 있어야 반응을 먼저 모읍니다(D.I.A.+ 최신성·의도 일치).</div>
+</div>
+<div class="rsteps"><span class="rh">자세한 순서</span><ol><li>방학 4주 전 모집 글, 설명회 2주 전 안내 글 예약</li><li>설명회 신청 방법(문자: 이름·학교·학년)을 글자로</li><li>지난 시즌 글에 '새 일정' 링크 추가</li></ol></div>
+<div class="chk"><b>확인할 숫자</b> 시즌 글 발행 시점</div>
+</div></details>
+<details class="rk" id="m20" open=""><summary><span class="rn">20</span><span class="rt"><b>연 1회 전면 점검: 카테고리·템플릿·키워드 지도·경쟁사</b><span class="rm"><span class="when">연간</span><a class="pc" href="#p1">문제 1</a><a class="pc" href="#p2">문제 2</a><a class="pc" href="#p3">문제 3</a><a class="pc" href="#p4">문제 4</a><a class="pc" href="#p5">문제 5</a><a class="pc" href="#p6">문제 6</a><a class="pc" href="#p7">문제 7</a><a class="pc" href="#p8">문제 8</a></span></span></summary>
+<div class="rb">
+<div class="rg">
+ <div class="rc first"><span class="rh">왜 이 순위인가</span>한 해 데이터가 쌓여야 의미 있는 점검이 됩니다.</div>
+ <div class="rc imp"><span class="rh">왜 중요한가</span>교육과정·시험 제도·네이버 검색 방식이 해마다 바뀝니다.</div>
+ <div class="rc solve"><span class="rh">해결하려는 문제</span>모든 문제</div>
+ <div class="rc logic"><span class="rh">네이버가 이렇게 작동해서</span>네이버는 검색 방식(스마트블록, AI 브리핑 등)을 계속 바꿉니다. 해마다 공식 공지를 확인하고 템플릿을 맞춰야 합니다.</div>
+</div>
+<div class="rsteps"><span class="rh">자세한 순서</span><ol><li>학교×과목 수요 지도 다시 그리기</li><li>경쟁 학원 블로그 3곳 제목·형식 비교</li><li>템플릿·체크리스트 개정</li><li>네이버 공식 블로그 공지 1년치 확인</li></ol></div>
+<div class="chk"><b>확인할 숫자</b> 개정된 템플릿 배포</div>
+</div></details></div>
+</section>
+
+<details id="notes" open="">
+<summary>자료 범위와 읽을 때 주의할 점</summary>
+<ul>
+<li>글별 조회수는 2026-12-16 수집 시점 누적값입니다. 오래된 글일수록 쌓인 기간이 길어, 종류 비교는 11/30 이전 글 330편만 썼습니다.</li>
+<li>검색어는 Creator Advisor의 월별 상위 100개만 있습니다. 전체 검색량이 아니라 "우리 블로그로 들어온 검색어" 기준이며, 파싱 이상 5건은 뺐습니다.</li>
+<li>유입 경로는 네이버가 비중만 줍니다. 원본 유입분석 파일에는 경로별 비중과 상세 주소가 모두 있었고(통합본 설명과 다름), 건수는 비중×월 조회수로 추정했습니다(엑셀 "채널 연결").</li>
+<li>12/15 순방문자 0은 원본에서도 0으로, 당일 집계가 끝나기 전 내려받은 값이라 분석에서 뺐습니다.</li>
+<li>성·연령·기기 비중은 12/14 하루 표본입니다(45~54세 여성 <span data-draw="kpi" data-k="mom_pct" data-source="kpi" data-field="value" data-where="key=mom_pct">69.8</span>%, 모바일 <span data-draw="kpi" data-k="mobile_pct" data-source="kpi" data-field="value" data-where="key=mobile_pct">72.1</span>%).</li>
+<li>이웃 조회는 전체의 <span data-draw="kpi" data-k="neighbor_pct" data-source="kpi" data-field="value" data-where="key=neighbor_pct">10.1</span>%라, 이웃 늘리기보다 검색 노출이 우선입니다.</li>
+<li>상담·등록 자료가 없어 전환은 계산하지 않았습니다. "함께 움직였다"는 인과가 아닙니다.</li>
+<li>"네이버가 이렇게 작동해서"는 네이버가 공개한 검색 설명(C-Rank, D.I.A., 스마트블록, AI 브리핑, 플레이스 순위 요소)에 근거한 일반 원리이며, 개별 글의 순위를 보장하지 않습니다.</li>
+</ul>
+</details>
+</div></body></html>
