@@ -135,12 +135,37 @@ LEG_TOP = 26
 LEG_LINE = 34
 
 
+def _wrap(d, t, avail, f):
+    words = t.split(" ")
+    line, lines = "", []
+    for wd in words:
+        trial = (line + " " + wd).strip()
+        if d.textlength(trial, font=f) > avail and line:
+            lines.append(line)
+            line = wd
+        else:
+            line = trial
+    lines.append(line)
+    return lines
+
+
 def build(out, title, kicker, body, legend, footer, source=None, width=1500, legend_cols=1):
     """body: PIL image (already width=width). legend: [(n, color, text)] ; n may be None."""
     bh = body.size[1]
-    leg_h = LEG_TOP + LEG_LINE * len(legend) + 22
+    tmp = ImageDraw.Draw(Image.new("RGB", (10, 10)))
+    f_leg = F(18, "r")
+    f_src = F(15, "r")
+    items = []
+    leg_total = 0
+    for n, color, t in legend:
+        tx = 48 + (36 if n is not None else 0)
+        lines = _wrap(tmp, t, width - tx - 48, f_leg)
+        items.append((n, color, lines))
+        leg_total += LEG_LINE + (len(lines) - 1) * 24
+    src_lines = _wrap(tmp, source, width - 96, f_src) if source else []
+    leg_h = LEG_TOP + leg_total + 22
     if source:
-        leg_h += 28
+        leg_h += 24 * len(src_lines) + 6
     H = HEAD_H + bh + leg_h + 34
     im = Image.new("RGB", (width, H), PAPER)
     d = ImageDraw.Draw(im)
@@ -154,28 +179,16 @@ def build(out, title, kicker, body, legend, footer, source=None, width=1500, leg
     # legend
     y = HEAD_H + bh + LEG_TOP
     x = 48
-    for n, color, t in legend:
+    for n, color, lines in items:
         if n is not None:
             badge(d, (x + 14, y + 11), n, color, r=13, size=16)
         tx = x + 36 if n is not None else x
-        # wrap at ~ width-100
-        avail = width - tx - 48
-        f = F(18, "r")
-        words = t.split(" ")
-        line, lines = "", []
-        for wd in words:
-            trial = (line + " " + wd).strip()
-            if d.textlength(trial, font=f) > avail and line:
-                lines.append(line)
-                line = wd
-            else:
-                line = trial
-        lines.append(line)
         for i, ln in enumerate(lines):
-            d.text((tx, y + i * 24), ln, font=f, fill=INK2)
+            d.text((tx, y + i * 24), ln, font=f_leg, fill=INK2)
         y += LEG_LINE + (len(lines) - 1) * 24
     if source:
-        d.text((48, y + 2), source, font=F(15, "r"), fill=MUTED)
+        for i, ln in enumerate(src_lines):
+            d.text((48, y + 2 + i * 24), ln, font=f_src, fill=MUTED)
     # footer
     d.line([(48, H - 30), (width - 48, H - 30)], fill=LINE, width=1)
     d.text((48, H - 22), footer, font=F(14, "r"), fill=MUTED)
