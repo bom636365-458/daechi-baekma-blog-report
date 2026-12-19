@@ -347,7 +347,7 @@ def f13():
     return build(os.path.join(OUT, "fig13-searchadvisor.png"),
                  "네이버 서치어드바이저 웹마스터 도구 — 실제 사이트 목록과 소유확인 현황",
                  "4장 · 그림 13 · 실제 캡처", im,
-                 [(1, BLUE, "탭: 사이트관리 · 간단체크 · 도구 설정. 지금은 ‘사이트관리’에서 사이트를 등록합니다."),
+                 [(1, BLUE, "탭: 사이트 관리 · 간단체크 · 도구 설정. 지금은 ‘사이트 관리’에서 사이트를 등록합니다."),
                   (2, RED, "사이트 등록 입력칸 — 주소를 넣고 Enter. 최대 100개 사이트까지 등록할 수 있습니다."),
                   (3, BLUE, "https://baekma.tistory.com — 등록 완료(등록일 26.11.10). 이 사이트에 사이트맵·RSS를 제출합니다."),
                   (4, RED, "https://bm.myunginedu.co.kr — 학원 홈페이지 주소. 아직 ‘소유확인’이 끝나지 않았습니다."),
@@ -355,72 +355,94 @@ def f13():
                   (6, BLUE, "웹마스터 가이드 — 로그인 없이도 읽을 수 있는 공식 기준서(콘텐츠 5원칙 등)."),
                   (7, BLUE, "로그인된 계정 ‘백마명인학원’. 오른쪽 전원 아이콘으로 로그아웃합니다.")],
                  FOOT + " · 실제 관리자 화면",
-                 source="출처: searchadvisor.naver.com 웹마스터 도구 — 사이트관리 화면 (2026-12-18, 백마명인학원 계정)")
+                 source="출처: searchadvisor.naver.com 웹마스터 도구 — 사이트 관리 화면 (2026-12-18, 백마명인학원 계정)")
 
 
 # ================================================================ 그림 14 (4장)
 def f14():
+    """그림 14 — 실제 캡처 2패널: A(09 요청 펼침, 상단 '사이트 관리' 탭·요약 화면 포함) + B(10 검증 펼침).
+    진입 경로(사이트 관리 탭 → 사이트 클릭 → 왼쪽 메뉴)가 보이도록 09를 통째로 크게 얹는다.
+    실제 캡처에 없는 화면·숫자는 그리지 않고 번호·박스·범례만 얹는다."""
     W = 1500
-    crop = (410, 170, 780, 800)   # 370 x 630
-    PW = 460
-    GAP = 24
-    x0 = (W - (PW * 3 + GAP * 2)) // 2
-    LAB = 34
-    panels = [
-        ("① 요약 — 기본 화면", crop_scaled(C08, (410, 170, 780, 760), PW)),
-        ("② 요청 펼침 — 수집을 요청하는 곳", crop_scaled(C09, crop, PW)),
-        ("③ 검증 펼침 — 상태를 확인하는 곳", crop_scaled(C10, (410, 170, 780, 760), PW)),
-    ]
-    hmax = max(p[1].size[1] for p in panels)
-    H = LAB + hmax + 4
-    im = Image.new("RGB", (W, H), (244, 246, 249))
+    AW, BW, GAP, LAB = 950, 490, 20, 34
+    cropA = (395, 0, 1500, 778)      # 1105 x 778 — 헤더·탭·도메인 상자·왼쪽 메뉴·요약 본문
+    cropB = (405, 340, 700, 745)     # 295 x 405 — 왼쪽 메뉴의 '검증' 펼침 부분
+    A = crop_scaled(C09, cropA, AW)
+    B = crop_scaled(C10, cropB, BW)
+    AX = (W - (AW + GAP + BW)) // 2   # 20
+    BX = AX + AW + GAP                # 990
+    BH = max(A.size[1], B.size[1])
+    im = Image.new("RGB", (W, LAB + BH + 8), (244, 246, 249))
     d = ImageDraw.Draw(im)
     set_img(im)
-    origin = []
-    for i, (lab, img) in enumerate(panels):
-        x = x0 + i * (PW + GAP)
-        label_strip(d, (x, 0), lab, 18)
-        im.paste(img, (x, LAB))
-        d.rectangle([x, LAB, x + PW - 1, LAB + img.size[1] - 1], outline=(206, 212, 222), width=1)
-        origin.append((x, LAB))
+    label_strip(d, (AX, 0), "A · 요청 펼침 — 등록 사이트 https://baekma.tistory.com의 왼쪽 메뉴", 17)
+    label_strip(d, (BX, 0), "B · 검증 펼침", 17)
+    im.paste(A, (AX, LAB))
+    im.paste(B, (BX, LAB))
+    d.rectangle([AX, LAB, AX + AW - 1, LAB + A.size[1] - 1], outline=(206, 212, 222), width=1)
+    d.rectangle([BX, LAB, BX + BW - 1, LAB + B.size[1] - 1], outline=(206, 212, 222), width=1)
 
-    sc = PW / 370.0
+    sa = AW / (cropA[2] - cropA[0])
+    sb = BW / (cropB[2] - cropB[0])
 
-    def M(idx, top):
-        px, py = origin[idx]
-        ox, oy = 410, top
-        def f(b):
-            if len(b) == 2:
-                b = (b[0], b[1], b[0], b[1])
-            return (px + int((b[0] - ox) * sc), py + int((b[1] - oy) * sc),
-                    px + int((b[2] - ox) * sc), py + int((b[3] - oy) * sc))
-        return f
+    def MA(b):
+        return (AX + int((b[0] - cropA[0]) * sa), LAB + int((b[1] - cropA[1]) * sa),
+                AX + int((b[2] - cropA[0]) * sa), LAB + int((b[3] - cropA[1]) * sa))
 
-    P1 = M(0, 170)
-    P2 = M(1, 170)
-    P3 = M(2, 170)
+    def MB(b):
+        return (BX + int((b[0] - cropB[0]) * sb), LAB + int((b[1] - cropB[1]) * sb),
+                BX + int((b[2] - cropB[0]) * sb), LAB + int((b[3] - cropB[1]) * sb))
 
-    mark(d, P1((444, 278, 602, 338)), 1, BLUE)
-    mark(d, P2((444, 388, 676, 436)), 2, RED)
-    mark(d, P2((444, 452, 662, 650)), 3, RED, badge_xy=P2((444, 440))[0:2])
-    # 개별 강조: 사이트맵 제출 / RSS 제출
-    mark(d, P2((452, 606, 600, 644)), 4, RED, badge_xy=P2((604, 606))[0:2])
-    mark(d, P2((452, 556, 590, 596)), 5, BLUE, badge_xy=P2((594, 558))[0:2])
-    mark(d, P3((444, 456, 676, 504)), 6, RED)
-    mark(d, P3((444, 512, 640, 656)), 7, RED, badge_xy=P3((444, 500))[0:2])
+    def mid_y(box):
+        return (box[1] + box[3]) // 2
+
+    def right_badge(box, gap=17):
+        return (box[2] + gap, mid_y(box))
+
+    # --- A 패널 (09: 요청 펼침) ---
+    b_tab = MA((424, 86, 517, 130))            # 상단 '사이트 관리' 탭
+    mark(d, b_tab, 10, RED, badge_xy=((b_tab[0] + b_tab[2]) // 2, b_tab[1] - 12))
+    b_list = MA((1334, 190, 1450, 236))        # [목록보기] 버튼
+    mark(d, b_list, 11, BLUE)
+    b_req = MA((437, 393, 677, 448))           # 요청 (펼침)
+    mark(d, b_req, 1, RED)
+    b_collect = MA((452, 462, 560, 502))       # 웹페이지 수집
+    mark(d, b_collect, 2, BLUE, badge_xy=right_badge(b_collect))
+    b_exclude = MA((452, 512, 590, 552))       # 웹페이지 검색 제외
+    mark(d, b_exclude, 3, BLUE, badge_xy=right_badge(b_exclude))
+    b_rss = MA((452, 558, 535, 598))           # RSS 제출
+    mark(d, b_rss, 4, BLUE, badge_xy=right_badge(b_rss))
+    b_sitemap = MA((452, 608, 560, 648))       # 사이트맵 제출
+    mark(d, b_sitemap, 5, RED, badge_xy=right_badge(b_sitemap))
+
+    # --- B 패널 (10: 검증 펼침) ---
+    b_val = MB((437, 452, 677, 506))           # 검증 (펼침)
+    mark(d, b_val, 6, RED)
+    b_status = MB((452, 516, 570, 556))        # 문서 상태 확인
+    mark(d, b_status, 7, BLUE, badge_xy=right_badge(b_status))
+    b_url = MB((452, 564, 540, 606))           # URL 검사
+    mark(d, b_url, 8, BLUE, badge_xy=right_badge(b_url))
+    b_robots = MB((452, 616, 545, 656))        # robots.txt
+    mark(d, b_robots, 9, BLUE, badge_xy=right_badge(b_robots))
 
     return build(os.path.join(OUT, "fig14-wmt.png"),
-                 "웹마스터 도구 — 실제 요약·요청·검증 메뉴 (등록 사이트: baekma.tistory.com)",
+                 "네이버 서치어드바이저 웹마스터 도구 — 실제 ‘요청’·‘검증’ 메뉴와 진입 경로",
                  "4장 · 그림 14 · 실제 캡처", im,
-                 [(1, BLUE, "요약 — 왼쪽 메뉴 맨 위. 등록한 사이트 https://baekma.tistory.com 기준 화면입니다."),
-                  (2, RED, "요청 — 펼치면 4개: 웹페이지 수집 / 웹페이지 검색 제외 / RSS 제출 / 사이트맵 제출."),
-                  (3, RED, "이 4개가 로봇에게 ‘이 주소를 봐 달라’고 말하는 창구입니다. 사이트맵·RSS가 새 글을 가장 빨리 알립니다."),
-                  (4, RED, "사이트맵 제출 — https://baekma.tistory.com/sitemap.xml 주소를 넣습니다. 티스토리 사이트맵은 자동으로 갱신됩니다."),
-                  (5, BLUE, "RSS 제출 — https://baekma.tistory.com/rss 를 제출하면 새 글 주소를 로봇이 더 빨리 받아 갑니다."),
+                 [(1, RED, "요청 — 펼치면 4개: 웹페이지 수집 / 웹페이지 검색 제외 / RSS 제출 / 사이트맵 제출."),
+                  (2, BLUE, "웹페이지 수집 — 페이지 주소를 하나 넣어 수집을 요청하는 메뉴입니다."),
+                  (3, BLUE, "웹페이지 검색 제외 — 검색 결과에서 빼거나 수집하지 않을 경로를 지정합니다."),
+                  (4, BLUE, "RSS 제출 — https://baekma.tistory.com/rss 를 넣으면 새 글 주소를 로봇이 빨리 받아 갑니다."),
+                  (5, RED, "사이트맵 제출 — https://baekma.tistory.com/sitemap.xml 을 넣습니다(티스토리 사이트맵은 자동 갱신)."),
                   (6, RED, "검증 — 펼치면 3개: 문서 상태 확인 / URL 검사 / robots.txt."),
-                  (7, BLUE, "문서 상태 확인·URL 검사·robots.txt — 제출 결과는 ‘수집 요청 → 수집 → 색인’ 순서로 며칠에 걸쳐 채워집니다. 순위가 아니라 ‘문이 열렸는지’를 보는 화면입니다.")],
+                  (7, BLUE, "문서 상태 확인 — 요청한 주소가 수집·색인됐는지 확인하는 메뉴입니다."),
+                  (8, BLUE, "URL 검사 — 페이지 주소 하나를 넣어 색인 상태를 확인합니다."),
+                  (9, BLUE, "robots.txt — 사이트의 robots.txt 설정 내용을 확인합니다."),
+                  (10, RED, "상단 ‘사이트 관리’ 탭 — 그림 13의 사이트 목록이 여기 있습니다. 목록에서 사이트를 클릭해 들어오면 왼쪽 메뉴가 나옵니다."),
+                  (11, BLUE, "[목록보기] — 다른 사이트로 바꾸거나 사이트 목록으로 돌아갑니다. 이 화면은 https://baekma.tistory.com 기준입니다."),
+                  (None, TEAL, "진입 경로: searchadvisor.naver.com 로그인 → 웹마스터 도구 → 상단 ‘사이트 관리’ 탭 → 사이트 목록에서 사이트 클릭 → 왼쪽 ‘요청’·‘검증’ 펼침."),
+                  (None, MUTED, "‘요청’·‘검증’ 메뉴는 소유확인이 끝난 사이트에서만 보입니다. bm.myunginedu.co.kr은 아직 ‘소유확인 진행’ 전이라 보이지 않습니다.")],
                  FOOT + " · 실제 관리자 화면",
-                 source="출처: searchadvisor.naver.com 웹마스터 도구 — 요약·요청·검증 메뉴 (2026-12-18, 백마명인학원 계정)")
+                 source="출처: searchadvisor.naver.com 웹마스터 도구 — https://baekma.tistory.com 의 요약 화면에서 ‘요청’ 펼침(A)·‘검증’ 펼침(B) (2026-12-18, 백마명인학원 계정)")
 
 
 # ================================================================ 그림 16 (4장)
